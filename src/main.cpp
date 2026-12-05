@@ -10,9 +10,7 @@
 #include <QGuiApplication>
 #include <QQuickWindow>
 #include <QSGRendererInterface>
-#ifndef Q_OS_MACOS
-#include <QVulkanInstance>
-#endif
+#include <QLibrary>
 #include <QTimer>
 #include <QQuickStyle>
 #include <QJsonDocument>
@@ -48,6 +46,45 @@ private:
     QList<QUrl> m_pendingFiles;
 };
 
+#ifndef Q_OS_MACOS
+// True when the Vulkan loader finds a usable driver. QVulkanInstance is only
+// declared when the Vulkan headers are installed at build time, so this asks
+// the loader directly; the declarations follow the stable Vulkan C ABI.
+static bool vulkanAvailable() {
+#ifdef Q_OS_WIN
+#define HON_VKAPI __stdcall
+    QLibrary loader(QStringLiteral("vulkan-1"));
+#else
+#define HON_VKAPI
+    QLibrary loader(QStringLiteral("vulkan"), 1);
+#endif
+    struct InstanceCreateInfo {
+        qint32 type=1; // VK_STRUCTURE_TYPE_INSTANCE_CREATE_INFO
+        const void *next=nullptr;
+        quint32 flags=0;
+        const void *applicationInfo=nullptr;
+        quint32 layerCount=0;
+        const char *const *layers=nullptr;
+        quint32 extensionCount=0;
+        const char *const *extensions=nullptr;
+    } info;
+    using Create=qint32 (HON_VKAPI *)(const InstanceCreateInfo *, const void *, void **);
+    using Devices=qint32 (HON_VKAPI *)(void *, quint32 *, void **);
+    using Destroy=void (HON_VKAPI *)(void *, const void *);
+#undef HON_VKAPI
+    const auto create=reinterpret_cast<Create>(loader.resolve("vkCreateInstance"));
+    const auto devices=reinterpret_cast<Devices>(loader.resolve("vkEnumeratePhysicalDevices"));
+    const auto destroy=reinterpret_cast<Destroy>(loader.resolve("vkDestroyInstance"));
+    if(!create || !devices || !destroy) return false;
+    void *instance=nullptr;
+    if(create(&info, nullptr, &instance)!=0) return false;
+    quint32 count=0;
+    const bool found=devices(instance, &count, nullptr)==0 && count>0;
+    destroy(instance, nullptr);
+    return found;
+}
+#endif
+
 int main(int argc,char **argv) {
     QQuickStyle::setStyle("Basic");
     QQuickWindow::setTextRenderType(QQuickWindow::QtTextRendering);
@@ -60,12 +97,11 @@ int main(int argc,char **argv) {
     if(qEnvironmentVariableIsEmpty("QSG_RHI_BACKEND") && qEnvironmentVariableIsEmpty("QT_QUICK_BACKEND")) {
 #ifdef Q_OS_MACOS
         QQuickWindow::setGraphicsApi(QSGRendererInterface::Metal);
-#elif QT_CONFIG(vulkan)
+#else
         // Virtual machines, remote desktops and old drivers have no Vulkan.
         // Requesting it there leaves the window blank, so check first and
         // otherwise keep Qt's default backend (Direct3D or OpenGL).
-        QVulkanInstance probe;
-        if(probe.create()) QQuickWindow::setGraphicsApi(QSGRendererInterface::Vulkan);
+        if(vulkanAvailable()) QQuickWindow::setGraphicsApi(QSGRendererInterface::Vulkan);
         else qInfo("hon: Vulkan is unavailable; using the default graphics backend");
 #endif
     }
