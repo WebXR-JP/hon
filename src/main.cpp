@@ -10,6 +10,9 @@
 #include <QGuiApplication>
 #include <QQuickWindow>
 #include <QSGRendererInterface>
+#ifndef Q_OS_MACOS
+#include <QVulkanInstance>
+#endif
 #include <QTimer>
 #include <QQuickStyle>
 #include <QJsonDocument>
@@ -52,13 +55,18 @@ int main(int argc,char **argv) {
     QFont uiFont(Hon::defaultFont()); uiFont.setPixelSize(13); uiFont.setHintingPreference(QFont::PreferNoHinting); uiFont.setStyleStrategy(QFont::PreferAntialias); app.setFont(uiFont);
     QCoreApplication::setApplicationName("hon");
     QCoreApplication::setOrganizationName("hon");
-    // Use macOS's native Metal backend and keep Vulkan on Windows/Linux.
+    // Use macOS's native Metal backend and prefer Vulkan on Windows/Linux.
     // Explicit Qt overrides also support remote desktops and headless rendering.
     if(qEnvironmentVariableIsEmpty("QSG_RHI_BACKEND") && qEnvironmentVariableIsEmpty("QT_QUICK_BACKEND")) {
 #ifdef Q_OS_MACOS
         QQuickWindow::setGraphicsApi(QSGRendererInterface::Metal);
-#else
-        QQuickWindow::setGraphicsApi(QSGRendererInterface::Vulkan);
+#elif QT_CONFIG(vulkan)
+        // Virtual machines, remote desktops and old drivers have no Vulkan.
+        // Requesting it there leaves the window blank, so check first and
+        // otherwise keep Qt's default backend (Direct3D or OpenGL).
+        QVulkanInstance probe;
+        if(probe.create()) QQuickWindow::setGraphicsApi(QSGRendererInterface::Vulkan);
+        else qInfo("hon: Vulkan is unavailable; using the default graphics backend");
 #endif
     }
     qmlRegisterType<PageItem>("Hon",1,0,"PageCanvas");
