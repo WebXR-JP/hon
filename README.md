@@ -4,7 +4,7 @@
 
 ![honの編集画面](docs/images/technical-editor.png)
 
-[15ページの完成技術書](docs/technical-book.md) · [9種類の教材テンプレート](docs/templates/README.md) · [テンプレート・素材を編集する](docs/authoring-library.md)
+[15ページの完成技術書（PDF）](examples/first-xrift.pdf) · [9種類の教材テンプレート](docs/templates/README.md)
 
 ## できること
 
@@ -97,7 +97,7 @@ bash ./dev.sh ./examples/first-xrift.hon.json
 
 HomebrewのQtを使う場合は `brew install cmake ninja qt` を実行します。スクリプトがHomebrewのQtを検出します。Qt公式SDKとHomebrewのQtが両方ある場合は、使うSDKを `HON_QT_PATH` で指定してください。
 
-npmを使う場合は `npm run build:mac` / `npm run dev:mac`、Debugビルドだけなら `npm run build:mac:debug` です。`npm install` は不要です。通常の出力先は `build-macos/hon.app`、開発用は `build-macos-debug/hon.app` です。C++変更後は本を保存してアプリを終了し、もう一度起動コマンドを実行します。`HON_BUILD_DIR`、`HON_BUILD_TYPE`、`CMAKE_BUILD_PARALLEL_LEVEL` で出力先・構成・並列数を指定できます。初回ビルドは日本語フォントを約30MB取得して検証します。[オフライン用キャッシュ](docs/fonts.md)も利用できます。
+npmを使う場合は `npm run build:mac` / `npm run dev:mac`、Debugビルドだけなら `npm run build:mac:debug` です。`npm install` は不要です。通常の出力先は `build-macos/hon.app`、開発用は `build-macos-debug/hon.app` です。C++変更後は本を保存してアプリを終了し、もう一度起動コマンドを実行します。`HON_BUILD_DIR`、`HON_BUILD_TYPE`、`CMAKE_BUILD_PARALLEL_LEVEL` で出力先・構成・並列数を指定できます。初回ビルドは日本語フォントを約30MB取得して検証します。オフラインでビルドするときは、一度取得した`build/fonts/`を保管し、`-DHON_FONT_CACHE_DIR=<フォルダー>`を指定します。
 
 Qt/QMLを同梱した配布フォルダーを作るには、次を実行します。CMakeのインストール時に `macdeployqt` が依存ライブラリをアプリへ配置します。
 
@@ -147,7 +147,7 @@ bash ./dev.sh                         # QMLホットリロード
 bash ./dev.sh ./examples/first-xrift.hon.json
 ```
 
-npmを使う場合は`npm run build:linux` / `npm run dev:linux`です。C++変更後はアプリを保存して終了し、もう一度起動コマンドを実行します。`HON_BUILD_DIR`、`HON_BUILD_TYPE`、`CMAKE_BUILD_PARALLEL_LEVEL`で出力先・構成・並列数を指定できます。初回ビルドは日本語フォントを約30MB取得して検証します。オフライン用キャッシュは[同梱書体の説明](docs/fonts.md)を参照してください。
+npmを使う場合は`npm run build:linux` / `npm run dev:linux`です。C++変更後はアプリを保存して終了し、もう一度起動コマンドを実行します。`HON_BUILD_DIR`、`HON_BUILD_TYPE`、`CMAKE_BUILD_PARALLEL_LEVEL`で出力先・構成・並列数を指定できます。初回ビルドは日本語フォントを約30MB取得して検証します。オフラインでビルドするときは、一度取得した`build/fonts/`を保管し、`-DHON_FONT_CACHE_DIR=<フォルダー>`を指定します。
 
 Linux配布フォルダーを作るには`patchelf`もインストールし、次を実行します。
 
@@ -170,7 +170,7 @@ my-book/
 
 このフォルダ全体をGitで管理・共有してください。ZIPにする場合もフォルダ全体を含めます。受け取った人はJSONを「開く」で読み込めます。本文はJSON内のテキストと、選択文字の装飾を表すspansで保存します。画像は埋め込まず、追加時に`assets`へコピーされます。同じ画像は重複保存しません。
 
-新規テンプレートは同梱のNoto Sans JPを、縦書きや読みものはNoto Serif JPを優先します。Dela Gothic OneとYomogiもフォント一覧の先頭から選べます。[書体の用途とライセンス](docs/fonts.md)を参照してください。既存の本に保存されたフォント指定は維持し、OSにインストールされた書体も引き続き使えます。外部フォントを使う場合は、共有先にも同じ書体が必要です。
+新規テンプレートは同梱のNoto Sans JPを、縦書きや読みものはNoto Serif JPを優先します。Dela Gothic OneとYomogiもフォント一覧の先頭から選べます。4書体ともSIL Open Font License 1.1で、原文は`licenses/fonts/`にあります。既存の本に保存されたフォント指定は維持し、OSにインストールされた書体も引き続き使えます。外部フォントを使う場合は、共有先にも同じ書体が必要です。
 
 ## Windowsで開発を始める（JS開発者向け）
 
@@ -298,13 +298,8 @@ W3Cの日本語組版処理の要件（JLReq）を開発上の参照先として
 
 次の段階では、JLReqに沿った改行のテスト、文章枠間の連結、自動改ページを優先します。Vulkanを学ぶための直接描画は、共通の版面座標を保ちながら `PageItem` を置き換える方針です。
 
-- [構成と実装範囲](docs/architecture.md)
-- [テンプレート・素材の追加とCodex向け手順](docs/authoring-library.md)
-- [完成したXRift技術書](docs/technical-book.md)
-- [MCP接続と操作](docs/mcp.md)
-- [Qtのライセンスについて](docs/third-party.md)
+- [Qtとフォントのライセンス](licenses/THIRD-PARTY.txt)
 - [画面の文言と翻訳](resources/i18n/README.md)
-- [公開前の確認](docs/publishing-checklist.md)
 
 ## 画面の文言と翻訳
 
@@ -317,4 +312,4 @@ honのソースコードとオリジナルのテンプレート・アイコン�
 
 ## 更新したXRift入門書と教材テンプレート
 
-[はじめてのXRift Studio](docs/technical-book.md)は15ページ・7章の入門書です。1ページ・2段組の目次、基本操作に対応する公開済み6動画の本文対応、PDFのリンクとしおりを備えています。既存の技術書テンプレートIDを維持して更新し、動画案内も再利用できる形にしました。原稿の再生成とネイティブ書き出しは同ガイドを参照してください。
+[はじめてのXRift Studio](examples/first-xrift.pdf)は15ページ・7章の入門書です。1ページ・2段組の目次、基本操作に対応する公開済み6動画の本文対応、PDFのリンクとしおりを備えています。既存の技術書テンプレートIDを維持して更新し、動画案内も再利用できる形にしました。原稿の再生成とネイティブ書き出しは同ガイドを参照してください。

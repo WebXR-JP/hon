@@ -1,6 +1,6 @@
 # honの編集・拡張
 
-honはQt/C++/QMLの技術書・チュートリアル向け組版エディターです。内蔵テンプレートはXRift入門書のデザインに揃えた9種類です。`docs/authoring-library.md`と`docs/templates/catalog.json`を読み、別デザインの内蔵テンプレートを再導入せず、既存の誌面と共通パーツを改善してください。
+honはQt/C++/QMLの技術書・チュートリアル向け組版エディターです。内蔵テンプレートはXRift入門書のデザインに揃えた9種類です。`docs/templates/catalog.json`を読み、別デザインの内蔵テンプレートを再導入せず、既存の誌面と共通パーツを改善してください。
 
 - 内蔵誌面は`resources/templates/<id>.json`の9 IDを維持し、本文内ブロックは`resources/blocks/<id>.json`で管理します。通常はC++やMain.qmlを書き換えません。コード枠、図形、補足ブロック、保存済みの文書を維持します。
 - 共通素材は`resources/assets/`へ分類し、日英のtagsと出典を記録します。既存のネイティブアイコンと実画面素材を優先します。
@@ -11,4 +11,4 @@ honはQt/C++/QMLの技術書・チュートリアル向け組版エディター�
 - 書き出しと誌面確認にはhonのネイティブPDF/PNG出力を使います。ユーザーが不要と言ったテストは追加・実行しません。
 - 保存の外部変更検出、相対画像参照、Undo、既存文書、MCPのrevision検証、QMLホットリロードを維持します。
 - 画面の文言はC++やQMLに直接書かず、`resources/i18n/ja.json`へキーを追加して`Hon::msg("key")`・`i18n.t("key")`で参照します。規則は`resources/i18n/README.md`、点検は`hon --check-i18n`です。
-- 入門書の更新・日本語の校正・リリースの手順は`.claude/skills/`にあります。公開前は`docs/publishing-checklist.md`を確認します。
+- 入門書の更新・日本語の校正・リリースの手順は`.claude/skills/`にあります。公開前の確認は`release`スキルにあります。

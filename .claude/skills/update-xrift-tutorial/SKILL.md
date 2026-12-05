@@ -22,7 +22,7 @@ description: 入門書「はじめてのXRift Studio」をXRift Studioの新し�
 
 ## 手順
 
-1. **対象のバージョンを決める。** Studioのリポジトリ（`WebXR-JP/xrift-studio`）のタグを確認し、対象のバージョンを`docs/technical-book.md`に記録する。
+1. **対象のバージョンを決める。** Studioのリポジトリ（`WebXR-JP/xrift-studio`）のタグを確認し、対象のバージョンは撮影の記録（`resources/technical-book/studio-captures-<日付>.json`の`studioVersion`）に残す。
 2. **画面の項目名を照合する。** 本文の「」内の項目名を取り出し、Studioのソースに同じ文字列があるか検索する。`${name}をシーンへ追加`のように組み立てる文言は型で確認する。XRift本体（app.xrift.net）の項目名はStudioのソースにないので、実画面で確認する。
 3. **Studioで手順を通す。** xrift-studio MCPがあれば、新しいプロジェクトで本の手順を1ページずつ実行し、数値と結果が本文と一致するか確かめる（`get_editor_context` → 編集 → `capture_scene_view`）。本文と違う点は、Studioに合わせて原稿を直す。
 4. **実画面を撮り直す。** Studioの操作画面は、撮影スクリプトでブラウザ版から一括で撮り直す（Studioのリポジトリの`node_modules`にあるPlaywrightを使う。約5分）。
@@ -55,10 +55,10 @@ description: 入門書「はじめてのXRift Studio」をXRift Studioの新し�
    ```
 7. **全ページを目で確認する。** 書き出したPNGを1ページずつ見て、あふれ・重なり・ぼやけ・古い画面・個人情報がないか確認する。
 8. **日本語を校正する。** `review-japanese`スキルを使う。
-9. **記録をそろえる。** ページ数や章を変えたら、`README.md`、`AGENTS.md`、`docs/technical-book.md`、`lesson-manifest-source.json`を合わせる。未公開の教材へ公開リンクを作らない。
+9. **記録をそろえる。** ページ数や章を変えたら、`README.md`、`AGENTS.md`、`lesson-manifest-source.json`を合わせる。未公開の教材へ公開リンクを作らない。
 
 ## 守ること
 
 - 内蔵テンプレートの9 IDと誌面のデザインを変えない。別デザインのテンプレートを追加しない。
 - 保存済みの文書、コード枠、図形、補足ブロックを壊さない。
-- 公開前に`docs/publishing-checklist.md`を確認する。
+- 公開前に`release`スキルの「公開前の確認」を済ませる。

@@ -65,9 +65,6 @@ def build_templates(root,doc,manifest):
     vids=dict(version=5,title='動画と本文の対応',pageSize='A4',pages=[vp],header=[],footer=[],assets=[],masterStartPage=1)
     for id,(category,name,description) in meta.items():
         path=root/'resources/templates'/f'{id}.json'
-        if path.exists() and id in UPDATED_IDS:
-            history=root/'resources/template-history/2026-10-02'/path.name
-            if not history.exists():history.parent.mkdir(parents=True,exist_ok=True);history.write_bytes(path.read_bytes())
         entry=dict(id=id,name=name,category=category,description=description,pageSize='A4',thumbnail='auto',templateVersion=2,tags=[name,'日本語','入門書','learning','navigation'])
         if id=='book-tech':entry['documentSource']=':/book/book.hon.json'
         elif id=='cover-tech':entry.update(documentSource=':/book/book.hon.json',pageSelection=[0],masterStartPage=2)

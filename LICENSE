@@ -23,5 +23,5 @@ SOFTWARE.
 This license covers hon's source code and its original templates, blocks and
 vector icons. It does not cover the XRift and XRift Studio names, logos and
 screenshots, the bundled fonts (SIL Open Font License 1.1, see licenses/fonts),
-Qt (see docs/third-party.md), or third-party assets listed in
+Qt (see licenses/THIRD-PARTY.txt), or third-party assets listed in
 resources/assets/xrift-studio/README.md and examples/seaside-rest-SOURCES.txt.

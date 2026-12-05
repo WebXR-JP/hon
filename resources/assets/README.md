@@ -6,6 +6,6 @@ xrift-gallery.jsonは実画面素材をUIカテゴリへ登録します。取得
 
 brand-references.jsonは外部の出典だけを登録します。画像生成でブランドロゴを作らず、再配布条件が未確認の画像も同梱しません。CSS・JavaScriptはコミュニティ素材として、C++・WebGPUは公式情報への入口として明記しています。
 
-新しい画像はカテゴリ別ディレクトリへ置き、カタログJSONに日英タグとsource/path対応、出典を加えてください。詳細は../../docs/authoring-library.mdを参照してください。
+新しい画像はカテゴリ別ディレクトリへ置き、カタログJSONに日英タグとsource/path対応、出典を加えてください。
 
 XRiftとStudioの19点はxrift-studio-media.jsonに登録しています。公式の白いXRiftロゴは色を固定した等比ベクターです。Studioアイコンと実画面はxrift-studio/へ同梱しています。出典とロゴの条件は[xrift-studio/README.md](xrift-studio/README.md)を参照してください。

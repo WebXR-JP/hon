@@ -1,0 +1,17 @@
+hon が利用する第三者ソフトウェアとフォント
+
+Qt
+  hon は Qt 6 の Core / Gui / Qml / Quick / QuickControls2 を動的リンクで使用します。
+  Qt は The Qt Company Ltd. と各著作権者によるソフトウェアです。
+  配布物には LGPL-3.0-only.txt、GPL-3.0-only.txt、Qt-GPL-exception-1.0.txt を同梱しています。
+  動的ライブラリの差し替えを妨げる仕組みは設けていません。
+  ライセンス情報: https://doc.qt.io/qt-6/licensing.html
+  Qt 6.8.3 のソース: https://download.qt.io/archive/qt/6.8/6.8.3/single/
+
+フォント
+  Noto Sans JP、Noto Serif JP、Dela Gothic One、Yomogi を SIL Open Font License 1.1 で同梱しています。
+  著作権表示と各ライセンスの原文は fonts/ にあります。
+  Google Fonts 公式リポジトリのコミット 9710da1eacb3be272583c3224dcb70f9da6eadbb から取得し、
+  cmake/BundledFonts.cmake の SHA-256 で検証して実行ファイルへ埋め込みます。
+  https://github.com/google/fonts/tree/9710da1eacb3be272583c3224dcb70f9da6eadbb/ofl
+  フォントを変更するときは、コミット・ハッシュ・ライセンスを一緒に更新してください。
