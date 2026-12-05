@@ -1,0 +1,63 @@
+{
+  "captures": [
+    {
+      "file": "assets/park-empty.png",
+      "projectId": "project-15b631eb-21c3-4f72-ad84-066da00d4467",
+      "sceneId": "scene-09bfe68e-ad67-4e47-87d5-7a809087d672",
+      "revision": 1,
+      "method": "XRift Studio MCP capture_scene_view",
+      "sourceProject": "hon-first-park-20260930",
+      "capturedAt": "2026-09-30"
+    },
+    {
+      "file": "assets/park-final-iso.png",
+      "projectId": "project-15b631eb-21c3-4f72-ad84-066da00d4467",
+      "sceneId": "scene-09bfe68e-ad67-4e47-87d5-7a809087d672",
+      "revision": 61,
+      "method": "XRift Studio MCP capture_scene_view",
+      "sourceProject": "hon-first-park-20260930",
+      "capturedAt": "2026-09-30"
+    },
+    {
+      "file": "assets/park-final-spawn.png",
+      "projectId": "project-15b631eb-21c3-4f72-ad84-066da00d4467",
+      "sceneId": "scene-09bfe68e-ad67-4e47-87d5-7a809087d672",
+      "revision": 61,
+      "method": "XRift Studio MCP capture_scene_view",
+      "sourceProject": "hon-first-park-20260930",
+      "capturedAt": "2026-09-30"
+    },
+    {
+      "file": "assets/park-tree-close.png",
+      "projectId": "project-15b631eb-21c3-4f72-ad84-066da00d4467",
+      "sceneId": "scene-09bfe68e-ad67-4e47-87d5-7a809087d672",
+      "revision": 61,
+      "method": "XRift Studio MCP capture_scene_view",
+      "sourceProject": "hon-first-park-20260930",
+      "capturedAt": "2026-09-30"
+    },
+    {
+      "file": "assets/park-bench-close.png",
+      "projectId": "project-15b631eb-21c3-4f72-ad84-066da00d4467",
+      "sceneId": "scene-09bfe68e-ad67-4e47-87d5-7a809087d672",
+      "revision": 61,
+      "method": "XRift Studio MCP capture_scene_view",
+      "sourceProject": "hon-first-park-20260930",
+      "capturedAt": "2026-09-30"
+    },
+    {
+      "file": "assets/park-final-wide.png",
+      "projectId": "project-15b631eb-21c3-4f72-ad84-066da00d4467",
+      "sceneId": "scene-09bfe68e-ad67-4e47-87d5-7a809087d672",
+      "revision": 61,
+      "method": "XRift Studio MCP capture_scene_view",
+      "sourceProject": "hon-first-park-20260930",
+      "capturedAt": "2026-09-30"
+    }
+  ],
+  "illustration": {
+    "file": "assets/park-illustration.png",
+    "method": "imagegen built-in",
+    "prompt": "Use case: stylized-concept. Portrait 2:3 illustration for a beautiful Japanese beginner book about making a small walkable park. Soft polished 3D clay style. A small square grassy park in the lower two thirds, sandy straight path through the center, exactly three rounded green trees, one warm wooden bench beside the path, a few little flowers. Pale blue sky and fluffy white clouds, generous open sky in the upper third for editable book typography. Bright airy friendly color palette, detailed warm shadows, tactile inviting low-poly aesthetic. No cottage, no buildings, no floating island, no people, no lettering, no logos, no UI, no watermark. Conceptual artwork, not an application screenshot."
+  }
+}

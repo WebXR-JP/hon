@@ -1,0 +1,407 @@
+[
+  {
+    "id": "xrift-editor-layout",
+    "name": "XRift Studioの画面構成",
+    "category": "UI",
+    "kind": "image",
+    "source": "assets/editor-layout.png",
+    "description": "XRift Studioのユーザーガイドより。実画面の解説用。",
+    "tags": [
+      "UI",
+      "画面",
+      "screen",
+      "interface",
+      "XRift",
+      "スクリーンショット",
+      "screenshot"
+    ],
+    "license": "MIT（XRift Studio READMEの表記）",
+    "assets": [
+      {
+        "source": "assets/editor-layout.png",
+        "path": ":/book/assets/editor-layout.png"
+      }
+    ]
+  },
+  {
+    "id": "xrift-materials",
+    "name": "マテリアルの操作画面",
+    "category": "UI",
+    "kind": "image",
+    "source": "assets/materials.png",
+    "description": "XRift Studioのユーザーガイドより。実画面の解説用。",
+    "tags": [
+      "素材",
+      "material",
+      "color",
+      "色",
+      "XRift",
+      "スクリーンショット",
+      "screenshot"
+    ],
+    "license": "MIT（XRift Studio READMEの表記）",
+    "assets": [
+      {
+        "source": "assets/materials.png",
+        "path": ":/book/assets/materials.png"
+      }
+    ]
+  },
+  {
+    "id": "xrift-collision",
+    "name": "衝突の操作画面",
+    "category": "UI",
+    "kind": "image",
+    "source": "assets/collision.png",
+    "description": "XRift Studioのユーザーガイドより。実画面の解説用。",
+    "tags": [
+      "衝突",
+      "collider",
+      "physics",
+      "XRift",
+      "スクリーンショット",
+      "screenshot"
+    ],
+    "license": "MIT（XRift Studio READMEの表記）",
+    "assets": [
+      {
+        "source": "assets/collision.png",
+        "path": ":/book/assets/collision.png"
+      }
+    ]
+  },
+  {
+    "id": "xrift-interactivity",
+    "name": "ノードの操作画面",
+    "category": "UI",
+    "kind": "image",
+    "source": "assets/interactivity.png",
+    "description": "XRift Studioのユーザーガイドより。実画面の解説用。",
+    "tags": [
+      "ノード",
+      "node",
+      "graph",
+      "XRift",
+      "スクリーンショット",
+      "screenshot"
+    ],
+    "license": "MIT（XRift Studio READMEの表記）",
+    "assets": [
+      {
+        "source": "assets/interactivity.png",
+        "path": ":/book/assets/interactivity.png"
+      }
+    ]
+  },
+  {
+    "id": "xrift-lighting",
+    "name": "照明の操作画面",
+    "category": "UI",
+    "kind": "image",
+    "source": "assets/lighting.png",
+    "description": "XRift Studioのユーザーガイドより。実画面の解説用。",
+    "tags": [
+      "照明",
+      "light",
+      "lighting",
+      "XRift",
+      "スクリーンショット",
+      "screenshot"
+    ],
+    "license": "MIT（XRift Studio READMEの表記）",
+    "assets": [
+      {
+        "source": "assets/lighting.png",
+        "path": ":/book/assets/lighting.png"
+      }
+    ]
+  },
+  {
+    "id": "xrift-assets",
+    "name": "モデルの取り込み画面",
+    "category": "UI",
+    "kind": "image",
+    "source": "assets/assets.png",
+    "description": "XRift Studioのユーザーガイドより。実画面の解説用。",
+    "tags": [
+      "素材",
+      "asset",
+      "GLB",
+      "model",
+      "XRift",
+      "スクリーンショット",
+      "screenshot"
+    ],
+    "license": "MIT（XRift Studio READMEの表記）",
+    "assets": [
+      {
+        "source": "assets/assets.png",
+        "path": ":/book/assets/assets.png"
+      }
+    ]
+  },
+  {
+    "id": "xrift-audio",
+    "name": "音源の設定画面",
+    "category": "UI",
+    "kind": "image",
+    "source": "assets/audio.png",
+    "description": "XRift Studioのユーザーガイドより。実画面の解説用。",
+    "tags": [
+      "音",
+      "audio",
+      "sound",
+      "XRift",
+      "スクリーンショット",
+      "screenshot"
+    ],
+    "license": "MIT（XRift Studio READMEの表記）",
+    "assets": [
+      {
+        "source": "assets/audio.png",
+        "path": ":/book/assets/audio.png"
+      }
+    ]
+  },
+  {
+    "id": "park-book-ai-connection",
+    "name": "ai-connection",
+    "category": "UI",
+    "kind": "image",
+    "source": "assets/ai-connection.png",
+    "description": "20ページ公園入門書の同梱素材。Copied real local guide screenshot",
+    "tags": [
+      "公園",
+      "park",
+      "XRift",
+      "画面",
+      "screenshot"
+    ],
+    "license": "私用教材の同梱素材",
+    "assets": [
+      {
+        "source": "assets/ai-connection.png",
+        "path": ":/book/assets/ai-connection.png"
+      }
+    ]
+  },
+  {
+    "id": "park-book-blank-world",
+    "name": "blank-world",
+    "category": "UI",
+    "kind": "image",
+    "source": "assets/blank-world.png",
+    "description": "20ページ公園入門書の同梱素材。Copied real local guide screenshot",
+    "tags": [
+      "公園",
+      "park",
+      "XRift",
+      "画面",
+      "screenshot"
+    ],
+    "license": "私用教材の同梱素材",
+    "assets": [
+      {
+        "source": "assets/blank-world.png",
+        "path": ":/book/assets/blank-world.png"
+      }
+    ]
+  },
+  {
+    "id": "park-book-new-project",
+    "name": "new-project",
+    "category": "UI",
+    "kind": "image",
+    "source": "assets/new-project.png",
+    "description": "20ページ公園入門書の同梱素材。Copied real local guide screenshot",
+    "tags": [
+      "公園",
+      "park",
+      "XRift",
+      "画面",
+      "screenshot"
+    ],
+    "license": "私用教材の同梱素材",
+    "assets": [
+      {
+        "source": "assets/new-project.png",
+        "path": ":/book/assets/new-project.png"
+      }
+    ]
+  },
+  {
+    "id": "park-book-park-bench-close",
+    "name": "park-bench-close",
+    "category": "UI",
+    "kind": "image",
+    "source": "assets/park-bench-close.png",
+    "description": "20ページ公園入門書の同梱素材。XRift Studio MCP capture_scene_view",
+    "tags": [
+      "公園",
+      "park",
+      "XRift",
+      "画面",
+      "screenshot"
+    ],
+    "license": "私用教材の同梱素材",
+    "assets": [
+      {
+        "source": "assets/park-bench-close.png",
+        "path": ":/book/assets/park-bench-close.png"
+      }
+    ]
+  },
+  {
+    "id": "park-book-park-empty",
+    "name": "park-empty",
+    "category": "UI",
+    "kind": "image",
+    "source": "assets/park-empty.png",
+    "description": "20ページ公園入門書の同梱素材。XRift Studio MCP capture_scene_view",
+    "tags": [
+      "公園",
+      "park",
+      "XRift",
+      "画面",
+      "screenshot"
+    ],
+    "license": "私用教材の同梱素材",
+    "assets": [
+      {
+        "source": "assets/park-empty.png",
+        "path": ":/book/assets/park-empty.png"
+      }
+    ]
+  },
+  {
+    "id": "park-book-park-final-iso",
+    "name": "park-final-iso",
+    "category": "UI",
+    "kind": "image",
+    "source": "assets/park-final-iso.png",
+    "description": "20ページ公園入門書の同梱素材。XRift Studio MCP capture_scene_view",
+    "tags": [
+      "公園",
+      "park",
+      "XRift",
+      "画面",
+      "screenshot"
+    ],
+    "license": "私用教材の同梱素材",
+    "assets": [
+      {
+        "source": "assets/park-final-iso.png",
+        "path": ":/book/assets/park-final-iso.png"
+      }
+    ]
+  },
+  {
+    "id": "park-book-park-final-spawn",
+    "name": "park-final-spawn",
+    "category": "UI",
+    "kind": "image",
+    "source": "assets/park-final-spawn.png",
+    "description": "20ページ公園入門書の同梱素材。XRift Studio MCP capture_scene_view",
+    "tags": [
+      "公園",
+      "park",
+      "XRift",
+      "画面",
+      "screenshot"
+    ],
+    "license": "私用教材の同梱素材",
+    "assets": [
+      {
+        "source": "assets/park-final-spawn.png",
+        "path": ":/book/assets/park-final-spawn.png"
+      }
+    ]
+  },
+  {
+    "id": "park-book-park-final-wide",
+    "name": "park-final-wide",
+    "category": "UI",
+    "kind": "image",
+    "source": "assets/park-final-wide.png",
+    "description": "20ページ公園入門書の同梱素材。XRift Studio MCP capture_scene_view",
+    "tags": [
+      "公園",
+      "park",
+      "XRift",
+      "画面",
+      "screenshot"
+    ],
+    "license": "私用教材の同梱素材",
+    "assets": [
+      {
+        "source": "assets/park-final-wide.png",
+        "path": ":/book/assets/park-final-wide.png"
+      }
+    ]
+  },
+  {
+    "id": "park-book-park-illustration",
+    "name": "park-illustration",
+    "category": "イラスト",
+    "kind": "image",
+    "source": "assets/park-illustration.png",
+    "description": "20ページ公園入門書の同梱素材。imagegen built-in: bright portrait park illustration; editable title laid out in hon",
+    "tags": [
+      "公園",
+      "park",
+      "illustration",
+      "イラスト"
+    ],
+    "license": "私用教材の同梱素材",
+    "assets": [
+      {
+        "source": "assets/park-illustration.png",
+        "path": ":/book/assets/park-illustration.png"
+      }
+    ]
+  },
+  {
+    "id": "park-book-park-tree-close",
+    "name": "park-tree-close",
+    "category": "UI",
+    "kind": "image",
+    "source": "assets/park-tree-close.png",
+    "description": "20ページ公園入門書の同梱素材。XRift Studio MCP capture_scene_view",
+    "tags": [
+      "公園",
+      "park",
+      "XRift",
+      "画面",
+      "screenshot"
+    ],
+    "license": "私用教材の同梱素材",
+    "assets": [
+      {
+        "source": "assets/park-tree-close.png",
+        "path": ":/book/assets/park-tree-close.png"
+      }
+    ]
+  },
+  {
+    "id": "park-book-recovery",
+    "name": "recovery",
+    "category": "UI",
+    "kind": "image",
+    "source": "assets/recovery.png",
+    "description": "20ページ公園入門書の同梱素材。Copied real local guide screenshot",
+    "tags": [
+      "公園",
+      "park",
+      "XRift",
+      "画面",
+      "screenshot"
+    ],
+    "license": "私用教材の同梱素材",
+    "assets": [
+      {
+        "source": "assets/recovery.png",
+        "path": ":/book/assets/recovery.png"
+      }
+    ]
+  }
+]

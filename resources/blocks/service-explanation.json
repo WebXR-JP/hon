@@ -1,0 +1,113 @@
+{
+  "id": "service-explanation",
+  "name": "サービス・アプリの紹介",
+  "category": "説明",
+  "description": "ブランド、説明文、実画面をまとめたサービス・アプリ紹介用の枠",
+  "tags": [
+    "紹介",
+    "説明文",
+    "ロゴ",
+    "実画面",
+    "service",
+    "app",
+    "brand",
+    "explanation"
+  ],
+  "frames": [
+    {
+      "id": "service-block-learn-01020",
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "width": 174,
+      "height": 87,
+      "text": "",
+      "fontFamily": "Noto Sans JP",
+      "fontSize": 4,
+      "lineHeight": 1.65,
+      "color": "#171c24",
+      "bold": false,
+      "background": "#ffffff",
+      "borderRadius": 4,
+      "borderColor": "#e0dce7",
+      "borderWidth": 0.2
+    },
+    {
+      "id": "service-block-learn-01022",
+      "type": "vector",
+      "asset": "xrift-official-logo-badge",
+      "x": 7,
+      "y": 7,
+      "width": 14,
+      "height": 14
+    },
+    {
+      "id": "service-block-learn-01023",
+      "type": "text",
+      "x": 27,
+      "y": 8,
+      "width": 139,
+      "height": 10,
+      "text": "XRift",
+      "fontFamily": "Noto Sans JP",
+      "fontSize": 16,
+      "lineHeight": 1.25,
+      "color": "#171c24",
+      "bold": true
+    },
+    {
+      "id": "service-block-learn-01025",
+      "type": "text",
+      "x": 7,
+      "y": 29,
+      "width": 72,
+      "height": 49,
+      "text": "XRiftは、URLを開くだけで始められます。PC・スマートフォン・VRヘッドセットに対応し、アカウントを登録せずにゲスト参加できます。",
+      "fontFamily": "Noto Sans JP",
+      "fontSize": 10.5,
+      "lineHeight": 1.55,
+      "color": "#171c24",
+      "bold": false
+    },
+    {
+      "id": "service-block-learn-01026",
+      "type": "image",
+      "source": "assets/live/xrift-intro.jpg",
+      "x": 87,
+      "y": 29,
+      "width": 80,
+      "height": 46.32,
+      "fit": "contain"
+    },
+    {
+      "id": "service-block-learn-01027",
+      "type": "text",
+      "x": 87,
+      "y": 77,
+      "width": 80,
+      "height": 5,
+      "text": "XRiftの画面例",
+      "fontFamily": "Noto Sans JP",
+      "fontSize": 7.3,
+      "lineHeight": 1.2,
+      "color": "#625d68",
+      "bold": false
+    },
+    {
+      "id": "service-block-service-divider-01020",
+      "type": "vector",
+      "asset": "editorial-rule",
+      "x": 7,
+      "y": 22,
+      "width": 160,
+      "height": 5,
+      "color": "#ece8f1"
+    }
+  ],
+  "assets": [
+    {
+      "source": "assets/live/xrift-intro.jpg",
+      "path": ":/book/assets/live/xrift-intro.jpg"
+    }
+  ]
+}

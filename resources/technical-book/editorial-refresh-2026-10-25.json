@@ -1,0 +1,200 @@
+{
+  "date": "2026-10-25",
+  "book": "はじめてのXRift Studio",
+  "pageCount": 24,
+  "scope": "Existing beginner book: short concrete prose, small seaside example, no large town tutorial",
+  "sourceContext": "Lantern Town / Pera Town authoring conversation; no application screenshots fabricated",
+  "modifiedTextFrames": [
+    {
+      "pageKey": "studio-role",
+      "frameId": "learn-01025",
+      "before": "XRiftは、URLを開くだけで始められます。PC・スマートフォン・VRヘッドセットに対応し、アカウントを登録せずにゲスト参加できます。",
+      "after": "XRiftは、作ったワールドを訪れて遊ぶ場所です。URLから開き、PCやスマートフォン、VRヘッドセットで参加できます。ゲストとして入ることもできます。"
+    },
+    {
+      "pageKey": "studio-role",
+      "frameId": "learn-01033",
+      "before": "XRift Studioでは、3Dモデルを配置してワールドを作れます。地形・空・海を設定し、Playで歩いて確かめながら編集できます。",
+      "after": "XRift Studioは、ワールドを作るためのエディターです。この本では、空と海を整え、木やベンチを置いて、小さな海辺の休憩所を作ります。"
+    },
+    {
+      "pageKey": "setup",
+      "frameId": "learn-00669",
+      "before": "XRift Studioで3Dモデルを並べ、ワールドを作ります。まずブラウザでエディターを開きます。",
+      "after": "海が見える場所に、木とベンチを置いてみましょう。空の色や物の向きを少しずつ変え、歩いて確かめながら、自分の好きな景色に近づけます。"
+    },
+    {
+      "pageKey": "material-color",
+      "frameId": "learn-00904",
+      "before": "ピンクになっても、位置・大きさ・面の数は同じです。同じマテリアルを使う物には変更が一緒に反映されます。次はこの表面に画像を使ってみましょう。",
+      "after": "Boxがピンクに変わったら成功です。位置や大きさはそのままで、表面の色だけが変わります。同じマテリアルを使う物も一緒に変わることを覚えておきましょう。"
+    },
+    {
+      "pageKey": "basic-texture",
+      "frameId": "learn-00923",
+      "before": "各面に絵が出ますが、形は立方体です。上下が逆なら、画像のテクスチャ設定で「上下を反転する」を切り替えて確認します。\n\n使う画像：うさぎ\n設定後：Box（立方体）の面に絵が見える",
+      "after": "Boxの面にうさぎの絵が見えたら成功です。画像を貼っても、形は立方体のままです。絵が逆さなら、画像の設定で「上下を反転する」を切り替えて確かめます。"
+    },
+    {
+      "pageKey": "duplicate-organize",
+      "frameId": "learn-00684",
+      "before": "練習用のBox（立方体）で、形を変える操作と複製を試します。選んでいるEntityの名前をインスペクターで確かめながら進めましょう。",
+      "after": "Box（立方体）を使って、大きさや向きを変え、複製を試します。一度に全部を変えず、一つ操作するたびに画面を見ると、変化をつかみやすくなります。"
+    },
+    {
+      "pageKey": "park-light",
+      "frameId": "learn-00428",
+      "before": "暗い背景が青空と雲に変わります。見上げたり振り向いたりして確かめましょう。\n\nBox（立方体）や島の形は変わりません。物を照らす明るさは、あとでLightを調整します。\n\nSkybox Shaderの一覧で「High Cirrus · 高層の巻雲」を選択",
+      "after": "背景に青空と雲が現れます。見上げたり振り向いたりして、空に包まれる感じを確かめましょう。\n\nSkyboxは、景色の雰囲気を決める背景です。地面やBoxの形は変わりません。物を照らす明るさは、あとでLightを調整します。"
+    },
+    {
+      "pageKey": "park-floor",
+      "frameId": "learn-00440",
+      "before": "アセット → 外部から追加 → 地形（Terrain）で「島」を選び、シーンに追加します。完成例は幅100・奥行100の島です。まず草を増やさず、形を確認します。",
+      "after": "アセット → 外部から追加 → 地形（Terrain）で「島」を選び、シーンに追加します。作例は幅100・奥行100です。まず地形だけを置き、海に囲まれた形を眺めましょう。"
+    },
+    {
+      "pageKey": "park-floor",
+      "frameId": "learn-00443",
+      "before": "Terrainを選び、「高さを揃える」ブラシで中心X:0 / Z:27付近を平らにします。完成例は高さ3.8・半径8。急な境目を滑らかにし、歩く場所を確保します。",
+      "after": "Terrainを選び、「高さを揃える」ブラシで中心X:0 / Z:27付近を平らにします。作例は高さ3.8・半径8です。急な境目を滑らかにして、ベンチを置き、歩ける場所を作ります。"
+    },
+    {
+      "pageKey": "park-plan",
+      "frameId": "learn-00699",
+      "before": "大きなPlane（平面）にWater Shaderを割り当て、島の周りに海を作ります。海の高さはTerrainと別に調整できます。",
+      "after": "島の周りに海を広げると、景色に奥行きが生まれます。大きなPlane（平面）にWater Shaderを設定します。海面と地面の高さは、別々に調整できます。"
+    },
+    {
+      "pageKey": "park-plan",
+      "frameId": "learn-00710",
+      "before": "PlaneのMesh Rendererに追加した海のマテリアルを指定します。海面のColliderは外し、分割のないPlaneでは波の変位を0にします。この海は景観で、泳ぐ機能は付きません。\n\nWater Shaderの一覧で「南国の浅い入り江」を選択",
+      "after": "PlaneのMesh Rendererで、追加した海のマテリアルを指定します。海面のColliderは外し、分割のないPlaneでは波の変位を0にします。\n\nこの海は景観用です。泳ぐ機能は付いていません。"
+    },
+    {
+      "pageKey": "light-hdri",
+      "frameId": "learn-00725",
+      "before": "完成例は強さ2.4、色#fff7edです。物が暗すぎたり白く飛んだりしないよう調整します。背景の空を変えただけでは、ライトの向きは変わりません。",
+      "after": "作例は強さ2.4、色#fff7edです。木やベンチが暗すぎず、明るい面も白く飛ばない程度に整えます。空と物の色を一緒に眺め、少しずつ調整しましょう。\n\n空の背景を変えても、ライトの向きは変わりません。"
+    },
+    {
+      "pageKey": "import-assets",
+      "frameId": "learn-00468",
+      "before": "好きなオブジェクトには、作成済みのモデルも使えます。まず配布元・利用条件・ファイル形式を確かめ、必要な素材だけプロジェクトへ取り込みましょう。",
+      "after": "自分で形を作るほかに、配布されている3Dモデルも使えます。置いてみたい物を一つ選び、配布元・利用条件・ファイル形式を確かめてから取り込みましょう。"
+    },
+    {
+      "pageKey": "park-models",
+      "frameId": "learn-00808",
+      "before": "海と島ができたら、好きなモデルを置いてみましょう。ベンチと木は配置例です。岩や小物など、使いたい素材を選んでも構いません。",
+      "after": "海が見える場所に、好きな物を置きましょう。作例ではベンチと木を使います。まず一つ置き、向きや大きさを整えてから、周りの景色を足していきます。"
+    },
+    {
+      "pageKey": "park-models",
+      "frameId": "learn-00818",
+      "before": "例のベンチは1.4倍・Y回転180°、木は1.4倍です。好きな向きや数を試し、通路を空けましょう。このベンチは景観用モデルで、着席機能は別途設定が必要です。",
+      "after": "作例のベンチは1.4倍・Y回転180°、木は1.4倍です。海が見える向きにし、手前には歩く余白を残しましょう。\n\nこのベンチは景観用です。座れるようにするには、別途設定が必要です。"
+    },
+    {
+      "pageKey": "park-placement",
+      "frameId": "learn-00501",
+      "before": "モデルの原点は、必ずしも底面にありません。好きな物を置いたら、浮き・埋まりと通路を確認します。表の数値はベンチと木の配置例で、ほかの素材では調整してください。",
+      "after": "ベンチの脚が地面に付き、木が通り道をふさいでいないか、近づいて見てみましょう。モデルの原点は底面とは限りません。表の数値はこの作例の目安です。"
+    },
+    {
+      "pageKey": "park-placement",
+      "frameId": "learn-00530",
+      "before": "次はp21で床と開始位置を確認し、p22で歩いてみましょう。",
+      "after": "次はp{p:collider-spawn}で床と開始位置を設定し、p{p:play}で実際に歩いてみましょう。"
+    },
+    {
+      "pageKey": "park-placement",
+      "frameId": "learn-00531",
+      "before": "確認できたら、p23「作品情報と公開先の設定方法」から公開へ。",
+      "after": "歩いて確認できたら、p{p:publish-prepare}「作品情報と公開先の設定方法」から公開へ進みます。"
+    },
+    {
+      "pageKey": "collider-spawn",
+      "frameId": "learn-00536",
+      "before": "完成した景色の中を歩けるよう、地面のColliderと開始位置を確認します。好きな物を置いた場所へ進めるよう、陸上に入口を決めましょう。",
+      "after": "訪れた人が、最初にどこへ立つかを決めます。海とベンチが見えて、そこから自然に歩き出せる陸上の場所を選びましょう。床のColliderも確認します。"
+    },
+    {
+      "pageKey": "collider-spawn",
+      "frameId": "learn-00546",
+      "before": "完成例は位置X:0 / Y:3.85 / Z:24、親EntityのY回転180°です。実際の地面の高さに合わせ、Playで開始時の向きと着地を確かめます。",
+      "after": "作例は位置X:0 / Y:3.85 / Z:24、親EntityのY回転180°です。地面の高さに合わせ、Playで着地と向きを確かめます。\n\nジャンプせずに、ベンチの前まで歩けるか確認しましょう。"
+    },
+    {
+      "pageKey": "play",
+      "frameId": "learn-00551",
+      "before": "編集カメラの見え方と、訪問者の目線は違います。Playで開始位置から歩き、地面、通路、海への視線を順に確認しましょう。",
+      "after": "訪れる人の高さから、景色を見てみましょう。編集カメラで眺めるときとは、物の大きさや道の広さが違って感じられます。開始位置からベンチまで歩いて確かめます。"
+    },
+    {
+      "pageKey": "play",
+      "frameId": "learn-00559",
+      "before": "Playを押し、操作案内に従って歩きます。床をすり抜けないか、置いた物が通路をふさいでいないか、近づいたときの大きさが自然かを確かめます。",
+      "after": "Playを押し、操作案内に従って歩きます。地面にきちんと立てるか、木やベンチに道をふさがれていないかを見ましょう。近くで見た大きさや、海の見え方も確かめます。"
+    },
+    {
+      "pageKey": "play",
+      "frameId": "learn-00562",
+      "before": "岸辺の転落や暗い場所を見直し、変更後にもう一度Playします。歩いて問題がなければ、p23から公開へ進みましょう。",
+      "after": "気になる場所を一つ見つけたら、編集へ戻って直し、もう一度同じ道を歩きます。\n歩きやすさと見え方が整ったら、p{p:publish-prepare}から公開へ進みましょう。"
+    },
+    {
+      "pageKey": "publish-prepare",
+      "frameId": "learn-00745",
+      "before": "歩いて確認できたら、作品の紹介を用意しましょう。タイトルと説明、サムネイルを自分のワールドに合わせて整えます。",
+      "after": "できあがった場所を、短い言葉と一枚の画像で紹介しましょう。見た人が「ここで過ごしてみたい」と思えるように、ワールドの特徴を伝えます。"
+    },
+    {
+      "pageKey": "publish-prepare",
+      "frameId": "learn-00753",
+      "before": "どんな場所を作ったか、説明に書いてみましょう。空・海・好きな物が伝わるサムネイルを選び、使ったモデルの配布元と利用条件も確認します。",
+      "after": "例えば「海を眺めてひと息つける、小さな休憩所です」。どこで何を楽しめるかを、一文で書いてみましょう。\n\nサムネイルには、自分のワールドで撮った、空・海・好きな物が見える一枚を選びます。モデルの配布元と利用条件も確認します。"
+    },
+    {
+      "pageKey": "invite",
+      "frameId": "learn-00840",
+      "before": "自分のワールドをXRiftで開き、入って歩いてみましょう。友達と会うときは、同じインスタンス（部屋）に参加します。",
+      "after": "公開したら、まず自分で訪れてみましょう。読み込みを待ち、景色や歩きやすさを確かめたら、友達にも同じ場所へ来てもらいましょう。"
+    },
+    {
+      "pageKey": "invite",
+      "frameId": "learn-00848",
+      "before": "公開したワールドのURLを開き、インスタンスを選ぶか新しく作ります。入室したら、島を歩いて好きな物を眺めてみましょう。",
+      "after": "ワールドのURLを開き、インスタンス（部屋）を選ぶか新しく作ります。入室したら、開始位置からベンチまで歩いてみましょう。画像だけでなく、実際に入れることを確かめます。"
+    },
+    {
+      "pageKey": "sources",
+      "frameId": "learn-00617",
+      "before": "基本操作に対応する公開動画8本のリンクを収録。Terrain・海の手順は本文で説明し、未公開動画へのリンクは設けていません。",
+      "after": "基本操作に対応する公開動画6本のリンクを収録しています。Terrain・海・公開の手順は本文で説明します。未公開動画へのリンクは設けていません。"
+    }
+  ],
+  "cover": {
+    "file": "assets/seaside-cover-art-v2.png",
+    "tool": "built-in image_gen",
+    "purpose": "Concept illustration for the book cover; not the completed exercise or a screenshot",
+    "prompt": "cover-prompt-v2.txt",
+    "sha256": "749c566b3ac9dc07824a0b0311528a24eed69cfdb491ae0e26917f585867f563",
+    "processing": "Copied without raster modification; title and official logos placed by HON",
+    "licenseNote": "AI-generated illustration. Official brand assets retain their separate conditions."
+  },
+  "preserved": [
+    "24 pages and stable IDs",
+    "7 chapters",
+    "6 published video links",
+    "9 built-in template IDs",
+    "original screenshots and exercise project",
+    "official logos",
+    "existing seaside-cover-art.png",
+    "C++ and QML"
+  ],
+  "referencesFixed": [
+    "park-placement: collider-spawn, play, publish-prepare",
+    "play: publish-prepare"
+  ]
+}

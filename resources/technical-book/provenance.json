@@ -1,0 +1,254 @@
+{
+  "title": "はじめてのXRift Studio 小さな公園をつくって公開しよう",
+  "pages": 26,
+  "date": "2026-10-01",
+  "manuscript": [
+    "scripts/make-tech-book.py",
+    "scripts/studio_screenshot_manuscript.py"
+  ],
+  "sources": [
+    "https://github.com/WebXR-JP/xrift-handson-2026-04",
+    "https://webxr-jp.github.io/xrift-studio/",
+    "https://webxr-jp.github.io/xrift-studio/guide/publishing.html"
+  ],
+  "editorialSkill": "local editorial skill (private path removed for publication)",
+  "captureRecord": "guide-captures.json",
+  "cropRecord": "guide-crops.json",
+  "publication": "Not uploaded; publish confirmation screenshots captured. Awaiting authorization for final publication screenshots.",
+  "assets": [
+    {
+      "file": "assets/guide-ambient-enabled-detail-972-170-1265-333.png",
+      "sha256": "4d7a6852b67ff2971151623d0cab95bb1137d6831344d32c8414322433bc608b",
+      "method": "XRift Studio real screenshot / crop / generated thumbnail"
+    },
+    {
+      "file": "assets/guide-ambient-toggle-detail-972-170-1265-333.png",
+      "sha256": "3785758111b3f745a3842afb3a3774b16b9797a3a43e618eab96902a888c509f",
+      "method": "XRift Studio real screenshot / crop / generated thumbnail"
+    },
+    {
+      "file": "assets/guide-bench-leg1-detail-965-130-1263-414.png",
+      "sha256": "4a09881ec6984bf1767cba903ca8f769aeab45cb93e83bdf21137b746dff5209",
+      "method": "XRift Studio real screenshot / crop / generated thumbnail"
+    },
+    {
+      "file": "assets/guide-bench-leg2-detail-965-130-1263-414.png",
+      "sha256": "c11b7d988d7ee1573b1e0dbc264262917712eb7b9ed70b362f1a1e83036f568d",
+      "method": "XRift Studio real screenshot / crop / generated thumbnail"
+    },
+    {
+      "file": "assets/guide-bench-seat-detail-965-130-1263-414.png",
+      "sha256": "c3e1b136efa7b73accd9975dc48c1d2dbb5a476e91a284e31038e66fffbc4759",
+      "method": "XRift Studio real screenshot / crop / generated thumbnail"
+    },
+    {
+      "file": "assets/guide-bench-seat-detail-966-650-1264-740.png",
+      "sha256": "c3f9b677f64860850a71dde562a43c4651f3440489614aabafbd7bad09476e79",
+      "method": "XRift Studio real screenshot / crop / generated thumbnail"
+    },
+    {
+      "file": "assets/guide-brown-material-detail-971-646-1264-785.png",
+      "sha256": "7a2e6e2cce1d39305e15407e455a4caf554d93de05a9d14e489da2ee1343b3f6",
+      "method": "XRift Studio real screenshot / crop / generated thumbnail"
+    },
+    {
+      "file": "assets/guide-create-entity-detail-855-31-1267-576.png",
+      "sha256": "6e19cfad0248cc199d0466ebc4b0a117e22c46681f2329d5478005129b009a8e",
+      "method": "XRift Studio real screenshot / crop / generated thumbnail"
+    },
+    {
+      "file": "assets/guide-create-name-detail-250-96-1037-775.png",
+      "sha256": "359253b2f21b34fe10fbf9f69234598eaa460da15acbf7e8005487acaf9781b0",
+      "method": "XRift Studio real screenshot / crop / generated thumbnail"
+    },
+    {
+      "file": "assets/guide-download-detail-636-157-1200-656.png",
+      "sha256": "889ea245fdb8ea0f7c5574f03bc183e68eb11c91d5ce6c248b750818fb8a532c",
+      "method": "Official site screenshot"
+    },
+    {
+      "file": "assets/guide-floor-collider-detail-970-463-1265-605.png",
+      "sha256": "fde6088afe623be4fc32d67bdd6ee447363de27d954fc45419e20cef40aa3d16",
+      "method": "XRift Studio real screenshot / crop / generated thumbnail"
+    },
+    {
+      "file": "assets/guide-floor-size-detail-0-88-281-367.png",
+      "sha256": "3799ddaae4cb91d32c85ac75fc2cca4b4bba7c71c6aaebfa2dc475c69c3fa614",
+      "method": "XRift Studio real screenshot / crop / generated thumbnail"
+    },
+    {
+      "file": "assets/guide-floor-size-detail-281-123-961-586.png",
+      "sha256": "8c447150a4cefe450c6dc4d8bd00960cba4beb2b3e6f7cefed785b24d823e104",
+      "method": "XRift Studio real screenshot / crop / generated thumbnail"
+    },
+    {
+      "file": "assets/guide-floor-size-detail-965-130-1263-414.png",
+      "sha256": "de064ccc1cbe7ef04332c80db3b193c766087326681d78f0a19584db4ad9f514",
+      "method": "XRift Studio real screenshot / crop / generated thumbnail"
+    },
+    {
+      "file": "assets/guide-grass-material-detail-971-646-1264-785.png",
+      "sha256": "b06d5e68af78d9898df18c5e1be4580c9aaea80adf1e2e0ed2ee959923a8e872",
+      "method": "XRift Studio real screenshot / crop / generated thumbnail"
+    },
+    {
+      "file": "assets/guide-green-picker.png",
+      "sha256": "6aa258af49e824b66840d5f26215b39f3ac606100adfee766d0fb1712cc19528",
+      "method": "XRift Studio real screenshot / crop / generated thumbnail"
+    },
+    {
+      "file": "assets/guide-leaf-color-detail-970-603-1264-738.png",
+      "sha256": "e51fbec0e0cc22314f8e3af03709fef208584c418fb9dad251290cff02f4443c",
+      "method": "XRift Studio real screenshot / crop / generated thumbnail"
+    },
+    {
+      "file": "assets/guide-leaves-transform-detail-965-130-1263-414.png",
+      "sha256": "1d6b2cdd671d756d6981a31c992d0bb57868ba358676383d7d87772eaaf96d47",
+      "method": "XRift Studio real screenshot / crop / generated thumbnail"
+    },
+    {
+      "file": "assets/guide-material-actions-detail-281-588-450-628.png",
+      "sha256": "b99e678599c7064cbebd8107d8ec327c52935a5b7776f3290cb5a56ff69e9799",
+      "method": "XRift Studio real screenshot / crop / generated thumbnail"
+    },
+    {
+      "file": "assets/guide-material-actions-detail-350-176-658-347.png",
+      "sha256": "498d114b8e33f4a3a46e72ab09e55922df8920bd3c6ebdd5dc53cddbb07b0f50",
+      "method": "XRift Studio real screenshot / crop / generated thumbnail"
+    },
+    {
+      "file": "assets/guide-material-dropdown-detail-970-632-1264-831.png",
+      "sha256": "c4d585b06b27b062f8057e4473504404b23e4cd20fb5d24a4483143b8fd0ff0d",
+      "method": "XRift Studio real screenshot / crop / generated thumbnail"
+    },
+    {
+      "file": "assets/guide-material-rename-detail-782-660-950-748.png",
+      "sha256": "0698bc1b4a2c4128e2e20201efb4c0d895eaa0cda242e4e85c6b3ffb75c8bd9d",
+      "method": "XRift Studio real screenshot / crop / generated thumbnail"
+    },
+    {
+      "file": "assets/guide-new-material-menu-detail-281-588-746-628.png",
+      "sha256": "7eb26bb7d440f095baf12875f8c6a6d32dd88ecb4ebc89a33febaeabbcd9e6b7",
+      "method": "XRift Studio real screenshot / crop / generated thumbnail"
+    },
+    {
+      "file": "assets/guide-new-material-menu-detail-725-180-1018-322.png",
+      "sha256": "df00274779585d26561c1a798e76da1a2821be80655dc399ab7308a76ae43545",
+      "method": "XRift Studio real screenshot / crop / generated thumbnail"
+    },
+    {
+      "file": "assets/guide-park-thumbnail.png",
+      "sha256": "a3630b6fd442f27c4413d62b23edb849a52a83f2b1a40519a7147ffc0383b071",
+      "method": "XRift Studio real screenshot / crop / generated thumbnail"
+    },
+    {
+      "file": "assets/guide-path-transform-detail-281-123-961-586.png",
+      "sha256": "16fcc1d21a278281bdfa513634d0abaaeaadd7efe17077ef40b73491899bf546",
+      "method": "XRift Studio real screenshot / crop / generated thumbnail"
+    },
+    {
+      "file": "assets/guide-path-transform-detail-965-130-1263-414.png",
+      "sha256": "57c198798c57b8ad374b59943af504dd42c345dbc683ea2a7b8bdf8db293ea97",
+      "method": "XRift Studio real screenshot / crop / generated thumbnail"
+    },
+    {
+      "file": "assets/guide-play-move-detail-281-87-962-586.png",
+      "sha256": "d8424bfd6277327aad324d732c8c1824653527c0cb5d27ba3590af8b7026f096",
+      "method": "XRift Studio real screenshot / crop / generated thumbnail"
+    },
+    {
+      "file": "assets/guide-play-ready-detail-281-87-962-586.png",
+      "sha256": "19845741df0f7bc8cf4a249f4e708516cb74b7129b5a389ac5cd1f14840dd01e",
+      "method": "XRift Studio real screenshot / crop / generated thumbnail"
+    },
+    {
+      "file": "assets/guide-play-release-detail-281-87-962-586.png",
+      "sha256": "26c02ef163814c6c2bb0907b5d9724f9f171de1215997b922bf7b10367b22b5f",
+      "method": "XRift Studio real screenshot / crop / generated thumbnail"
+    },
+    {
+      "file": "assets/guide-play-stop-detail-663-31-1273-86.png",
+      "sha256": "271914fcdeb4ec32ef8469c9abad4a8717d868353ebbf981a2126f54b6fc1c60",
+      "method": "XRift Studio real screenshot / crop / generated thumbnail"
+    },
+    {
+      "file": "assets/guide-primitives-detail-855-89-1150-560.png",
+      "sha256": "e43197e9d5234135ffc0125f514d80f5e18a801dd3d35644c12ed24efe6e643b",
+      "method": "XRift Studio real screenshot / crop / generated thumbnail"
+    },
+    {
+      "file": "assets/guide-publish-information-detail-352-208-913-420.png",
+      "sha256": "703cf01869c9d703125a0a7ffcfe855b9ae2f8a527bc67f7d2134577ae06c0f9",
+      "method": "XRift Studio real screenshot / crop / generated thumbnail"
+    },
+    {
+      "file": "assets/guide-publish-information-detail-352-435-913-653.png",
+      "sha256": "4a5e1a8dae30eca666c9b234f91201a636ca461ff83a983d0224a77f9ca21d8c",
+      "method": "XRift Studio real screenshot / crop / generated thumbnail"
+    },
+    {
+      "file": "assets/guide-sand-material-detail-971-646-1264-785.png",
+      "sha256": "29a43e1650289b5e2d7864a3d7c8bacdf0f481e54d167f0ca316dfaa5108ef7f",
+      "method": "XRift Studio real screenshot / crop / generated thumbnail"
+    },
+    {
+      "file": "assets/guide-scene-settings-detail-39-787-81-831.png",
+      "sha256": "2396bf912337604eb2db9573339ea4c626960f02b1df933d5690e68ab5bda69f",
+      "method": "XRift Studio real screenshot / crop / generated thumbnail"
+    },
+    {
+      "file": "assets/guide-sky-enabled-detail-971-386-1265-609.png",
+      "sha256": "33c1da586d1989f2dd5519dc987754e8fdd88ccc5f7c26fcea1134b5a913e21e",
+      "method": "XRift Studio real screenshot / crop / generated thumbnail"
+    },
+    {
+      "file": "assets/guide-spawn-position-detail-965-130-1263-414.png",
+      "sha256": "95f3c050dd9303cccb804342e74de30c1f9da462d61db3be355ffe224ad434f6",
+      "method": "XRift Studio real screenshot / crop / generated thumbnail"
+    },
+    {
+      "file": "assets/guide-spawn-select-detail-0-210-281-368.png",
+      "sha256": "25150b97afd3eca72709c95141dd8657b364b07a61b22c175ff64fc1c74d0c24",
+      "method": "XRift Studio real screenshot / crop / generated thumbnail"
+    },
+    {
+      "file": "assets/guide-thumbnail-ready-detail-350-739-934-809.png",
+      "sha256": "c7a21352e9631cc4a30782c6c3ef3bd51615e554942d44a3cc6fece47a5b0b4c",
+      "method": "XRift Studio real screenshot / crop / generated thumbnail"
+    },
+    {
+      "file": "assets/guide-thumbnail-ready-detail-352-435-913-653.png",
+      "sha256": "23bdbbb60c4aae58d6b56aa0a0d2d919318d0e26148fd2eb0a8f74706a7e595c",
+      "method": "XRift Studio real screenshot / crop / generated thumbnail"
+    },
+    {
+      "file": "assets/guide-trunk-brown-detail-971-616-1264-702.png",
+      "sha256": "405f96c42c20dd1aead14bf799ba74883a1944b1d9aef3ee001fd843c0d41992",
+      "method": "XRift Studio real screenshot / crop / generated thumbnail"
+    },
+    {
+      "file": "assets/guide-trunk-transform-detail-965-130-1263-414.png",
+      "sha256": "8701dd06007a12bd6adaca0cf10bbe8612012e987764e5a3de144770c749add1",
+      "method": "XRift Studio real screenshot / crop / generated thumbnail"
+    },
+    {
+      "file": "assets/guide-studio-icon.png",
+      "method": "Official Studio icon copied without alteration",
+      "source": "https://github.com/WebXR-JP/xrift-studio/blob/main/src-tauri/icons/128x128%402x.png"
+    }
+  ],
+  "verification": {
+    "nativePDFExport": "passed",
+    "nativePageImages": 24,
+    "nativeCatalogExport": "93 templates passed",
+    "textOnlyPages": 0,
+    "missingImageFiles": 0,
+    "imageFrames": 51,
+    "yomiyasuScore": 95
+  },
+  "brandSources": [
+    "https://xrift.net/assets",
+    "https://xrift.net/xrift.svg",
+    "https://github.com/WebXR-JP/xrift-studio/blob/main/src-tauri/icons/128x128%402x.png"
+  ]
+}

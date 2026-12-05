@@ -1,0 +1,3011 @@
+[
+  {
+    "id": "cube",
+    "name": "立方体",
+    "category": "3D",
+    "description": "Cube",
+    "tags": [
+      "Cube",
+      "立方体",
+      "cube"
+    ],
+    "kind": "vector",
+    "license": "hon original vector geometry",
+    "paths": [
+      {
+        "commands": [
+          [
+            "M",
+            50,
+            14
+          ],
+          [
+            "L",
+            82,
+            31
+          ],
+          [
+            "L",
+            82,
+            69
+          ],
+          [
+            "L",
+            50,
+            88
+          ],
+          [
+            "L",
+            18,
+            69
+          ],
+          [
+            "L",
+            18,
+            31
+          ],
+          [
+            "L",
+            50,
+            14
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      },
+      {
+        "commands": [
+          [
+            "M",
+            18,
+            31
+          ],
+          [
+            "L",
+            50,
+            50
+          ],
+          [
+            "L",
+            82,
+            31
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      },
+      {
+        "commands": [
+          [
+            "M",
+            50,
+            50
+          ],
+          [
+            "L",
+            50,
+            88
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      }
+    ]
+  },
+  {
+    "id": "camera",
+    "name": "カメラ",
+    "category": "3D",
+    "description": "Camera",
+    "tags": [
+      "Camera",
+      "カメラ",
+      "camera"
+    ],
+    "kind": "vector",
+    "license": "hon original vector geometry",
+    "paths": [
+      {
+        "commands": [
+          [
+            "R",
+            16,
+            28,
+            54,
+            44
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      },
+      {
+        "commands": [
+          [
+            "M",
+            70,
+            42
+          ],
+          [
+            "L",
+            88,
+            30
+          ],
+          [
+            "L",
+            88,
+            70
+          ],
+          [
+            "L",
+            70,
+            58
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      },
+      {
+        "commands": [
+          [
+            "E",
+            30,
+            36,
+            26,
+            26
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      }
+    ]
+  },
+  {
+    "id": "light",
+    "name": "ライト",
+    "category": "3D",
+    "description": "Light",
+    "tags": [
+      "Light",
+      "ライト",
+      "light"
+    ],
+    "kind": "vector",
+    "license": "hon original vector geometry",
+    "paths": [
+      {
+        "commands": [
+          [
+            "E",
+            30,
+            20,
+            40,
+            40
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      },
+      {
+        "commands": [
+          [
+            "M",
+            37,
+            60
+          ],
+          [
+            "L",
+            37,
+            74
+          ],
+          [
+            "L",
+            63,
+            74
+          ],
+          [
+            "L",
+            63,
+            60
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      },
+      {
+        "commands": [
+          [
+            "M",
+            40,
+            84
+          ],
+          [
+            "L",
+            60,
+            84
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      },
+      {
+        "commands": [
+          [
+            "M",
+            50,
+            5
+          ],
+          [
+            "L",
+            50,
+            12
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      },
+      {
+        "commands": [
+          [
+            "M",
+            12,
+            39
+          ],
+          [
+            "L",
+            23,
+            39
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      },
+      {
+        "commands": [
+          [
+            "M",
+            77,
+            39
+          ],
+          [
+            "L",
+            88,
+            39
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      }
+    ]
+  },
+  {
+    "id": "material",
+    "name": "マテリアル",
+    "category": "3D",
+    "description": "Material",
+    "tags": [
+      "Material",
+      "マテリアル",
+      "material"
+    ],
+    "kind": "vector",
+    "license": "hon original vector geometry",
+    "paths": [
+      {
+        "commands": [
+          [
+            "E",
+            18,
+            18,
+            64,
+            64
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      },
+      {
+        "commands": [
+          [
+            "M",
+            20,
+            58
+          ],
+          [
+            "Q",
+            50,
+            10,
+            79,
+            42
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      },
+      {
+        "commands": [
+          [
+            "M",
+            35,
+            76
+          ],
+          [
+            "Q",
+            56,
+            40,
+            77,
+            58
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      }
+    ]
+  },
+  {
+    "id": "texture",
+    "name": "テクスチャ",
+    "category": "3D",
+    "description": "Texture",
+    "tags": [
+      "Texture",
+      "テクスチャ",
+      "texture"
+    ],
+    "kind": "vector",
+    "license": "hon original vector geometry",
+    "paths": [
+      {
+        "commands": [
+          [
+            "R",
+            18,
+            18,
+            64,
+            64
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      },
+      {
+        "commands": [
+          [
+            "R",
+            18,
+            18,
+            32,
+            32
+          ],
+          [
+            "R",
+            50,
+            50,
+            32,
+            32
+          ]
+        ],
+        "fill": "currentColor",
+        "stroke": "currentColor",
+        "width": 3
+      }
+    ]
+  },
+  {
+    "id": "mesh",
+    "name": "メッシュ",
+    "category": "3D",
+    "description": "Mesh",
+    "tags": [
+      "Mesh",
+      "メッシュ",
+      "mesh"
+    ],
+    "kind": "vector",
+    "license": "hon original vector geometry",
+    "paths": [
+      {
+        "commands": [
+          [
+            "M",
+            50,
+            14
+          ],
+          [
+            "L",
+            84,
+            73
+          ],
+          [
+            "L",
+            16,
+            73
+          ],
+          [
+            "L",
+            50,
+            14
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      },
+      {
+        "commands": [
+          [
+            "M",
+            33,
+            44
+          ],
+          [
+            "L",
+            67,
+            44
+          ],
+          [
+            "L",
+            50,
+            73
+          ],
+          [
+            "L",
+            33,
+            44
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      },
+      {
+        "commands": [
+          [
+            "M",
+            50,
+            14
+          ],
+          [
+            "L",
+            50,
+            73
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      },
+      {
+        "commands": [
+          [
+            "M",
+            16,
+            73
+          ],
+          [
+            "L",
+            67,
+            44
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      },
+      {
+        "commands": [
+          [
+            "M",
+            84,
+            73
+          ],
+          [
+            "L",
+            33,
+            44
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      }
+    ]
+  },
+  {
+    "id": "scene",
+    "name": "シーン",
+    "category": "3D",
+    "description": "Scene",
+    "tags": [
+      "Scene",
+      "シーン",
+      "scene"
+    ],
+    "kind": "vector",
+    "license": "hon original vector geometry",
+    "paths": [
+      {
+        "commands": [
+          [
+            "R",
+            10,
+            14,
+            80,
+            72
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      },
+      {
+        "commands": [
+          [
+            "M",
+            10,
+            30
+          ],
+          [
+            "L",
+            90,
+            30
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      },
+      {
+        "commands": [
+          [
+            "M",
+            22,
+            68
+          ],
+          [
+            "L",
+            39,
+            45
+          ],
+          [
+            "L",
+            53,
+            65
+          ],
+          [
+            "L",
+            67,
+            42
+          ],
+          [
+            "L",
+            82,
+            68
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      },
+      {
+        "commands": [
+          [
+            "E",
+            23,
+            37,
+            9,
+            9
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      }
+    ]
+  },
+  {
+    "id": "world",
+    "name": "ワールド",
+    "category": "3D",
+    "description": "World",
+    "tags": [
+      "World",
+      "ワールド",
+      "world"
+    ],
+    "kind": "vector",
+    "license": "hon original vector geometry",
+    "paths": [
+      {
+        "commands": [
+          [
+            "E",
+            15,
+            15,
+            70,
+            70
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      },
+      {
+        "commands": [
+          [
+            "E",
+            34,
+            15,
+            32,
+            70
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      },
+      {
+        "commands": [
+          [
+            "M",
+            15,
+            50
+          ],
+          [
+            "L",
+            85,
+            50
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      },
+      {
+        "commands": [
+          [
+            "M",
+            23,
+            29
+          ],
+          [
+            "Q",
+            50,
+            43,
+            77,
+            29
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      },
+      {
+        "commands": [
+          [
+            "M",
+            23,
+            71
+          ],
+          [
+            "Q",
+            50,
+            58,
+            77,
+            71
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      }
+    ]
+  },
+  {
+    "id": "browser",
+    "name": "ブラウザー",
+    "category": "Web",
+    "description": "Browser",
+    "tags": [
+      "Browser",
+      "ブラウザー",
+      "browser"
+    ],
+    "kind": "vector",
+    "license": "hon original vector geometry",
+    "paths": [
+      {
+        "commands": [
+          [
+            "R",
+            12,
+            16,
+            76,
+            68
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      },
+      {
+        "commands": [
+          [
+            "M",
+            12,
+            33
+          ],
+          [
+            "L",
+            88,
+            33
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      },
+      {
+        "commands": [
+          [
+            "E",
+            19,
+            23,
+            3,
+            3
+          ],
+          [
+            "E",
+            28,
+            23,
+            3,
+            3
+          ],
+          [
+            "E",
+            37,
+            23,
+            3,
+            3
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      }
+    ]
+  },
+  {
+    "id": "cloud",
+    "name": "クラウド",
+    "category": "Web",
+    "description": "Cloud",
+    "tags": [
+      "Cloud",
+      "クラウド",
+      "cloud"
+    ],
+    "kind": "vector",
+    "license": "hon original vector geometry",
+    "paths": [
+      {
+        "commands": [
+          [
+            "M",
+            25,
+            75
+          ],
+          [
+            "C",
+            4,
+            75,
+            4,
+            45,
+            26,
+            44
+          ],
+          [
+            "C",
+            25,
+            13,
+            69,
+            8,
+            75,
+            42
+          ],
+          [
+            "C",
+            100,
+            39,
+            100,
+            76,
+            76,
+            75
+          ],
+          [
+            "Z"
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      }
+    ]
+  },
+  {
+    "id": "code",
+    "name": "コード",
+    "category": "プログラミング",
+    "description": "Code",
+    "tags": [
+      "Code",
+      "コード",
+      "code"
+    ],
+    "kind": "vector",
+    "license": "hon original vector geometry",
+    "paths": [
+      {
+        "commands": [
+          [
+            "M",
+            32,
+            25
+          ],
+          [
+            "L",
+            12,
+            50
+          ],
+          [
+            "L",
+            32,
+            75
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      },
+      {
+        "commands": [
+          [
+            "M",
+            68,
+            25
+          ],
+          [
+            "L",
+            88,
+            50
+          ],
+          [
+            "L",
+            68,
+            75
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      },
+      {
+        "commands": [
+          [
+            "M",
+            59,
+            17
+          ],
+          [
+            "L",
+            41,
+            83
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      }
+    ]
+  },
+  {
+    "id": "terminal",
+    "name": "ターミナル",
+    "category": "プログラミング",
+    "description": "Terminal",
+    "tags": [
+      "Terminal",
+      "ターミナル",
+      "terminal"
+    ],
+    "kind": "vector",
+    "license": "hon original vector geometry",
+    "paths": [
+      {
+        "commands": [
+          [
+            "R",
+            10,
+            18,
+            80,
+            64
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      },
+      {
+        "commands": [
+          [
+            "M",
+            23,
+            36
+          ],
+          [
+            "L",
+            37,
+            50
+          ],
+          [
+            "L",
+            23,
+            64
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      },
+      {
+        "commands": [
+          [
+            "M",
+            47,
+            65
+          ],
+          [
+            "L",
+            72,
+            65
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      }
+    ]
+  },
+  {
+    "id": "database",
+    "name": "データベース",
+    "category": "Web",
+    "description": "Database",
+    "tags": [
+      "Database",
+      "データベース",
+      "database"
+    ],
+    "kind": "vector",
+    "license": "hon original vector geometry",
+    "paths": [
+      {
+        "commands": [
+          [
+            "E",
+            20,
+            15,
+            60,
+            22
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      },
+      {
+        "commands": [
+          [
+            "M",
+            20,
+            26
+          ],
+          [
+            "L",
+            20,
+            74
+          ],
+          [
+            "C",
+            20,
+            89,
+            80,
+            89,
+            80,
+            74
+          ],
+          [
+            "L",
+            80,
+            26
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      },
+      {
+        "commands": [
+          [
+            "M",
+            20,
+            48
+          ],
+          [
+            "C",
+            20,
+            63,
+            80,
+            63,
+            80,
+            48
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      }
+    ]
+  },
+  {
+    "id": "api",
+    "name": "API通信",
+    "category": "Web",
+    "description": "API",
+    "tags": [
+      "API",
+      "API通信",
+      "api"
+    ],
+    "kind": "vector",
+    "license": "hon original vector geometry",
+    "paths": [
+      {
+        "commands": [
+          [
+            "M",
+            18,
+            31
+          ],
+          [
+            "L",
+            72,
+            31
+          ],
+          [
+            "L",
+            62,
+            20
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      },
+      {
+        "commands": [
+          [
+            "M",
+            72,
+            31
+          ],
+          [
+            "L",
+            62,
+            42
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      },
+      {
+        "commands": [
+          [
+            "M",
+            82,
+            69
+          ],
+          [
+            "L",
+            28,
+            69
+          ],
+          [
+            "L",
+            38,
+            58
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      },
+      {
+        "commands": [
+          [
+            "M",
+            28,
+            69
+          ],
+          [
+            "L",
+            38,
+            80
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      },
+      {
+        "commands": [
+          [
+            "R",
+            6,
+            45,
+            18,
+            18
+          ],
+          [
+            "R",
+            76,
+            43,
+            18,
+            18
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      }
+    ]
+  },
+  {
+    "id": "download",
+    "name": "ダウンロード",
+    "category": "Web",
+    "description": "Download",
+    "tags": [
+      "Download",
+      "ダウンロード",
+      "download"
+    ],
+    "kind": "vector",
+    "license": "hon original vector geometry",
+    "paths": [
+      {
+        "commands": [
+          [
+            "M",
+            50,
+            12
+          ],
+          [
+            "L",
+            50,
+            66
+          ],
+          [
+            "L",
+            31,
+            47
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      },
+      {
+        "commands": [
+          [
+            "M",
+            50,
+            66
+          ],
+          [
+            "L",
+            69,
+            47
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      },
+      {
+        "commands": [
+          [
+            "M",
+            20,
+            65
+          ],
+          [
+            "L",
+            20,
+            85
+          ],
+          [
+            "L",
+            80,
+            85
+          ],
+          [
+            "L",
+            80,
+            65
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      }
+    ]
+  },
+  {
+    "id": "upload",
+    "name": "アップロード",
+    "category": "Web",
+    "description": "Upload",
+    "tags": [
+      "Upload",
+      "アップロード",
+      "upload"
+    ],
+    "kind": "vector",
+    "license": "hon original vector geometry",
+    "paths": [
+      {
+        "commands": [
+          [
+            "M",
+            50,
+            70
+          ],
+          [
+            "L",
+            50,
+            16
+          ],
+          [
+            "L",
+            31,
+            35
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      },
+      {
+        "commands": [
+          [
+            "M",
+            50,
+            16
+          ],
+          [
+            "L",
+            69,
+            35
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      },
+      {
+        "commands": [
+          [
+            "M",
+            20,
+            65
+          ],
+          [
+            "L",
+            20,
+            85
+          ],
+          [
+            "L",
+            80,
+            85
+          ],
+          [
+            "L",
+            80,
+            65
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      }
+    ]
+  },
+  {
+    "id": "link",
+    "name": "リンク",
+    "category": "Web",
+    "description": "Link",
+    "tags": [
+      "Link",
+      "リンク",
+      "link"
+    ],
+    "kind": "vector",
+    "license": "hon original vector geometry",
+    "paths": [
+      {
+        "commands": [
+          [
+            "M",
+            47,
+            30
+          ],
+          [
+            "C",
+            65,
+            3,
+            95,
+            26,
+            74,
+            48
+          ],
+          [
+            "L",
+            60,
+            61
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      },
+      {
+        "commands": [
+          [
+            "M",
+            53,
+            70
+          ],
+          [
+            "C",
+            35,
+            97,
+            5,
+            74,
+            26,
+            52
+          ],
+          [
+            "L",
+            40,
+            39
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      },
+      {
+        "commands": [
+          [
+            "M",
+            36,
+            65
+          ],
+          [
+            "L",
+            64,
+            35
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      }
+    ]
+  },
+  {
+    "id": "file",
+    "name": "ファイル",
+    "category": "UI",
+    "description": "File",
+    "tags": [
+      "File",
+      "ファイル",
+      "file"
+    ],
+    "kind": "vector",
+    "license": "hon original vector geometry",
+    "paths": [
+      {
+        "commands": [
+          [
+            "M",
+            22,
+            10
+          ],
+          [
+            "L",
+            62,
+            10
+          ],
+          [
+            "L",
+            80,
+            28
+          ],
+          [
+            "L",
+            80,
+            90
+          ],
+          [
+            "L",
+            22,
+            90
+          ],
+          [
+            "L",
+            22,
+            10
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      },
+      {
+        "commands": [
+          [
+            "M",
+            62,
+            10
+          ],
+          [
+            "L",
+            62,
+            28
+          ],
+          [
+            "L",
+            80,
+            28
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      },
+      {
+        "commands": [
+          [
+            "M",
+            35,
+            49
+          ],
+          [
+            "L",
+            65,
+            49
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      },
+      {
+        "commands": [
+          [
+            "M",
+            35,
+            63
+          ],
+          [
+            "L",
+            65,
+            63
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      }
+    ]
+  },
+  {
+    "id": "folder",
+    "name": "フォルダー",
+    "category": "UI",
+    "description": "Folder",
+    "tags": [
+      "Folder",
+      "フォルダー",
+      "folder"
+    ],
+    "kind": "vector",
+    "license": "hon original vector geometry",
+    "paths": [
+      {
+        "commands": [
+          [
+            "M",
+            10,
+            24
+          ],
+          [
+            "L",
+            41,
+            24
+          ],
+          [
+            "L",
+            50,
+            35
+          ],
+          [
+            "L",
+            90,
+            35
+          ],
+          [
+            "L",
+            84,
+            80
+          ],
+          [
+            "L",
+            16,
+            80
+          ],
+          [
+            "L",
+            10,
+            24
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      }
+    ]
+  },
+  {
+    "id": "warning",
+    "name": "警告",
+    "category": "教材記号",
+    "description": "Warning",
+    "tags": [
+      "Warning",
+      "警告",
+      "warning"
+    ],
+    "kind": "vector",
+    "license": "hon original vector geometry",
+    "paths": [
+      {
+        "commands": [
+          [
+            "M",
+            50,
+            10
+          ],
+          [
+            "L",
+            92,
+            85
+          ],
+          [
+            "L",
+            8,
+            85
+          ],
+          [
+            "L",
+            50,
+            10
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      },
+      {
+        "commands": [
+          [
+            "M",
+            50,
+            36
+          ],
+          [
+            "L",
+            50,
+            59
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      },
+      {
+        "commands": [
+          [
+            "E",
+            48,
+            69,
+            4,
+            4
+          ]
+        ],
+        "fill": "currentColor",
+        "stroke": "currentColor",
+        "width": 3
+      }
+    ]
+  },
+  {
+    "id": "check",
+    "name": "確認",
+    "category": "教材記号",
+    "description": "Check",
+    "tags": [
+      "Check",
+      "確認",
+      "check"
+    ],
+    "kind": "vector",
+    "license": "hon original vector geometry",
+    "paths": [
+      {
+        "commands": [
+          [
+            "M",
+            18,
+            51
+          ],
+          [
+            "L",
+            39,
+            72
+          ],
+          [
+            "L",
+            83,
+            25
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 5
+      }
+    ]
+  },
+  {
+    "id": "tip",
+    "name": "ヒント",
+    "category": "教材記号",
+    "description": "Tip",
+    "tags": [
+      "Tip",
+      "ヒント",
+      "tip"
+    ],
+    "kind": "vector",
+    "license": "hon original vector geometry",
+    "paths": [
+      {
+        "commands": [
+          [
+            "M",
+            34,
+            64
+          ],
+          [
+            "C",
+            9,
+            31,
+            32,
+            9,
+            51,
+            12
+          ],
+          [
+            "C",
+            87,
+            12,
+            84,
+            50,
+            65,
+            64
+          ],
+          [
+            "L",
+            65,
+            77
+          ],
+          [
+            "L",
+            34,
+            77
+          ],
+          [
+            "Z"
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      },
+      {
+        "commands": [
+          [
+            "M",
+            39,
+            86
+          ],
+          [
+            "L",
+            61,
+            86
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      }
+    ]
+  },
+  {
+    "id": "pointer",
+    "name": "ポインター",
+    "category": "UI",
+    "description": "Pointer",
+    "tags": [
+      "Pointer",
+      "ポインター",
+      "pointer"
+    ],
+    "kind": "vector",
+    "license": "hon original vector geometry",
+    "paths": [
+      {
+        "commands": [
+          [
+            "M",
+            23,
+            10
+          ],
+          [
+            "L",
+            78,
+            57
+          ],
+          [
+            "L",
+            54,
+            60
+          ],
+          [
+            "L",
+            66,
+            83
+          ],
+          [
+            "L",
+            52,
+            90
+          ],
+          [
+            "L",
+            39,
+            66
+          ],
+          [
+            "L",
+            23,
+            82
+          ],
+          [
+            "L",
+            23,
+            10
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      }
+    ]
+  },
+  {
+    "id": "mouse",
+    "name": "マウス",
+    "category": "デバイス",
+    "description": "Mouse",
+    "tags": [
+      "Mouse",
+      "マウス",
+      "mouse"
+    ],
+    "kind": "vector",
+    "license": "hon original vector geometry",
+    "paths": [
+      {
+        "commands": [
+          [
+            "M",
+            25,
+            39
+          ],
+          [
+            "C",
+            25,
+            3,
+            75,
+            3,
+            75,
+            39
+          ],
+          [
+            "L",
+            75,
+            65
+          ],
+          [
+            "C",
+            75,
+            97,
+            25,
+            97,
+            25,
+            65
+          ],
+          [
+            "Z"
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      },
+      {
+        "commands": [
+          [
+            "M",
+            25,
+            39
+          ],
+          [
+            "L",
+            75,
+            39
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      },
+      {
+        "commands": [
+          [
+            "M",
+            50,
+            12
+          ],
+          [
+            "L",
+            50,
+            39
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      }
+    ]
+  },
+  {
+    "id": "keyboard",
+    "name": "キーボード",
+    "category": "デバイス",
+    "description": "Keyboard",
+    "tags": [
+      "Keyboard",
+      "キーボード",
+      "keyboard"
+    ],
+    "kind": "vector",
+    "license": "hon original vector geometry",
+    "paths": [
+      {
+        "commands": [
+          [
+            "R",
+            8,
+            27,
+            84,
+            48
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      },
+      {
+        "commands": [
+          [
+            "M",
+            20,
+            39
+          ],
+          [
+            "L",
+            24,
+            39
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      },
+      {
+        "commands": [
+          [
+            "M",
+            36,
+            39
+          ],
+          [
+            "L",
+            40,
+            39
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      },
+      {
+        "commands": [
+          [
+            "M",
+            52,
+            39
+          ],
+          [
+            "L",
+            56,
+            39
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      },
+      {
+        "commands": [
+          [
+            "M",
+            68,
+            39
+          ],
+          [
+            "L",
+            72,
+            39
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      },
+      {
+        "commands": [
+          [
+            "M",
+            20,
+            51
+          ],
+          [
+            "L",
+            24,
+            51
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      },
+      {
+        "commands": [
+          [
+            "M",
+            36,
+            51
+          ],
+          [
+            "L",
+            40,
+            51
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      },
+      {
+        "commands": [
+          [
+            "M",
+            52,
+            51
+          ],
+          [
+            "L",
+            56,
+            51
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      },
+      {
+        "commands": [
+          [
+            "M",
+            68,
+            51
+          ],
+          [
+            "L",
+            72,
+            51
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      },
+      {
+        "commands": [
+          [
+            "M",
+            31,
+            63
+          ],
+          [
+            "L",
+            69,
+            63
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      }
+    ]
+  },
+  {
+    "id": "vr-headset",
+    "name": "VRヘッドセット",
+    "category": "XR",
+    "description": "VR Headset",
+    "tags": [
+      "VR Headset",
+      "VRヘッドセット",
+      "vr-headset"
+    ],
+    "kind": "vector",
+    "license": "hon original vector geometry",
+    "paths": [
+      {
+        "commands": [
+          [
+            "M",
+            13,
+            34
+          ],
+          [
+            "Q",
+            50,
+            23,
+            87,
+            34
+          ],
+          [
+            "L",
+            83,
+            69
+          ],
+          [
+            "L",
+            60,
+            69
+          ],
+          [
+            "L",
+            50,
+            56
+          ],
+          [
+            "L",
+            40,
+            69
+          ],
+          [
+            "L",
+            17,
+            69
+          ],
+          [
+            "Z"
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      },
+      {
+        "commands": [
+          [
+            "E",
+            23,
+            39,
+            20,
+            18
+          ],
+          [
+            "E",
+            57,
+            39,
+            20,
+            18
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      },
+      {
+        "commands": [
+          [
+            "M",
+            13,
+            39
+          ],
+          [
+            "L",
+            5,
+            45
+          ],
+          [
+            "L",
+            5,
+            60
+          ],
+          [
+            "L",
+            16,
+            64
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      },
+      {
+        "commands": [
+          [
+            "M",
+            87,
+            39
+          ],
+          [
+            "L",
+            95,
+            45
+          ],
+          [
+            "L",
+            95,
+            60
+          ],
+          [
+            "L",
+            84,
+            64
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      }
+    ]
+  },
+  {
+    "id": "ar-glasses",
+    "name": "ARグラス",
+    "category": "XR",
+    "description": "AR Glasses",
+    "tags": [
+      "AR Glasses",
+      "ARグラス",
+      "ar-glasses"
+    ],
+    "kind": "vector",
+    "license": "hon original vector geometry",
+    "paths": [
+      {
+        "commands": [
+          [
+            "R",
+            13,
+            35,
+            30,
+            27
+          ],
+          [
+            "R",
+            57,
+            35,
+            30,
+            27
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      },
+      {
+        "commands": [
+          [
+            "M",
+            43,
+            45
+          ],
+          [
+            "Q",
+            50,
+            37,
+            57,
+            45
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      },
+      {
+        "commands": [
+          [
+            "M",
+            13,
+            39
+          ],
+          [
+            "L",
+            7,
+            23
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      },
+      {
+        "commands": [
+          [
+            "M",
+            87,
+            39
+          ],
+          [
+            "L",
+            93,
+            23
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      }
+    ]
+  },
+  {
+    "id": "controller",
+    "name": "コントローラー",
+    "category": "XR",
+    "description": "Controller",
+    "tags": [
+      "Controller",
+      "コントローラー",
+      "controller"
+    ],
+    "kind": "vector",
+    "license": "hon original vector geometry",
+    "paths": [
+      {
+        "commands": [
+          [
+            "M",
+            20,
+            33
+          ],
+          [
+            "C",
+            29,
+            18,
+            71,
+            18,
+            80,
+            33
+          ],
+          [
+            "L",
+            91,
+            69
+          ],
+          [
+            "Q",
+            93,
+            87,
+            72,
+            73
+          ],
+          [
+            "L",
+            62,
+            62
+          ],
+          [
+            "L",
+            38,
+            62
+          ],
+          [
+            "L",
+            28,
+            73
+          ],
+          [
+            "Q",
+            7,
+            87,
+            9,
+            69
+          ],
+          [
+            "Z"
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      },
+      {
+        "commands": [
+          [
+            "M",
+            30,
+            34
+          ],
+          [
+            "L",
+            30,
+            54
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      },
+      {
+        "commands": [
+          [
+            "M",
+            20,
+            44
+          ],
+          [
+            "L",
+            40,
+            44
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      },
+      {
+        "commands": [
+          [
+            "E",
+            65,
+            36,
+            6,
+            6
+          ],
+          [
+            "E",
+            75,
+            47,
+            6,
+            6
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      }
+    ]
+  },
+  {
+    "id": "hand-tracking",
+    "name": "ハンドトラッキング",
+    "category": "XR",
+    "description": "Hand Tracking",
+    "tags": [
+      "Hand Tracking",
+      "ハンドトラッキング",
+      "hand-tracking"
+    ],
+    "kind": "vector",
+    "license": "hon original vector geometry",
+    "paths": [
+      {
+        "commands": [
+          [
+            "M",
+            28,
+            81
+          ],
+          [
+            "L",
+            13,
+            56
+          ],
+          [
+            "Q",
+            11,
+            43,
+            23,
+            51
+          ],
+          [
+            "L",
+            32,
+            60
+          ],
+          [
+            "L",
+            31,
+            24
+          ],
+          [
+            "Q",
+            34,
+            12,
+            40,
+            24
+          ],
+          [
+            "L",
+            41,
+            48
+          ],
+          [
+            "L",
+            44,
+            15
+          ],
+          [
+            "Q",
+            49,
+            3,
+            54,
+            17
+          ],
+          [
+            "L",
+            54,
+            46
+          ],
+          [
+            "L",
+            60,
+            22
+          ],
+          [
+            "Q",
+            69,
+            15,
+            70,
+            27
+          ],
+          [
+            "L",
+            66,
+            52
+          ],
+          [
+            "L",
+            77,
+            38
+          ],
+          [
+            "Q",
+            86,
+            36,
+            84,
+            49
+          ],
+          [
+            "L",
+            76,
+            77
+          ],
+          [
+            "Q",
+            72,
+            95,
+            47,
+            90
+          ],
+          [
+            "Z"
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      }
+    ]
+  },
+  {
+    "id": "arrow",
+    "name": "矢印",
+    "category": "矢印",
+    "description": "Arrow",
+    "tags": [
+      "Arrow",
+      "矢印",
+      "arrow"
+    ],
+    "kind": "vector",
+    "license": "hon original vector geometry",
+    "paths": [
+      {
+        "commands": [
+          [
+            "M",
+            10,
+            50
+          ],
+          [
+            "L",
+            87,
+            50
+          ],
+          [
+            "L",
+            67,
+            30
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      },
+      {
+        "commands": [
+          [
+            "M",
+            87,
+            50
+          ],
+          [
+            "L",
+            67,
+            70
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      }
+    ]
+  },
+  {
+    "id": "arrow-down",
+    "name": "下向き矢印",
+    "category": "矢印",
+    "description": "Down Arrow",
+    "tags": [
+      "Down Arrow",
+      "下向き矢印",
+      "arrow-down"
+    ],
+    "kind": "vector",
+    "license": "hon original vector geometry",
+    "paths": [
+      {
+        "commands": [
+          [
+            "M",
+            50,
+            10
+          ],
+          [
+            "L",
+            50,
+            87
+          ],
+          [
+            "L",
+            30,
+            67
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      },
+      {
+        "commands": [
+          [
+            "M",
+            50,
+            87
+          ],
+          [
+            "L",
+            70,
+            67
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      }
+    ]
+  },
+  {
+    "id": "circle",
+    "name": "円",
+    "category": "基本図形",
+    "description": "Circle",
+    "tags": [
+      "Circle",
+      "円",
+      "circle"
+    ],
+    "kind": "vector",
+    "license": "hon original vector geometry",
+    "paths": [
+      {
+        "commands": [
+          [
+            "E",
+            15,
+            15,
+            70,
+            70
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      }
+    ]
+  },
+  {
+    "id": "rectangle",
+    "name": "四角形",
+    "category": "基本図形",
+    "description": "Rectangle",
+    "tags": [
+      "Rectangle",
+      "四角形",
+      "rectangle"
+    ],
+    "kind": "vector",
+    "license": "hon original vector geometry",
+    "paths": [
+      {
+        "commands": [
+          [
+            "R",
+            12,
+            22,
+            76,
+            56
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      }
+    ]
+  },
+  {
+    "id": "speech",
+    "name": "吹き出し",
+    "category": "吹き出し",
+    "description": "Speech",
+    "tags": [
+      "Speech",
+      "吹き出し",
+      "speech"
+    ],
+    "kind": "vector",
+    "license": "hon original vector geometry",
+    "paths": [
+      {
+        "commands": [
+          [
+            "M",
+            12,
+            16
+          ],
+          [
+            "L",
+            88,
+            16
+          ],
+          [
+            "L",
+            88,
+            69
+          ],
+          [
+            "L",
+            46,
+            69
+          ],
+          [
+            "L",
+            24,
+            88
+          ],
+          [
+            "L",
+            24,
+            69
+          ],
+          [
+            "L",
+            12,
+            69
+          ],
+          [
+            "L",
+            12,
+            16
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      }
+    ]
+  },
+  {
+    "id": "question",
+    "name": "質問",
+    "category": "教材記号",
+    "description": "Question",
+    "tags": [
+      "Question",
+      "質問",
+      "question"
+    ],
+    "kind": "vector",
+    "license": "hon original vector geometry",
+    "paths": [
+      {
+        "commands": [
+          [
+            "M",
+            30,
+            31
+          ],
+          [
+            "C",
+            31,
+            5,
+            79,
+            6,
+            73,
+            34
+          ],
+          [
+            "C",
+            72,
+            50,
+            48,
+            48,
+            48,
+            66
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      },
+      {
+        "commands": [
+          [
+            "E",
+            46,
+            77,
+            5,
+            5
+          ]
+        ],
+        "fill": "currentColor",
+        "stroke": "currentColor",
+        "width": 3
+      }
+    ]
+  },
+  {
+    "id": "transform",
+    "name": "座標軸",
+    "category": "図解",
+    "description": "Transform",
+    "tags": [
+      "Transform",
+      "座標軸",
+      "transform"
+    ],
+    "kind": "vector",
+    "license": "hon original vector geometry",
+    "paths": [
+      {
+        "commands": [
+          [
+            "M",
+            24,
+            76
+          ],
+          [
+            "L",
+            24,
+            16
+          ],
+          [
+            "L",
+            16,
+            28
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      },
+      {
+        "commands": [
+          [
+            "M",
+            24,
+            16
+          ],
+          [
+            "L",
+            32,
+            28
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      },
+      {
+        "commands": [
+          [
+            "M",
+            24,
+            76
+          ],
+          [
+            "L",
+            86,
+            76
+          ],
+          [
+            "L",
+            74,
+            68
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      },
+      {
+        "commands": [
+          [
+            "M",
+            86,
+            76
+          ],
+          [
+            "L",
+            74,
+            84
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      },
+      {
+        "commands": [
+          [
+            "M",
+            24,
+            76
+          ],
+          [
+            "L",
+            63,
+            37
+          ],
+          [
+            "L",
+            48,
+            40
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      },
+      {
+        "commands": [
+          [
+            "M",
+            63,
+            37
+          ],
+          [
+            "L",
+            60,
+            52
+          ]
+        ],
+        "fill": "none",
+        "stroke": "currentColor",
+        "width": 3
+      }
+    ]
+  }
+]

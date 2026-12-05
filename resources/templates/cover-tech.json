@@ -1,0 +1,21 @@
+{
+  "id": "cover-tech",
+  "name": "技術書の表紙",
+  "category": "基本",
+  "description": "海辺のAI生成イラストと公式ロゴ、編集可能な日本語書名を使った紫の表紙",
+  "pageSize": "A4",
+  "thumbnail": "auto",
+  "templateVersion": 2,
+  "tags": [
+    "技術書の表紙",
+    "日本語",
+    "入門書",
+    "learning",
+    "navigation"
+  ],
+  "documentSource": ":/book/book.hon.json",
+  "pageSelection": [
+    0
+  ],
+  "masterStartPage": 2
+}

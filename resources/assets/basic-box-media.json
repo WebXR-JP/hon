@@ -1,0 +1,150 @@
+[
+  {
+    "id": "basic-box-blue",
+    "kind": "image",
+    "name": "box-blue",
+    "category": "XRift / 基本操作",
+    "description": "同じBoxで形・基本色・画像の違いを学ぶ実画面",
+    "tags": [
+      "ボックス",
+      "マテリアル",
+      "テクスチャ",
+      "基本操作",
+      "Box",
+      "material",
+      "texture",
+      "screenshot"
+    ],
+    "source": "assets/xrift-studio/basics/box-blue.png",
+    "provenance": "resources/technical-book/live-capture-provenance.json",
+    "assets": [
+      {
+        "source": "assets/xrift-studio/basics/box-blue.png",
+        "path": "assets/xrift-studio/basics/box-blue.png"
+      }
+    ]
+  },
+  {
+    "id": "basic-box-pink",
+    "kind": "image",
+    "name": "box-pink",
+    "category": "XRift / 基本操作",
+    "description": "同じBoxで形・基本色・画像の違いを学ぶ実画面",
+    "tags": [
+      "ボックス",
+      "マテリアル",
+      "テクスチャ",
+      "基本操作",
+      "Box",
+      "material",
+      "texture",
+      "screenshot"
+    ],
+    "source": "assets/xrift-studio/basics/box-pink.png",
+    "provenance": "resources/technical-book/live-capture-provenance.json",
+    "assets": [
+      {
+        "source": "assets/xrift-studio/basics/box-pink.png",
+        "path": "assets/xrift-studio/basics/box-pink.png"
+      }
+    ]
+  },
+  {
+    "id": "basic-box-rabbit",
+    "kind": "image",
+    "name": "box-rabbit",
+    "category": "XRift / 基本操作",
+    "description": "同じBoxで形・基本色・画像の違いを学ぶ実画面",
+    "tags": [
+      "ボックス",
+      "マテリアル",
+      "テクスチャ",
+      "基本操作",
+      "Box",
+      "material",
+      "texture",
+      "screenshot"
+    ],
+    "source": "assets/xrift-studio/basics/box-rabbit.png",
+    "provenance": "resources/technical-book/live-capture-provenance.json",
+    "assets": [
+      {
+        "source": "assets/xrift-studio/basics/box-rabbit.png",
+        "path": "assets/xrift-studio/basics/box-rabbit.png"
+      }
+    ]
+  },
+  {
+    "id": "basic-box-color-field",
+    "kind": "image",
+    "name": "box-color-field",
+    "category": "XRift / 基本操作",
+    "description": "同じBoxで形・基本色・画像の違いを学ぶ実画面",
+    "tags": [
+      "ボックス",
+      "マテリアル",
+      "テクスチャ",
+      "基本操作",
+      "Box",
+      "material",
+      "texture",
+      "screenshot"
+    ],
+    "source": "assets/xrift-studio/basics/box-color-field.png",
+    "provenance": "resources/technical-book/live-capture-provenance.json",
+    "assets": [
+      {
+        "source": "assets/xrift-studio/basics/box-color-field.png",
+        "path": "assets/xrift-studio/basics/box-color-field.png"
+      }
+    ]
+  },
+  {
+    "id": "basic-box-texture-field",
+    "kind": "image",
+    "name": "box-texture-field",
+    "category": "XRift / 基本操作",
+    "description": "同じBoxで形・基本色・画像の違いを学ぶ実画面",
+    "tags": [
+      "ボックス",
+      "マテリアル",
+      "テクスチャ",
+      "基本操作",
+      "Box",
+      "material",
+      "texture",
+      "screenshot"
+    ],
+    "source": "assets/xrift-studio/basics/box-texture-field.png",
+    "provenance": "resources/technical-book/live-capture-provenance.json",
+    "assets": [
+      {
+        "source": "assets/xrift-studio/basics/box-texture-field.png",
+        "path": "assets/xrift-studio/basics/box-texture-field.png"
+      }
+    ]
+  },
+  {
+    "id": "basic-rabbit-texture",
+    "kind": "image",
+    "name": "うさぎのテクスチャ",
+    "category": "XRift / 基本操作",
+    "description": "Boxに貼る教材用うさぎの画像。built-in image_genで生成",
+    "tags": [
+      "うさぎ",
+      "画像",
+      "テクスチャ",
+      "rabbit",
+      "texture",
+      "illustration"
+    ],
+    "source": "assets/xrift-studio/basics/rabbit-texture.png",
+    "provenance": "resources/technical-book/rabbit-texture-prompt.txt",
+    "assets": [
+      {
+        "source": "assets/xrift-studio/basics/rabbit-texture.png",
+        "path": "assets/xrift-studio/basics/rabbit-texture.png"
+      }
+    ]
+  }
+]

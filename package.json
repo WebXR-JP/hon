@@ -1,0 +1,14 @@
+{
+  "name": "hon-dev",
+  "private": true,
+  "scripts": {
+    "dev": "powershell -NoProfile -ExecutionPolicy Bypass -File ./dev.ps1",
+    "build": "powershell -NoProfile -ExecutionPolicy Bypass -File ./build.ps1",
+    "build:debug": "powershell -NoProfile -ExecutionPolicy Bypass -File ./build.ps1 -Configuration Debug",
+    "dev:linux": "bash ./dev.sh",
+    "build:linux": "bash ./build.sh",
+    "dev:mac": "bash ./dev.sh",
+    "build:mac": "bash ./build.sh",
+    "build:mac:debug": "HON_BUILD_TYPE=Debug HON_BUILD_DIR=build-macos-debug bash ./build.sh"
+  }
+}

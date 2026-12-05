@@ -1,0 +1,138 @@
+{
+  "date": "2026-10-01",
+  "assets": [
+    {
+      "file": "xrift-official.svg",
+      "source": "https://xrift.net/xrift.svg",
+      "terms": "https://xrift.net/assets",
+      "method": "Official SVG preserved; exact M/C/Z paths normalized uniformly to native vector coordinates",
+      "sha256": "fb7efbcec0cfa214d22fe60ebf79d5125fe1d12c65b3b9d356319dba483eec11"
+    },
+    {
+      "file": "xrift-studio-official-icon.png",
+      "source": "https://github.com/WebXR-JP/xrift-studio/blob/main/src-tauri/icons/128x128%402x.png",
+      "license": "XRift Studio README: MIT（第三者素材一覧に個別指定なし）",
+      "sha256": "b98f70c87021cc2f308687de58829da2639b16995cc0c53e47c3901704fcc430"
+    },
+    {
+      "file": "studio-screen-editor.png",
+      "source": "Local XRift Studio my-first-park, captured 2026-10-01; resources/technical-book/guide-captures.json",
+      "license": "XRift Studio README: MIT; own example scene screenshot",
+      "sha256": "9ea3eb031e82fb5dd0d115362937faa616c722e412bd39ccf2c30b71378313f8"
+    },
+    {
+      "file": "studio-screen-path.png",
+      "source": "Local XRift Studio my-first-park, captured 2026-10-01; resources/technical-book/guide-captures.json",
+      "license": "XRift Studio README: MIT; own example scene screenshot",
+      "sha256": "8d18d375d28aee4dffcf20490a43b821ceb0d0c65c34e5edb4ce9aaaa3ec54f9"
+    },
+    {
+      "file": "studio-screen-spawn.png",
+      "source": "Local XRift Studio my-first-park, captured 2026-10-01; resources/technical-book/guide-captures.json",
+      "license": "XRift Studio README: MIT; own example scene screenshot",
+      "sha256": "5af36c7ff5cea39cde1f44c3cbf469b553605bad17940093925ce0abd42fc5b0"
+    },
+    {
+      "file": "studio-screen-play.png",
+      "source": "Local XRift Studio my-first-park, captured 2026-10-01; resources/technical-book/guide-captures.json",
+      "license": "XRift Studio README: MIT; own example scene screenshot",
+      "sha256": "0e4e84449a57722440a542ba131e9c08f9c095ea8a46299cf52ad905ad863d7f"
+    },
+    {
+      "file": "studio-screen-material.png",
+      "source": "Local XRift Studio my-first-park, captured 2026-10-01; resources/technical-book/guide-captures.json",
+      "license": "XRift Studio README: MIT; own example scene screenshot",
+      "sha256": "6ba856b100115dc47af841bf25cb034162df06464af5a76209387be085cb63d1"
+    },
+    {
+      "file": "studio-screen-color.png",
+      "source": "Local XRift Studio my-first-park, captured 2026-10-01; resources/technical-book/guide-captures.json",
+      "license": "XRift Studio README: MIT; own example scene screenshot",
+      "sha256": "6aa258af49e824b66840d5f26215b39f3ac606100adfee766d0fb1712cc19528"
+    },
+    {
+      "file": "studio-screen-sky.png",
+      "source": "Local XRift Studio my-first-park, captured 2026-10-01; resources/technical-book/guide-captures.json",
+      "license": "XRift Studio README: MIT; own example scene screenshot",
+      "sha256": "b312377423741c53b0f9f08af0a994997a9a711704d2d274a962ea28af916fe9"
+    },
+    {
+      "file": "studio-screen-light.png",
+      "source": "Local XRift Studio my-first-park, captured 2026-10-01; resources/technical-book/guide-captures.json",
+      "license": "XRift Studio README: MIT; own example scene screenshot",
+      "sha256": "d5c206b14813081dd8d3f2a34f7d480987eb2b496c77ee246c970b396ee452c5"
+    },
+    {
+      "file": "studio-screen-publish.png",
+      "source": "Local XRift Studio my-first-park, captured 2026-10-01; resources/technical-book/guide-captures.json",
+      "license": "XRift Studio README: MIT; own example scene screenshot",
+      "sha256": "cb054ef07f2611d4c4f6598bbea81838977a673a3c4bafa71586e686f786c4f1"
+    },
+    {
+      "file": "studio-screen-thumbnail.png",
+      "source": "Local XRift Studio my-first-park, captured 2026-10-01; resources/technical-book/guide-captures.json",
+      "license": "XRift Studio README: MIT; own example scene screenshot",
+      "sha256": "931b9417aa4fb65be313bf8752e7a85687cdb057673e4beaf6427d5c7013bd34"
+    },
+    {
+      "file": "studio-screen-park.png",
+      "source": "Local XRift Studio my-first-park, captured 2026-10-01; resources/technical-book/guide-captures.json",
+      "license": "XRift Studio README: MIT; own example scene screenshot",
+      "sha256": "a3630b6fd442f27c4413d62b23edb849a52a83f2b1a40519a7147ffc0383b071"
+    },
+    {
+      "file": "studio-screen-bench.png",
+      "source": "Local XRift Studio my-first-park, captured 2026-10-01; resources/technical-book/guide-captures.json",
+      "license": "XRift Studio README: MIT; own example scene screenshot",
+      "sha256": "0bcad270816087763999307deb37e92c267a69b8face72caf97adbbcbb418b8e"
+    },
+    {
+      "file": "studio-guide-terrain.png",
+      "source": "https://github.com/WebXR-JP/xrift-studio/blob/main/docs/guide/media/terrain.png",
+      "license": "XRift Studio README: MIT; original guide screenshot",
+      "sha256": "799fbf26e8fbf973a151e3a5006fbaa452ce5f76c3f3fe65554fb29809c78c85"
+    },
+    {
+      "file": "studio-guide-assets.png",
+      "source": "https://github.com/WebXR-JP/xrift-studio/blob/main/docs/guide/media/assets.png",
+      "license": "XRift Studio README: MIT; original guide screenshot",
+      "sha256": "136ecd7c310df2f3e7761c7f479643e0a4d8b950fba910f09800d57563ae6ee9"
+    },
+    {
+      "file": "studio-guide-external-resources.png",
+      "source": "https://github.com/WebXR-JP/xrift-studio/blob/main/docs/guide/media/external-resources.png",
+      "license": "XRift Studio README: MIT; original guide screenshot",
+      "sha256": "a8ca9d60267d97982e7f8709037bba775b5445b6f47b1fbceeeaf84edadbde0c"
+    },
+    {
+      "file": "studio-guide-sky-and-water.png",
+      "source": "https://github.com/WebXR-JP/xrift-studio/blob/main/docs/guide/media/sky-and-water.png",
+      "license": "XRift Studio README: MIT; original guide screenshot",
+      "sha256": "1277921cecef85e605393e4f6a293230d08b888d8cb0943ce0b71221df94f655"
+    },
+    {
+      "file": "studio-path-inset.png",
+      "source": "studio-screen-path.png",
+      "method": "Unmodified screenshot crop",
+      "rectangle": [
+        965,
+        130,
+        1263,
+        414
+      ],
+      "sha256": "57c198798c57b8ad374b59943af504dd42c345dbc683ea2a7b8bdf8db293ea97"
+    },
+    {
+      "file": "studio-spawn-inset.png",
+      "source": "studio-screen-spawn.png",
+      "method": "Unmodified screenshot crop",
+      "rectangle": [
+        965,
+        130,
+        1263,
+        414
+      ],
+      "sha256": "95f3c050dd9303cccb804342e74de30c1f9da462d61db3be355ffe224ad434f6"
+    }
+  ]
+}

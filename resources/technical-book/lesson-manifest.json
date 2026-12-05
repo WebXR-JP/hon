@@ -1,0 +1,340 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-10-07",
+  "honBaselineCommit": "d9e02c317cd2878d9b9ff15cd901621cb11db8b0",
+  "courseStatus": "Beginner scope: basic editing, seaside scenery, object placement, Play, publication and visiting. Advanced lessons remain in the source catalog but are excluded from this book.",
+  "publishedVideoCount": 5,
+  "writtenOnlyLessonCount": 7,
+  "courseChapters": [
+    {
+      "id": "01",
+      "title": "XRiftと制作環境",
+      "description": "作る場所と体験する場所を知り、編集画面を開きます。",
+      "lessons": [
+        {
+          "slug": "course-start-here",
+          "format": "article"
+        },
+        {
+          "slug": "lesson-01-01",
+          "format": "video"
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "基本の操作方法",
+      "description": "3Dの形、マテリアルの色、テクスチャの画像をBoxで試します。",
+      "lessons": [
+        {
+          "slug": "lesson-01-03",
+          "format": "video"
+        },
+        {
+          "slug": "lesson-01-02",
+          "format": "video"
+        },
+        {
+          "slug": "lesson-01-04",
+          "format": "video"
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "空・島・海の作成方法",
+      "description": "Skybox、Terrain、海のマテリアルを順に設定します。",
+      "lessons": [
+        {
+          "slug": "lesson-01-06",
+          "format": "video"
+        },
+        {
+          "slug": "lesson-01-07",
+          "format": "video"
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "好きなオブジェクトの配置",
+      "description": "好きな外部モデルを選んで配置を整えます。",
+      "lessons": [
+        {
+          "slug": "lesson-02-01",
+          "format": "video"
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Playの操作と歩行確認",
+      "description": "人の高さで歩き、見た目と歩きやすさを確かめます。",
+      "lessons": [
+        {
+          "slug": "lesson-01-05",
+          "format": "video"
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "XRiftへの公開方法",
+      "description": "作品情報、送信、審査、一覧掲載を順に確認します。",
+      "lessons": [
+        {
+          "slug": "course-publish-prepare",
+          "format": "article"
+        },
+        {
+          "slug": "course-publish-account",
+          "format": "article"
+        },
+        {
+          "slug": "course-publish-upload",
+          "format": "article"
+        },
+        {
+          "slug": "course-publish-review",
+          "format": "article"
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "公開ワールドへの参加と招待",
+      "description": "公開したワールドで遊び、友達を招待します。",
+      "lessons": [
+        {
+          "slug": "course-publish-invite",
+          "format": "article"
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "slug": "course-start-here",
+      "title": "制作する環境と保存先を決める",
+      "bookPageKey": "new-project",
+      "mediaStatus": "written-only-video-not-recorded",
+      "sourceDocument": "docs/guide/course-start-here.md",
+      "sourceDocumentSha256": "a1bb482e9b59bc4b0088ed5e2b7b2f521e05a81bed12eb9f54f55e193af2dcb5",
+      "courseChapterId": "01",
+      "bookIncluded": true,
+      "bookPage": 4
+    },
+    {
+      "slug": "lesson-01-01",
+      "title": "新しいプロジェクトを作る",
+      "bookPageKey": "new-project",
+      "mediaStatus": "published-video",
+      "sourceDocument": "docs/guide/lesson-01-01.md",
+      "sourceDocumentSha256": "401ef0aa1e1d65246129f15a6fa490576e2c3fffac5ddefa3dcafe6064820e34",
+      "courseChapterId": "01",
+      "url": "https://webxr-jp.github.io/xrift-studio/guide/lesson-01-01.html",
+      "bookIncluded": true,
+      "bookPage": 4
+    },
+    {
+      "slug": "lesson-01-04",
+      "title": "複製とUndo・Redoを使う",
+      "bookPageKey": "add-sphere",
+      "mediaStatus": "published-video",
+      "sourceDocument": "docs/guide/lesson-01-04.md",
+      "sourceDocumentSha256": "3cc17ebef8ea9f884605a67f6a9627639ddd06d98b9ea381007cf47d3d671bb2",
+      "courseChapterId": "02",
+      "url": "https://webxr-jp.github.io/xrift-studio/guide/lesson-01-04.html",
+      "bookIncluded": true,
+      "bookPage": 7
+    },
+    {
+      "slug": "lesson-01-05",
+      "title": "床Collider・SpawnPoint・Playを確認する",
+      "bookPageKey": "collider-spawn",
+      "mediaStatus": "published-video",
+      "sourceDocument": "docs/guide/lesson-01-05.md",
+      "sourceDocumentSha256": "59685e3b8af3e3db9a929705632e88b07a7d28beb36e1f9b97e1a6e42b8d0b31",
+      "courseChapterId": "05",
+      "url": "https://webxr-jp.github.io/xrift-studio/guide/lesson-01-05.html",
+      "bookIncluded": true,
+      "bookPage": 12
+    },
+    {
+      "slug": "lesson-01-06",
+      "title": "ライトの明るさと影を調整する",
+      "bookPageKey": "park-plan",
+      "mediaStatus": "published-video",
+      "sourceDocument": "docs/guide/lesson-01-06.md",
+      "sourceDocumentSha256": "aae7524bcdef9a4a15c6ecf4771ff64935c84a7d406cf71a52e29747071ab153",
+      "courseChapterId": "03",
+      "url": "https://webxr-jp.github.io/xrift-studio/guide/lesson-01-06.html",
+      "bookIncluded": true,
+      "bookPage": 9
+    },
+    {
+      "slug": "lesson-01-07",
+      "title": "Skybox Shaderで青空を作る",
+      "bookPageKey": "park-light",
+      "mediaStatus": "published-video",
+      "sourceDocument": "docs/guide/lesson-01-07.md",
+      "sourceDocumentSha256": "aa351ac8778dbe9f08a6d56ac6631ee38e0507d77ddd2f3093985dc9b625385c",
+      "courseChapterId": "03",
+      "url": "https://webxr-jp.github.io/xrift-studio/guide/lesson-01-07.html",
+      "bookIncluded": true,
+      "bookPage": 8
+    },
+    {
+      "slug": "course-publish-prepare",
+      "title": "公開前のバックアップと作品情報を整える",
+      "bookPageKey": "publish-prepare",
+      "mediaStatus": "written-only-video-not-recorded",
+      "sourceDocument": "docs/guide/course-publish-prepare.md",
+      "sourceDocumentSha256": "fff7b1b39bafd369827436b3e3d2691dd9312f06085b33eae165a297079b8aec",
+      "courseChapterId": "06",
+      "bookIncluded": true,
+      "bookPage": 14
+    },
+    {
+      "slug": "course-publish-account",
+      "title": "公開用のアカウントを確認する",
+      "bookPageKey": "publish-prepare",
+      "mediaStatus": "written-only-video-not-recorded",
+      "sourceDocument": "docs/guide/course-publish-account.md",
+      "sourceDocumentSha256": "71624327f8c06c2937619956dbb11fc5d9f78eb8390fad6207da07befc3eeeb8",
+      "courseChapterId": "06",
+      "bookIncluded": true,
+      "bookPage": 14
+    },
+    {
+      "slug": "course-publish-upload",
+      "title": "ワールドを一度だけ送信する",
+      "bookPageKey": "publish-prepare",
+      "mediaStatus": "written-only-video-not-recorded",
+      "sourceDocument": "docs/guide/course-publish-upload.md",
+      "sourceDocumentSha256": "d483cc1683710e4177077c79e074226ed6df6a9b99a8cd9a482ffb0beb49e3fb",
+      "courseChapterId": "06",
+      "bookIncluded": true,
+      "bookPage": 14
+    },
+    {
+      "slug": "course-publish-review",
+      "title": "審査と一覧への公開を確認する",
+      "bookPageKey": "publish-review",
+      "mediaStatus": "written-only-video-not-recorded",
+      "sourceDocument": "docs/guide/course-publish-review.md",
+      "sourceDocumentSha256": "e53cf2d21993288731e19a069e1f1d028f6b079e5bbc51654aa22ad8fa2d1881",
+      "courseChapterId": "06",
+      "bookIncluded": true,
+      "bookPage": 15
+    },
+    {
+      "slug": "course-publish-invite",
+      "title": "ワールドに入り、友達を招く",
+      "bookPageKey": "publish-review",
+      "mediaStatus": "written-only-video-not-recorded",
+      "sourceDocument": "docs/guide/course-publish-invite.md",
+      "sourceDocumentSha256": "4941cd8ad098a0ca342e8eeb098bd3e8d5983145eabc92b98cab6d4a7ac7e635",
+      "courseChapterId": "07",
+      "bookIncluded": true,
+      "bookPage": 15
+    },
+    {
+      "slug": "book-store-models",
+      "title": "ストアのベンチと木を配置する",
+      "bookPageKey": "import-assets",
+      "mediaStatus": "written-only-video-not-recorded",
+      "sourceDocument": "resources/technical-book/pages/import-assets.json",
+      "sourceDocumentSha256": "8d5dae48ff1add959eb24773617c39175c9e1c66e0411f2b699b0623c1d9a4df",
+      "courseChapterId": "04",
+      "bookIncluded": true,
+      "bookPage": 10
+    }
+  ],
+  "bookProcedures": [
+    {
+      "id": "seaside-terrain",
+      "title": "Terrainの島を選ぶ",
+      "bookPageKey": "park-light",
+      "mediaStatus": "manuscript-only",
+      "guideUrl": "https://webxr-jp.github.io/xrift-studio/guide/terrain.html",
+      "bookPage": 8
+    },
+    {
+      "id": "seaside-water",
+      "title": "海のマテリアルを選ぶ",
+      "bookPageKey": "park-plan",
+      "mediaStatus": "manuscript-only",
+      "guideUrl": "https://webxr-jp.github.io/xrift-studio/guide/sky-and-water.html",
+      "bookPage": 9
+    }
+  ],
+  "catalogPublishedVideoCount": 19,
+  "catalogWrittenOnlyLessonCount": 10,
+  "bookTitle": "はじめてのXRift Studio",
+  "pageCount": 15,
+  "chapters": [
+    {
+      "id": "01",
+      "title": "XRiftと制作環境",
+      "description": "サービスと画面を知り、新しいワールドを開きます。",
+      "pageKeys": [
+        "studio-role",
+        "new-project",
+        "editor-layout"
+      ]
+    },
+    {
+      "id": "02",
+      "title": "基本の操作方法",
+      "description": "色・画像・形・配置を試します。",
+      "pageKeys": [
+        "material-color",
+        "add-sphere"
+      ]
+    },
+    {
+      "id": "03",
+      "title": "空・島・海の作成方法",
+      "description": "空と地形、海と光を設定します。",
+      "pageKeys": [
+        "park-light",
+        "park-plan"
+      ]
+    },
+    {
+      "id": "04",
+      "title": "好きなモデルの配置",
+      "description": "モデルを配置し、数値の目安を確認します。",
+      "pageKeys": [
+        "import-assets",
+        "park-placement"
+      ]
+    },
+    {
+      "id": "05",
+      "title": "動作確認と歩行",
+      "description": "床と開始位置を設定して、実際に歩きます。",
+      "pageKeys": [
+        "collider-spawn"
+      ]
+    },
+    {
+      "id": "06",
+      "title": "公開データの送信",
+      "description": "公開の直前にアカウントとAPIキーを用意し、作品を送信します。",
+      "pageKeys": [
+        "account-prepare",
+        "publish-prepare"
+      ]
+    },
+    {
+      "id": "07",
+      "title": "公開後の確認と招待",
+      "description": "公開状況を確認し、友達を招きます。",
+      "pageKeys": [
+        "publish-review"
+      ]
+    }
+  ]
+}

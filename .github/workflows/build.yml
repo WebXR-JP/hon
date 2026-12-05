@@ -1,0 +1,150 @@
+name: Build and test
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+  # release.yml builds the same artifacts before publishing them.
+  workflow_call:
+permissions:
+  contents: read
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: jurplel/install-qt-action@v4
+        with:
+          version: '6.8.3'
+          arch: win64_msvc2022_64
+          cache: true
+      - run: cmake -S . -B build -A x64 -DBUILD_TESTING=ON
+      - run: cmake --build build --config Release --parallel
+      - run: ctest --test-dir build -C Release --output-on-failure
+      - run: python tests/mcp_test.py build/Release/hon.exe
+      - run: python tests/hot_reload_test.py build/Release/hon.exe
+      - name: Test native layout
+        shell: pwsh
+        run: |
+          $env:QT_QPA_PLATFORM = 'windows'
+          $env:QT_QUICK_BACKEND = 'software'
+          python tests/layout_test.py build/Release/hon.exe
+      - run: python scripts/build-docs.py build/Release/hon.exe dist/docs
+      - name: Package portable app
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force dist/hon
+          Copy-Item build/Release/hon.exe dist/hon/
+          windeployqt --release --qmldir qml --no-translations dist/hon/hon.exe
+          Copy-Item README.md dist/hon/
+          Copy-Item -Recurse docs,examples dist/hon/
+          New-Item -ItemType Directory -Force dist/hon/licenses
+          Copy-Item licenses/* dist/hon/licenses/ -Recurse
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hon-windows-x64
+          path: dist/hon
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hon-docs-windows
+          path: dist/docs
+  macos:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - runner: macos-15
+            arch: arm64
+          - runner: macos-15-intel
+            arch: x86_64
+    runs-on: ${{ matrix.runner }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: jurplel/install-qt-action@v4
+        with:
+          version: '6.8.3'
+          host: mac
+          arch: clang_64
+          cache: true
+      - run: cmake -S . -B build -G Ninja -DBUILD_TESTING=ON -DCMAKE_BUILD_TYPE=Release -DHON_DEPLOY_RUNTIME=ON -DCMAKE_OSX_ARCHITECTURES=${{ matrix.arch }} -DCMAKE_OSX_DEPLOYMENT_TARGET=12.0
+      - run: cmake --build build --parallel
+      - run: ctest --test-dir build --output-on-failure
+      - run: python3 tests/mcp_test.py build/hon.app/Contents/MacOS/hon
+      - run: python3 tests/hot_reload_test.py build/hon.app/Contents/MacOS/hon
+      - run: QT_QPA_PLATFORM=offscreen QT_QUICK_BACKEND=software python3 tests/layout_test.py build/hon.app/Contents/MacOS/hon
+      - run: python3 scripts/build-docs.py build/hon.app/Contents/MacOS/hon dist/docs
+      - name: Package macOS app
+        run: cmake --install build --prefix "$PWD/dist/hon-macos-${{ matrix.arch }}"
+      - name: Smoke test installed macOS app
+        run: |
+          env -u DYLD_LIBRARY_PATH -u DYLD_FRAMEWORK_PATH -u QT_PLUGIN_PATH -u QT_QPA_PLATFORM_PLUGIN_PATH -u QML2_IMPORT_PATH -u QML_IMPORT_PATH \
+            QT_QPA_PLATFORM=offscreen QT_QUICK_BACKEND=software \
+            ./dist/hon-macos-${{ matrix.arch }}/hon.app/Contents/MacOS/hon --template chapter-tech --capture dist/hon-macos-preview-${{ matrix.arch }}.png
+          env -u DYLD_LIBRARY_PATH -u DYLD_FRAMEWORK_PATH -u QT_PLUGIN_PATH -u QT_QPA_PLATFORM_PLUGIN_PATH -u QML2_IMPORT_PATH -u QML_IMPORT_PATH \
+            QT_QPA_PLATFORM=offscreen QT_QUICK_BACKEND=software \
+            ./dist/hon-macos-${{ matrix.arch }}/hon.app/Contents/MacOS/hon --template book-tech --export-book dist/hon-macos-export-${{ matrix.arch }}
+          ditto -c -k --sequesterRsrc --keepParent dist/hon-macos-${{ matrix.arch }} dist/hon-macos-${{ matrix.arch }}.zip
+        timeout-minutes: 2
+      - name: Metal smoke test installed macOS app
+        run: |
+          env -u DYLD_LIBRARY_PATH -u DYLD_FRAMEWORK_PATH -u QT_PLUGIN_PATH -u QT_QPA_PLATFORM_PLUGIN_PATH -u QML2_IMPORT_PATH -u QML_IMPORT_PATH \
+            -u QT_QUICK_BACKEND -u QSG_RHI_BACKEND \
+            QT_QPA_PLATFORM=cocoa QSG_INFO=1 QT_FORCE_STDERR_LOGGING=1 \
+            ./dist/hon-macos-${{ matrix.arch }}/hon.app/Contents/MacOS/hon --template chapter-tech --capture dist/hon-macos-metal-${{ matrix.arch }}.png
+        timeout-minutes: 2
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hon-metal-preview-${{ matrix.arch }}
+          path: dist/hon-macos-metal-${{ matrix.arch }}.png
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hon-macos-${{ matrix.arch }}
+          path: dist/hon-macos-${{ matrix.arch }}.zip
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hon-docs-macos-${{ matrix.arch }}
+          path: dist/docs
+          if-no-files-found: error
+  linux:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y ninja-build libgl1-mesa-dev libxkbcommon-dev libxcb-cursor0 libvulkan1 mesa-vulkan-drivers xvfb fonts-noto-cjk patchelf
+      - uses: jurplel/install-qt-action@v4
+        with:
+          version: '6.8.3'
+          cache: true
+      - run: cmake -S . -B build -G Ninja -DBUILD_TESTING=ON -DCMAKE_BUILD_TYPE=Release -DHON_DEPLOY_RUNTIME=ON -DCMAKE_INSTALL_BINDIR=bin -DCMAKE_INSTALL_LIBDIR=lib
+      - run: cmake --build build --parallel
+      - run: ctest --test-dir build --output-on-failure
+      - run: python3 tests/mcp_test.py build/hon
+      - run: python3 tests/hot_reload_test.py build/hon
+      - run: QT_QPA_PLATFORM=offscreen QT_QUICK_BACKEND=software python3 tests/layout_test.py build/hon
+      - run: python3 scripts/build-docs.py build/hon dist/docs
+      - name: Package Linux app
+        run: cmake --install build --prefix "$PWD/dist/hon-linux-x64"
+      - name: Smoke test installed Linux app
+        run: |
+          env -u LD_LIBRARY_PATH -u QT_PLUGIN_PATH -u QML2_IMPORT_PATH -u QML_IMPORT_PATH \
+            QT_QPA_PLATFORM=offscreen QT_QUICK_BACKEND=software \
+            ./dist/hon-linux-x64/bin/hon --template chapter-tech --capture dist/hon-linux-preview.png
+          tar -C dist -czf dist/hon-linux-x64.tar.gz hon-linux-x64
+        timeout-minutes: 2
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hon-linux-x64
+          path: dist/hon-linux-x64.tar.gz
+          if-no-files-found: error
+      - name: Vulkan smoke test
+        run: xvfb-run -a ./build/hon --capture preview.png
+        timeout-minutes: 2
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hon-vulkan-preview
+          path: preview.png
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hon-docs-linux
+          path: dist/docs

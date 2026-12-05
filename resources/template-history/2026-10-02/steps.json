@@ -1,0 +1,143 @@
+{
+  "id": "steps",
+  "name": "ステップバイステップ",
+  "description": "ゴールから操作へ進み、実画面で結果を確認する二段階の手順",
+  "category": "操作",
+  "tags": [
+    "操作",
+    "ゴール",
+    "手順",
+    "steps",
+    "goal"
+  ],
+  "pageSize": "A4",
+  "thumbnail": "auto",
+  "assets": [
+    {
+      "source": "assets/guide-create-name.png",
+      "path": ":/book/assets/guide-create-name.png"
+    },
+    {
+      "source": "assets/xrift-studio/studio-screen-editor.png",
+      "path": ":/library/assets/xrift-studio/studio-screen-editor.png"
+    }
+  ],
+  "document": {
+    "version": 5,
+    "title": "ステップバイステップ",
+    "pageSize": "A4",
+    "pages": [
+      {
+        "id": "replace-at-load",
+        "title": "ステップバイステップ",
+        "frames": [
+          {
+            "id": "replace-at-load",
+            "type": "text",
+            "x": 18,
+            "y": 18,
+            "width": 174,
+            "height": 24,
+            "text": "新しいワールドを開く",
+            "fontFamily": "@sans",
+            "fontSize": 24,
+            "lineHeight": 1.65,
+            "color": "#21314a",
+            "bold": true
+          },
+          {
+            "id": "replace-at-load",
+            "type": "text",
+            "x": 18,
+            "y": 51,
+            "width": 174,
+            "height": 19,
+            "text": "ゴール：何も置いていない編集画面を開きます。",
+            "fontFamily": "@sans",
+            "fontSize": 12,
+            "lineHeight": 1.65,
+            "color": "#21314a",
+            "bold": true
+          },
+          {
+            "id": "replace-at-load",
+            "type": "text",
+            "x": 18,
+            "y": 82,
+            "width": 174,
+            "height": 14,
+            "text": "1  新しいプロジェクトを作る",
+            "fontFamily": "@sans",
+            "fontSize": 13,
+            "lineHeight": 1.65,
+            "color": "#21314a",
+            "bold": true
+          },
+          {
+            "id": "replace-at-load",
+            "type": "image",
+            "x": 18,
+            "y": 102,
+            "width": 102,
+            "height": 77,
+            "source": "assets/guide-create-name.png",
+            "fit": "contain"
+          },
+          {
+            "id": "replace-at-load",
+            "type": "text",
+            "x": 130,
+            "y": 106,
+            "width": 62,
+            "height": 67,
+            "text": "Studioで新規作成を選び、プロジェクトの名前を入力します。「空のワールド」を選び、作成ボタンを押します。",
+            "fontFamily": "@sans",
+            "fontSize": 11,
+            "lineHeight": 1.65,
+            "color": "#21314a"
+          },
+          {
+            "id": "replace-at-load",
+            "type": "text",
+            "x": 18,
+            "y": 192,
+            "width": 174,
+            "height": 14,
+            "text": "2  開いた画面を確かめる",
+            "fontFamily": "@sans",
+            "fontSize": 13,
+            "lineHeight": 1.65,
+            "color": "#21314a",
+            "bold": true
+          },
+          {
+            "id": "replace-at-load",
+            "type": "image",
+            "x": 18,
+            "y": 212,
+            "width": 102,
+            "height": 73,
+            "source": "assets/xrift-studio/studio-screen-editor.png",
+            "fit": "contain"
+          },
+          {
+            "id": "replace-at-load",
+            "type": "text",
+            "x": 130,
+            "y": 216,
+            "width": 62,
+            "height": 67,
+            "text": "左の画面のように、中央に床の目盛りが見えたら次へ進みます。",
+            "fontFamily": "@sans",
+            "fontSize": 11,
+            "lineHeight": 1.65,
+            "color": "#21314a"
+          }
+        ]
+      }
+    ],
+    "header": [],
+    "footer": [],
+    "masterStartPage": 1
+  }
+}

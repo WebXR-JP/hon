@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "templateVersion": 2,
+  "book": "book-tech",
+  "cover": "cover-tech",
+  "contents": "toc-tech",
+  "chapter": "chapter-tech",
+  "procedure": "steps",
+  "videoIndex": "video-guide",
+  "videoReferenceBlock": "video-reference",
+  "source": "lesson-manifest-source.json",
+  "output": "lesson-manifest.json",
+  "navigationExporter": "scripts/export-learning-book.py"
+}

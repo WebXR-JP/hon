@@ -1,0 +1,57 @@
+{
+  "id": "learning-goal",
+  "name": "このページの目標",
+  "category": "教材記号",
+  "description": "操作を始める前に、作るものと目指す結果を短く示す",
+  "tags": [
+    "目標",
+    "学習",
+    "ゴール",
+    "learning",
+    "goal"
+  ],
+  "frames": [
+    {
+      "id": "learning-goal-0",
+      "type": "text",
+      "x": 0,
+      "y": 0.0,
+      "width": 174,
+      "height": 14.5,
+      "text": "",
+      "fontFamily": "Noto Sans JP",
+      "fontSize": 4,
+      "lineHeight": 1.4,
+      "color": "#171c24",
+      "background": "#f5f1fa",
+      "borderRadius": 2
+    },
+    {
+      "id": "learning-goal-1",
+      "type": "text",
+      "x": 3,
+      "y": 2.5,
+      "width": 31,
+      "height": 8,
+      "text": "このページの目標",
+      "fontFamily": "Noto Sans JP",
+      "fontSize": 8.7,
+      "lineHeight": 1.4,
+      "color": "#72519a",
+      "bold": true
+    },
+    {
+      "id": "learning-goal-2",
+      "type": "text",
+      "x": 36,
+      "y": 1.7999999999999972,
+      "width": 135,
+      "height": 12,
+      "text": "新しいワールドを作り、保存された編集画面を開く。",
+      "fontFamily": "Noto Sans JP",
+      "fontSize": 10.2,
+      "lineHeight": 1.4,
+      "color": "#171c24"
+    }
+  ]
+}

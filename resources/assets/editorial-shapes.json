@@ -1,0 +1,13 @@
+[
+  {
+    "id": "editorial-rule",
+    "name": "誌面の細い罫線",
+    "category": "教材記号",
+    "kind": "vector",
+    "description": "幅に合わせて伸びる0.2mmの罫線（高さ5mmの枠）。章見出し・コラム・目次に共用",
+    "tags": ["罫線", "誌面", "区切り", "rule", "editorial", "divider"],
+    "license": "hon original vector geometry",
+    "stretch": true,
+    "paths": [{"commands": [["M", 0, 50], ["L", 100, 50]], "fill": "none", "stroke": "currentColor", "width": 4}]
+  }
+]

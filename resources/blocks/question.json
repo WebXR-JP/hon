@@ -1,0 +1,66 @@
+{
+  "id": "question",
+  "name": "QUESTION",
+  "category": "教材記号",
+  "description": "質問を本文の途中へ配置",
+  "tags": [
+    "QUESTION",
+    "質問",
+    "callout",
+    "補足"
+  ],
+  "frames": [
+    {
+      "id": "replace-at-load",
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "width": 166,
+      "height": 36,
+      "text": "",
+      "fontFamily": "@sans",
+      "fontSize": 4,
+      "lineHeight": 1.6,
+      "color": "#11213a",
+      "background": "#f3f0fc",
+      "borderRadius": 2
+    },
+    {
+      "id": "replace-at-load",
+      "type": "vector",
+      "asset": "question",
+      "x": 5,
+      "y": 3,
+      "width": 8,
+      "height": 8,
+      "color": "#8062ba"
+    },
+    {
+      "id": "replace-at-load",
+      "type": "text",
+      "x": 16,
+      "y": 3,
+      "width": 143,
+      "height": 9,
+      "text": "質問",
+      "fontFamily": "@sans",
+      "fontSize": 12,
+      "lineHeight": 1.3,
+      "color": "#8062ba",
+      "bold": true
+    },
+    {
+      "id": "replace-at-load",
+      "type": "text",
+      "x": 6,
+      "y": 13,
+      "width": 154,
+      "height": 21,
+      "text": "Assetsに素材を作っただけで、展示物の色は変わるでしょうか？",
+      "fontFamily": "@sans",
+      "fontSize": 10,
+      "lineHeight": 1.5,
+      "color": "#11213a"
+    }
+  ]
+}

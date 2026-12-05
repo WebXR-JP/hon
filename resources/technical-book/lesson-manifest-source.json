@@ -1,0 +1,455 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-10-07",
+  "honBaselineCommit": "d9e02c317cd2878d9b9ff15cd901621cb11db8b0",
+  "courseStatus": "Beginner scope: basic editing, seaside scenery, object placement, Play, publication and visiting. Advanced lessons remain in the source catalog but are excluded from this book.",
+  "publishedVideoCount": 8,
+  "writtenOnlyLessonCount": 6,
+  "courseChapters": [
+    {
+      "id": "01",
+      "title": "XRiftと制作環境",
+      "description": "作る場所と体験する場所を知り、編集画面を開きます。",
+      "lessons": [
+        {
+          "slug": "course-start-here",
+          "format": "article"
+        },
+        {
+          "slug": "lesson-01-01",
+          "format": "video"
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "基本の操作方法",
+      "description": "3Dの形、マテリアルの色、テクスチャの画像をBoxで試します。",
+      "lessons": [
+        {
+          "slug": "lesson-01-03",
+          "format": "video"
+        },
+        {
+          "slug": "lesson-01-02",
+          "format": "video"
+        },
+        {
+          "slug": "lesson-01-04",
+          "format": "video"
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "空・島・海の作成方法",
+      "description": "Skybox、Terrain、海のマテリアルを順に設定します。",
+      "lessons": [
+        {
+          "slug": "lesson-01-06",
+          "format": "video"
+        },
+        {
+          "slug": "lesson-01-07",
+          "format": "video"
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "好きなオブジェクトの配置",
+      "description": "好きな外部モデルを選んで配置を整えます。",
+      "lessons": [
+        {
+          "slug": "lesson-02-01",
+          "format": "video"
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Playの操作と歩行確認",
+      "description": "人の高さで歩き、見た目と歩きやすさを確かめます。",
+      "lessons": [
+        {
+          "slug": "lesson-01-05",
+          "format": "video"
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "XRiftへの公開方法",
+      "description": "作品情報、送信、審査、一覧掲載を順に確認します。",
+      "lessons": [
+        {
+          "slug": "course-publish-prepare",
+          "format": "article"
+        },
+        {
+          "slug": "course-publish-account",
+          "format": "article"
+        },
+        {
+          "slug": "course-publish-upload",
+          "format": "article"
+        },
+        {
+          "slug": "course-publish-review",
+          "format": "article"
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "公開ワールドへの参加と招待",
+      "description": "公開したワールドで遊び、友達を招待します。",
+      "lessons": [
+        {
+          "slug": "course-publish-invite",
+          "format": "article"
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "slug": "course-start-here",
+      "title": "制作する環境と保存先を決める",
+      "bookPageKey": "new-project",
+      "mediaStatus": "written-only-video-not-recorded",
+      "sourceDocument": "docs/guide/course-start-here.md",
+      "sourceDocumentSha256": "a1bb482e9b59bc4b0088ed5e2b7b2f521e05a81bed12eb9f54f55e193af2dcb5",
+      "courseChapterId": "01",
+      "bookIncluded": true
+    },
+    {
+      "slug": "lesson-01-01",
+      "title": "新しいプロジェクトを作る",
+      "bookPageKey": "new-project",
+      "mediaStatus": "published-video",
+      "sourceDocument": "docs/guide/lesson-01-01.md",
+      "sourceDocumentSha256": "401ef0aa1e1d65246129f15a6fa490576e2c3fffac5ddefa3dcafe6064820e34",
+      "courseChapterId": "01",
+      "url": "https://webxr-jp.github.io/xrift-studio/guide/lesson-01-01.html",
+      "bookIncluded": true
+    },
+    {
+      "slug": "lesson-01-03",
+      "title": "Hierarchyで選ぶ・視点を動かす",
+      "bookPageKey": "select-view",
+      "mediaStatus": "published-video",
+      "sourceDocument": "docs/guide/lesson-01-03.md",
+      "sourceDocumentSha256": "16188a3d61717b427c49c285ddbd737a32bf97c69d9127a8ed203fed25d822bc",
+      "courseChapterId": "02",
+      "url": "https://webxr-jp.github.io/xrift-studio/guide/lesson-01-03.html",
+      "bookIncluded": false
+    },
+    {
+      "slug": "lesson-01-02",
+      "title": "オブジェクトを移動・拡大縮小する",
+      "bookPageKey": "transform",
+      "mediaStatus": "published-video",
+      "sourceDocument": "docs/guide/lesson-01-02.md",
+      "sourceDocumentSha256": "57abf78f579aba0c8739666f0f1303c5226b2267ee491bcef60887646b8a1e9e",
+      "courseChapterId": "02",
+      "url": "https://webxr-jp.github.io/xrift-studio/guide/lesson-01-02.html",
+      "bookIncluded": false
+    },
+    {
+      "slug": "lesson-01-04",
+      "title": "複製とUndo・Redoを使う",
+      "bookPageKey": "add-sphere",
+      "mediaStatus": "published-video",
+      "sourceDocument": "docs/guide/lesson-01-04.md",
+      "sourceDocumentSha256": "3cc17ebef8ea9f884605a67f6a9627639ddd06d98b9ea381007cf47d3d671bb2",
+      "courseChapterId": "02",
+      "url": "https://webxr-jp.github.io/xrift-studio/guide/lesson-01-04.html",
+      "bookIncluded": true
+    },
+    {
+      "slug": "course-save-backup",
+      "title": "保存して開き直し、バックアップを残す",
+      "bookPageKey": "save-backup",
+      "mediaStatus": "written-only-video-not-recorded",
+      "sourceDocument": "docs/guide/course-save-backup.md",
+      "sourceDocumentSha256": "5b2e7ed68fff63a76243ae6af2ca30f8624090e6e09459fb3b72a23a289b65bf",
+      "bookIncluded": false,
+      "bookExclusionReason": "Outside the streamlined beginner book"
+    },
+    {
+      "slug": "lesson-02-01",
+      "title": "外部GLBを読み込んで配置する",
+      "bookPageKey": "import-assets",
+      "mediaStatus": "published-video",
+      "sourceDocument": "docs/guide/lesson-02-01.md",
+      "sourceDocumentSha256": "7c9d42634d4c7d198886cf788a4b01bcb353eb7416e6983d2df95bb9e5f98b68",
+      "courseChapterId": "04",
+      "url": "https://webxr-jp.github.io/xrift-studio/guide/lesson-02-01.html",
+      "bookIncluded": false,
+      "bookExclusionReason": "現行入門書はストアの3Dセットから追加するため、外部GLB取り込みの動画は掲載しない"
+    },
+    {
+      "slug": "lesson-02-03",
+      "title": "PBRの色と光沢を調整する",
+      "bookPageKey": "material-pbr",
+      "mediaStatus": "published-video",
+      "sourceDocument": "docs/guide/lesson-02-03.md",
+      "sourceDocumentSha256": "d8c90168625395e7df0edb76ffd06286b8f7caea49e3478562e0c3a815725bb1",
+      "url": "https://webxr-jp.github.io/xrift-studio/guide/lesson-02-03.html",
+      "bookIncluded": false,
+      "bookExclusionReason": "Outside the streamlined beginner book"
+    },
+    {
+      "slug": "lesson-02-04",
+      "title": "画像を貼って、模様の大きさを変える",
+      "bookPageKey": "textures",
+      "mediaStatus": "published-video",
+      "sourceDocument": "docs/guide/lesson-02-04.md",
+      "sourceDocumentSha256": "729102148b88cad9c2bcc0cafa1e1d398a7fd5c00dbb24c106da5fa47ea9dce6",
+      "url": "https://webxr-jp.github.io/xrift-studio/guide/lesson-02-04.html",
+      "bookIncluded": false,
+      "bookExclusionReason": "Outside the streamlined beginner book"
+    },
+    {
+      "slug": "lesson-02-07",
+      "title": "MToonでアニメ調の陰影を作る",
+      "bookPageKey": "mtoon",
+      "mediaStatus": "published-video",
+      "sourceDocument": "docs/guide/lesson-02-07.md",
+      "sourceDocumentSha256": "07a42bbe3d5bafb72d5f89a491409bd12a48d672e657ac41b02af9a44ff94a27",
+      "url": "https://webxr-jp.github.io/xrift-studio/guide/lesson-02-07.html",
+      "bookIncluded": false,
+      "bookExclusionReason": "Outside the streamlined beginner book"
+    },
+    {
+      "slug": "lesson-02-08",
+      "title": "Prefabを作って再利用する",
+      "bookPageKey": "prefab",
+      "mediaStatus": "published-video",
+      "sourceDocument": "docs/guide/lesson-02-08.md",
+      "sourceDocumentSha256": "928b9d5b931be67600e4914dba35e5af24feb3c5f19c66e6459f09467cdceb1c",
+      "url": "https://webxr-jp.github.io/xrift-studio/guide/lesson-02-08.html",
+      "bookIncluded": false,
+      "bookExclusionReason": "Outside the streamlined beginner book"
+    },
+    {
+      "slug": "lesson-01-05",
+      "title": "床Collider・SpawnPoint・Playを確認する",
+      "bookPageKey": "collider-spawn",
+      "mediaStatus": "published-video",
+      "sourceDocument": "docs/guide/lesson-01-05.md",
+      "sourceDocumentSha256": "59685e3b8af3e3db9a929705632e88b07a7d28beb36e1f9b97e1a6e42b8d0b31",
+      "courseChapterId": "05",
+      "url": "https://webxr-jp.github.io/xrift-studio/guide/lesson-01-05.html",
+      "bookIncluded": true
+    },
+    {
+      "slug": "lesson-01-06",
+      "title": "ライトの明るさと影を調整する",
+      "bookPageKey": "park-plan",
+      "mediaStatus": "published-video",
+      "sourceDocument": "docs/guide/lesson-01-06.md",
+      "sourceDocumentSha256": "aae7524bcdef9a4a15c6ecf4771ff64935c84a7d406cf71a52e29747071ab153",
+      "courseChapterId": "03",
+      "url": "https://webxr-jp.github.io/xrift-studio/guide/lesson-01-06.html",
+      "bookIncluded": true
+    },
+    {
+      "slug": "lesson-01-07",
+      "title": "Skybox Shaderで青空を作る",
+      "bookPageKey": "park-light",
+      "mediaStatus": "published-video",
+      "sourceDocument": "docs/guide/lesson-01-07.md",
+      "sourceDocumentSha256": "aa351ac8778dbe9f08a6d56ac6631ee38e0507d77ddd2f3093985dc9b625385c",
+      "courseChapterId": "03",
+      "url": "https://webxr-jp.github.io/xrift-studio/guide/lesson-01-07.html",
+      "bookIncluded": true
+    },
+    {
+      "slug": "lesson-01-08",
+      "title": "HDRIを背景と環境光に使う",
+      "bookPageKey": "light-hdri",
+      "mediaStatus": "published-video",
+      "sourceDocument": "docs/guide/lesson-01-08.md",
+      "sourceDocumentSha256": "fbbde872fbf6df4fd9c35fc73012af1260df3678fe2717035022244555b4aefc",
+      "url": "https://webxr-jp.github.io/xrift-studio/guide/lesson-01-08.html",
+      "bookIncluded": false,
+      "bookExclusionReason": "Outside the streamlined beginner book"
+    },
+    {
+      "slug": "lesson-03-00",
+      "title": "ノードをつないで箱を動かす",
+      "bookPageKey": "nodes-start",
+      "mediaStatus": "published-video",
+      "sourceDocument": "docs/guide/lesson-03-00.md",
+      "sourceDocumentSha256": "247b9860d9a1b51403da3f6db5439e9440af319442bb9d8cfa99557209228cb0",
+      "url": "https://webxr-jp.github.io/xrift-studio/guide/lesson-03-00.html",
+      "bookIncluded": false,
+      "bookExclusionReason": "Outside the streamlined beginner book"
+    },
+    {
+      "slug": "lesson-03-01",
+      "title": "押すと動くボタンを作る",
+      "bookPageKey": "nodes-interact",
+      "mediaStatus": "published-video",
+      "sourceDocument": "docs/guide/lesson-03-01.md",
+      "sourceDocumentSha256": "23ae748c0e031391602c86a652bf3422bda40e72410b66eb265b59bc998019b9",
+      "url": "https://webxr-jp.github.io/xrift-studio/guide/lesson-03-01.html",
+      "bookIncluded": false,
+      "bookExclusionReason": "Outside the streamlined beginner book"
+    },
+    {
+      "slug": "lesson-03-02",
+      "title": "Delayで待ってから動かす",
+      "bookPageKey": "nodes-interact",
+      "mediaStatus": "published-video",
+      "sourceDocument": "docs/guide/lesson-03-02.md",
+      "sourceDocumentSha256": "50c23d4b435f0f5527034222f52ffbb6b296ec2d347d2ecf070bca55f3847b53",
+      "url": "https://webxr-jp.github.io/xrift-studio/guide/lesson-03-02.html",
+      "bookIncluded": false,
+      "bookExclusionReason": "Outside the streamlined beginner book"
+    },
+    {
+      "slug": "lesson-03-04",
+      "title": "テンプレートでBoxを回転させる",
+      "bookPageKey": "script-rotation",
+      "mediaStatus": "published-video",
+      "sourceDocument": "docs/guide/lesson-03-04.md",
+      "sourceDocumentSha256": "d36210104363c7b24573e4e50f1de4ce248707b1b25b0c958a20205b7c8d40b2",
+      "url": "https://webxr-jp.github.io/xrift-studio/guide/lesson-03-04.html",
+      "bookIncluded": false,
+      "bookExclusionReason": "Outside the streamlined beginner book"
+    },
+    {
+      "slug": "lesson-04-08",
+      "title": "Bloomで光をにじませる",
+      "bookPageKey": "bloom-capacity",
+      "mediaStatus": "published-video",
+      "sourceDocument": "docs/guide/lesson-04-08.md",
+      "sourceDocumentSha256": "51697b8ae1dd5304968752c18d2766bc6e456c34ac802540246d1ffb2482d8f3",
+      "url": "https://webxr-jp.github.io/xrift-studio/guide/lesson-04-08.html",
+      "bookIncluded": false,
+      "bookExclusionReason": "Outside the streamlined beginner book"
+    },
+    {
+      "slug": "lesson-04-09",
+      "title": "テクスチャの解像度と容量を確認する",
+      "bookPageKey": "bloom-capacity",
+      "mediaStatus": "published-video",
+      "sourceDocument": "docs/guide/lesson-04-09.md",
+      "sourceDocumentSha256": "9d6779924fc60bbb046cdf2486e9acc25400266f38f7ecd6817603848a73559d",
+      "url": "https://webxr-jp.github.io/xrift-studio/guide/lesson-04-09.html",
+      "bookIncluded": false,
+      "bookExclusionReason": "Outside the streamlined beginner book"
+    },
+    {
+      "slug": "course-test-world",
+      "title": "公開前のワールドを同じ順番でテストする",
+      "bookPageKey": "test-checklist",
+      "mediaStatus": "written-only-video-not-recorded",
+      "sourceDocument": "docs/guide/course-test-world.md",
+      "sourceDocumentSha256": "09a627c07520675142f07b05d39dc5edc4516a68561f21535599e962840feccd",
+      "bookIncluded": false,
+      "bookExclusionReason": "Outside the streamlined beginner book"
+    },
+    {
+      "slug": "course-optimize-world",
+      "title": "容量を調べ、必要な画像だけ軽くする",
+      "bookPageKey": "bloom-capacity",
+      "mediaStatus": "written-only-video-not-recorded",
+      "sourceDocument": "docs/guide/course-optimize-world.md",
+      "sourceDocumentSha256": "c6ca512d31bf78fcf0b84e7b3fc3fa1fff88c8cd44e2a5114721d1270528c8da",
+      "bookIncluded": false,
+      "bookExclusionReason": "Outside the streamlined beginner book"
+    },
+    {
+      "slug": "course-publish-prepare",
+      "title": "公開前のバックアップと作品情報を整える",
+      "bookPageKey": "publish-prepare",
+      "mediaStatus": "written-only-video-not-recorded",
+      "sourceDocument": "docs/guide/course-publish-prepare.md",
+      "sourceDocumentSha256": "fff7b1b39bafd369827436b3e3d2691dd9312f06085b33eae165a297079b8aec",
+      "courseChapterId": "06",
+      "bookIncluded": true
+    },
+    {
+      "slug": "course-publish-account",
+      "title": "公開用のアカウントを確認する",
+      "bookPageKey": "publish-prepare",
+      "mediaStatus": "written-only-video-not-recorded",
+      "sourceDocument": "docs/guide/course-publish-account.md",
+      "sourceDocumentSha256": "71624327f8c06c2937619956dbb11fc5d9f78eb8390fad6207da07befc3eeeb8",
+      "courseChapterId": "06",
+      "bookIncluded": true
+    },
+    {
+      "slug": "course-publish-upload",
+      "title": "ワールドを一度だけ送信する",
+      "bookPageKey": "publish-prepare",
+      "mediaStatus": "written-only-video-not-recorded",
+      "sourceDocument": "docs/guide/course-publish-upload.md",
+      "sourceDocumentSha256": "d483cc1683710e4177077c79e074226ed6df6a9b99a8cd9a482ffb0beb49e3fb",
+      "courseChapterId": "06",
+      "bookIncluded": true
+    },
+    {
+      "slug": "course-publish-review",
+      "title": "審査と一覧への公開を確認する",
+      "bookPageKey": "publish-review",
+      "mediaStatus": "written-only-video-not-recorded",
+      "sourceDocument": "docs/guide/course-publish-review.md",
+      "sourceDocumentSha256": "e53cf2d21993288731e19a069e1f1d028f6b079e5bbc51654aa22ad8fa2d1881",
+      "courseChapterId": "06",
+      "bookIncluded": true
+    },
+    {
+      "slug": "course-publish-update",
+      "title": "同じワールドを更新する",
+      "bookPageKey": "publish-update",
+      "mediaStatus": "written-only-video-not-recorded",
+      "sourceDocument": "docs/guide/course-publish-update.md",
+      "sourceDocumentSha256": "ed5f81d896baef6fd701751bf2c59255614eb64e07ba74f02d306fc674ae452b",
+      "bookIncluded": false,
+      "bookExclusionReason": "Outside the streamlined beginner book"
+    },
+    {
+      "slug": "course-publish-invite",
+      "title": "ワールドに入り、友達を招く",
+      "bookPageKey": "publish-review",
+      "mediaStatus": "written-only-video-not-recorded",
+      "sourceDocument": "docs/guide/course-publish-invite.md",
+      "sourceDocumentSha256": "4941cd8ad098a0ca342e8eeb098bd3e8d5983145eabc92b98cab6d4a7ac7e635",
+      "courseChapterId": "07",
+      "bookIncluded": true
+    },
+    {
+      "slug": "book-store-models",
+      "title": "ストアのベンチと木を配置する",
+      "bookPageKey": "import-assets",
+      "mediaStatus": "written-only-video-not-recorded",
+      "sourceDocument": "resources/technical-book/pages/import-assets.json",
+      "sourceDocumentSha256": "8d5dae48ff1add959eb24773617c39175c9e1c66e0411f2b699b0623c1d9a4df",
+      "courseChapterId": "04",
+      "bookIncluded": true
+    }
+  ],
+  "bookProcedures": [
+    {
+      "id": "seaside-terrain",
+      "title": "Terrainの島を選ぶ",
+      "bookPageKey": "park-light",
+      "mediaStatus": "manuscript-only",
+      "guideUrl": "https://webxr-jp.github.io/xrift-studio/guide/terrain.html"
+    },
+    {
+      "id": "seaside-water",
+      "title": "海のマテリアルを選ぶ",
+      "bookPageKey": "park-plan",
+      "mediaStatus": "manuscript-only",
+      "guideUrl": "https://webxr-jp.github.io/xrift-studio/guide/sky-and-water.html"
+    }
+  ],
+  "catalogPublishedVideoCount": 19,
+  "catalogWrittenOnlyLessonCount": 10
+}

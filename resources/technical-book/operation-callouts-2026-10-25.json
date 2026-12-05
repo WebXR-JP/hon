@@ -1,0 +1,2591 @@
+{
+  "reviewedOn": "2026-10-25",
+  "studioVersion": "1.0.16",
+  "studioUrl": "https://webxr-jp.github.io/xrift-studio/editor.html",
+  "method": "Actual browser editor screenshots with no mocked application state; exact pixel crops; editable HON-native red rectangles and arrows. Existing authenticated XRift examples are recropped from the documented 2026-10-07 captures.",
+  "fullScreenCaptures": 35,
+  "images": [
+    {
+      "source": "assets/live/guide-new-open.png",
+      "original": "resources/assets/xrift-studio/operation-guide/project-library.png",
+      "originalSha256": "1f754fb627dd46adf2670eebd2ac55063d1412184accaa69bc405bc52257635e",
+      "cropPixels": [
+        375,
+        194,
+        795,
+        314
+      ],
+      "sha256": "da8f03a1554beca77df431a8deee358770980ab9515cffcdc793cc6507007d91",
+      "targets": [
+        {
+          "pixels": [
+            15.0,
+            0,
+            405.0,
+            119.5
+          ],
+          "label": "create"
+        }
+      ]
+    },
+    {
+      "source": "assets/live/guide-new-world.png",
+      "original": "resources/assets/xrift-studio/operation-guide/create-choice.png",
+      "originalSha256": "43f0135d38f9d4c7654bae98ba5063c5245d02ffab431890773bd185f82a08ba",
+      "cropPixels": [
+        832,
+        687,
+        1568,
+        849
+      ],
+      "sha256": "743c540e4c1a635293b44117b60f99532b2bd121d3b2f7fe73c5db0200ad24b7",
+      "targets": [
+        {
+          "pixels": [
+            15.5,
+            42.75,
+            705.0,
+            104.25
+          ],
+          "label": "world"
+        }
+      ]
+    },
+    {
+      "source": "assets/live/guide-new-name.png",
+      "original": "resources/assets/xrift-studio/operation-guide/create-name.png",
+      "originalSha256": "1da0872d4be5d649527ed3a2fce0f4506b813d64ff160196d6acec9896d6b116",
+      "cropPixels": [
+        832,
+        732,
+        1568,
+        864
+      ],
+      "sha256": "0ef2129ed98f01763a6593ef9d8775bf0bf9f30557efb9f56e9bd5255c4ac95c",
+      "targets": [
+        {
+          "pixels": [
+            15.5,
+            48.375,
+            705.0,
+            66.0
+          ],
+          "label": "name"
+        }
+      ]
+    },
+    {
+      "source": "assets/live/guide-new-create.png",
+      "original": "resources/assets/xrift-studio/operation-guide/create-name.png",
+      "originalSha256": "1da0872d4be5d649527ed3a2fce0f4506b813d64ff160196d6acec9896d6b116",
+      "cropPixels": [
+        1388,
+        927,
+        1568,
+        1018
+      ],
+      "sha256": "717b027d01ab35e3243fb950c78cb96ba6af19a34b0fd58eb9eb1b172c7d4300",
+      "targets": [
+        {
+          "pixels": [
+            22.4453125,
+            16.125,
+            142.0546875,
+            60.0
+          ],
+          "label": "create"
+        }
+      ]
+    },
+    {
+      "source": "assets/live/guide-new-saved.png",
+      "original": "resources/assets/xrift-studio/operation-guide/bench-view-current.png",
+      "originalSha256": "d3dc7c43f50ed0e1e5bda42fbd80dbd197eb24ff77a1eeeff4c0132eb9347a1b",
+      "cropPixels": [
+        1402,
+        3,
+        1624,
+        76
+      ],
+      "sha256": "65f5acee084f9a1993937a01658de4682ccc17b2b135377b9fbb9ad3d4be1814",
+      "targets": [
+        {
+          "pixels": [
+            11.0,
+            15.0,
+            202.5,
+            45.0
+          ],
+          "label": "ブラウザに保存済み"
+        }
+      ]
+    },
+    {
+      "source": "assets/live/guide-editor-regions.png",
+      "original": "resources/assets/xrift-studio/operation-guide/editor-baseline.png",
+      "originalSha256": "62d4e730303328f077799d9f64dcdd27723bc694124ef4aa7faacd47de935e01",
+      "cropPixels": [
+        0,
+        0,
+        2400,
+        1650
+      ],
+      "sha256": "0a1553774ee827bf90ac87a9f33866e2a6c9121819fbebc7c6e01306ed15eee3",
+      "targets": [
+        {
+          "pixels": [
+            0,
+            84.0,
+            276.0,
+            1504.5
+          ],
+          "label": "1 ヒエラルキー"
+        },
+        {
+          "pixels": [
+            277.5,
+            84.0,
+            1642.5,
+            1174.5
+          ],
+          "label": "2 シーン"
+        },
+        {
+          "pixels": [
+            1920.0,
+            84.0,
+            480.0,
+            1504.5
+          ],
+          "label": "3 インスペクター"
+        },
+        {
+          "pixels": [
+            277.5,
+            1258.5,
+            1642.5,
+            330.0
+          ],
+          "label": "4 アセット"
+        }
+      ]
+    },
+    {
+      "source": "assets/live/guide-sphere-menu.png",
+      "original": "resources/assets/xrift-studio/operation-guide/sphere-menu.png",
+      "originalSha256": "57376f94b198b48277de45d8feb6ea1fee96fab151955068b80a42f659ca2c48",
+      "cropPixels": [
+        1670,
+        150,
+        2056,
+        370
+      ],
+      "sha256": "d71cb0490b8352e62c867fc2ba2092cf16d8421cf91e8b32bfc6107f6563bded",
+      "targets": [
+        {
+          "pixels": [
+            13.1875,
+            144.75,
+            360.0,
+            42.0
+          ],
+          "label": "sphere"
+        }
+      ]
+    },
+    {
+      "source": "assets/live/guide-sphere-position.png",
+      "original": "resources/assets/xrift-studio/operation-guide/sphere-position.png",
+      "originalSha256": "28d8c171557592a8952248206540121ae78c4b6ac58ccac4b1c63ee91dbe88c6",
+      "cropPixels": [
+        1942,
+        261,
+        2378,
+        372
+      ],
+      "sha256": "c017c1a96f3d3bd4b32e80a40f28ef2e1d92c96d16239c835bb903615327b470",
+      "targets": [
+        {
+          "pixels": [
+            104.0,
+            52.5,
+            100.5,
+            42.0
+          ],
+          "label": "x"
+        },
+        {
+          "pixels": [
+            213.5,
+            52.5,
+            100.5,
+            42.0
+          ],
+          "label": "y"
+        },
+        {
+          "pixels": [
+            323.0,
+            52.5,
+            100.5,
+            42.0
+          ],
+          "label": "z"
+        }
+      ]
+    },
+    {
+      "source": "assets/live/guide-box-transform.png",
+      "original": "resources/assets/xrift-studio/operation-guide/box-transform.png",
+      "originalSha256": "b5d8b6294f80d2ef7209be2694a5a5dff0ec6c120298a5bcebca485c2f7856e8",
+      "cropPixels": [
+        1942,
+        246,
+        2378,
+        478
+      ],
+      "sha256": "2578f08931698c1097d4414c7322b83d6e1a6aeef9a6f7e89cee49ddc29f1fd2",
+      "targets": [
+        {
+          "pixels": [
+            104.0,
+            67.5,
+            319.5,
+            42.0
+          ],
+          "label": "位置"
+        },
+        {
+          "pixels": [
+            104.0,
+            121.5,
+            319.5,
+            42.0
+          ],
+          "label": "回転"
+        },
+        {
+          "pixels": [
+            104.0,
+            175.5,
+            319.5,
+            42.0
+          ],
+          "label": "大きさ"
+        }
+      ]
+    },
+    {
+      "source": "assets/live/guide-duplicate-command.png",
+      "original": "resources/assets/xrift-studio/operation-guide/duplicate-menu.png",
+      "originalSha256": "82f1d81172d0795f68c43dd9df25d52498b2b956b36d22a27efe670f2dc197ea",
+      "cropPixels": [
+        123,
+        402,
+        522,
+        576
+      ],
+      "sha256": "bbd5bd1e32e374f00cfc7eed0f1f41065560b6523d8cb837b233ea858445ece3",
+      "targets": [
+        {
+          "pixels": [
+            15.0,
+            74.25,
+            369.0,
+            36.0
+          ],
+          "label": "duplicate"
+        }
+      ]
+    },
+    {
+      "source": "assets/live/guide-duplicate-hierarchy.png",
+      "original": "resources/assets/xrift-studio/operation-guide/duplicate-result.png",
+      "originalSha256": "9edfb5f35fc1f9a634ff61fbe16391467bf332a9f0ac224457b440a0b98ab447",
+      "cropPixels": [
+        2,
+        248,
+        274,
+        474
+      ],
+      "sha256": "b700ac2007d9118a5857df8568d58ee45c699cbc52d50e7ecc39b244238ce3d3",
+      "targets": [
+        {
+          "pixels": [
+            62.5,
+            194.5,
+            133.5,
+            24.0
+          ],
+          "label": "複製したBox"
+        }
+      ]
+    },
+    {
+      "source": "assets/live/guide-sky-choice.png",
+      "original": "resources/assets/xrift-studio/operation-guide/sky-selected.png",
+      "originalSha256": "9788c66f3bc08814a1cbd7033f94c29d2e2354fce8eff267c19e0a38f6daa5f7",
+      "cropPixels": [
+        532,
+        756,
+        908,
+        861
+      ],
+      "sha256": "303de053a3e5e05c049d3afc052b965cb8bc69066c0f83baac155c78f5feacd4",
+      "targets": [
+        {
+          "pixels": [
+            9.5,
+            0,
+            357.4921875,
+            103.3828125
+          ],
+          "label": "card"
+        }
+      ]
+    },
+    {
+      "source": "assets/live/guide-sky-check.png",
+      "original": "resources/assets/xrift-studio/operation-guide/sky-apply.png",
+      "originalSha256": "42d99cccbe2d1fb50b96395c1a05ef0a112c809f398680eccd323d4d0159b554",
+      "cropPixels": [
+        1688,
+        1071,
+        2164,
+        1136
+      ],
+      "sha256": "538f632f67372fa281189b1261e13417fc0ac8fc85c6b519d67576601738d85e",
+      "targets": [
+        {
+          "pixels": [
+            14.5,
+            19.875,
+            19.5,
+            19.5
+          ],
+          "label": "check"
+        }
+      ]
+    },
+    {
+      "source": "assets/live/guide-sky-apply.png",
+      "original": "resources/assets/xrift-studio/operation-guide/sky-apply.png",
+      "originalSha256": "42d99cccbe2d1fb50b96395c1a05ef0a112c809f398680eccd323d4d0159b554",
+      "cropPixels": [
+        1680,
+        1302,
+        2174,
+        1372
+      ],
+      "sha256": "14bd079867759fc0e917e20b2fce93164f0af03ed42c48786a18f513dcb9cac6",
+      "targets": [
+        {
+          "pixels": [
+            7.5,
+            6.84375,
+            477.0,
+            60.0
+          ],
+          "label": "add"
+        }
+      ]
+    },
+    {
+      "source": "assets/live/guide-terrain-surface.png",
+      "original": "resources/assets/xrift-studio/operation-guide/terrain-surface.png",
+      "originalSha256": "fc139a693c2ad4cd2f88666467f0682d0fe71273b5ef89cf866d306df39224a8",
+      "cropPixels": [
+        1941,
+        708,
+        2378,
+        914
+      ],
+      "sha256": "1ad84abbb9b5ef8cae07971b3db08e563dd79e5c5a28df6cc4c61e40d9b19a3d",
+      "targets": [
+        {
+          "pixels": [
+            15.0,
+            134.25,
+            248.203125,
+            48.0
+          ],
+          "label": "preset"
+        },
+        {
+          "pixels": [
+            275.203125,
+            137.25,
+            149.296875,
+            42.0
+          ],
+          "label": "apply"
+        },
+        {
+          "pixels": [
+            264.0,
+            18.0,
+            78.0,
+            69.0
+          ],
+          "label": "表面"
+        }
+      ]
+    },
+    {
+      "source": "assets/live/guide-island-choice.png",
+      "original": "resources/assets/xrift-studio/operation-guide/terrain-add.png",
+      "originalSha256": "25af24fcbfab8cc92ddbc317b2dae693cd3537180a9926bacc88a4d7f2645c08",
+      "cropPixels": [
+        902,
+        812,
+        1284,
+        1144
+      ],
+      "sha256": "5f7a123169243927a425c604207bc75dd544452ac45c99edd0b604b8dee77eb2",
+      "targets": [
+        {
+          "pixels": [
+            11.9921875,
+            11.0546875,
+            357.4921875,
+            307.0546875
+          ],
+          "label": "card"
+        }
+      ]
+    },
+    {
+      "source": "assets/live/guide-island-add.png",
+      "original": "resources/assets/xrift-studio/operation-guide/terrain-add.png",
+      "originalSha256": "25af24fcbfab8cc92ddbc317b2dae693cd3537180a9926bacc88a4d7f2645c08",
+      "cropPixels": [
+        1680,
+        1148,
+        2174,
+        1222
+      ],
+      "sha256": "832f252c5b41a111fcefc15fb7d7ba756cc49048eab4732557b6dfdc26250888",
+      "targets": [
+        {
+          "pixels": [
+            7.5,
+            6.625,
+            477.0,
+            60.0
+          ],
+          "label": "add"
+        }
+      ]
+    },
+    {
+      "source": "assets/live/guide-terrain-brush-values.png",
+      "original": "resources/assets/xrift-studio/operation-guide/terrain-brush.png",
+      "originalSha256": "e72679f2a05b5f8cba87ad3ed3c2d373f27431524eeac96dc60c96099339ec41",
+      "cropPixels": [
+        1942,
+        800,
+        2378,
+        1090
+      ],
+      "sha256": "f973fd016416ae0ae4efef268909ab30fb6ff5edcbfef7eb0fdad6f32d2e64d1",
+      "targets": [
+        {
+          "pixels": [
+            243.5,
+            115.0,
+            180.0,
+            48.0
+          ],
+          "label": "radius"
+        },
+        {
+          "pixels": [
+            243.5,
+            175.0,
+            180.0,
+            48.0
+          ],
+          "label": "strength"
+        },
+        {
+          "pixels": [
+            243.5,
+            235.0,
+            180.0,
+            48.0
+          ],
+          "label": "height"
+        }
+      ]
+    },
+    {
+      "source": "assets/live/guide-terrain-brush-apply.png",
+      "original": "resources/assets/xrift-studio/operation-guide/terrain-brush.png",
+      "originalSha256": "e72679f2a05b5f8cba87ad3ed3c2d373f27431524eeac96dc60c96099339ec41",
+      "cropPixels": [
+        1956,
+        1125,
+        2366,
+        1358
+      ],
+      "sha256": "3508fe3bb93b9ad2314725a55f1a6ebd736552fc54a72e618d84860c449500a1",
+      "targets": [
+        {
+          "pixels": [
+            216.0,
+            50.25,
+            180.0,
+            48.0
+          ],
+          "label": "centerX"
+        },
+        {
+          "pixels": [
+            216.0,
+            110.25,
+            180.0,
+            48.0
+          ],
+          "label": "centerZ"
+        },
+        {
+          "pixels": [
+            13.5,
+            170.25,
+            382.5,
+            48.0
+          ],
+          "label": "apply"
+        }
+      ]
+    },
+    {
+      "source": "assets/live/guide-water-transform.png",
+      "original": "resources/assets/xrift-studio/operation-guide/water-plane-transform.png",
+      "originalSha256": "86d8b94cf89bed46e43ca34101fc296ae4915ffe916df88fe231d9a484be915e",
+      "cropPixels": [
+        1942,
+        99,
+        2378,
+        309
+      ],
+      "sha256": "91dad00875d27ec88da01824f4a2d0c1fc4955de621fa753658fc6ebbea8ab5c",
+      "targets": [
+        {
+          "pixels": [
+            104.0,
+            43.5,
+            100.5,
+            42.0
+          ],
+          "label": "x"
+        },
+        {
+          "pixels": [
+            213.5,
+            43.5,
+            100.5,
+            42.0
+          ],
+          "label": "y"
+        },
+        {
+          "pixels": [
+            323.0,
+            43.5,
+            100.5,
+            42.0
+          ],
+          "label": "z"
+        },
+        {
+          "pixels": [
+            104.0,
+            97.5,
+            100.5,
+            42.0
+          ],
+          "label": "rotation"
+        },
+        {
+          "pixels": [
+            104.0,
+            151.5,
+            100.5,
+            42.0
+          ],
+          "label": "scale"
+        }
+      ]
+    },
+    {
+      "source": "assets/live/guide-water-choice.png",
+      "original": "resources/assets/xrift-studio/operation-guide/water-selected.png",
+      "originalSha256": "0c22c0290a273af773fa8be85085f84ecbcb2d300a6f2acf763b35eb908b6864",
+      "cropPixels": [
+        1276,
+        820,
+        1653,
+        1156
+      ],
+      "sha256": "e7acb8f7a6926b134e195f25be53692bd810e35f8b9de98a686e2580374d53c8",
+      "targets": [
+        {
+          "pixels": [
+            10.484375,
+            10.8828125,
+            357.4921875,
+            314.8828125
+          ],
+          "label": "card"
+        }
+      ]
+    },
+    {
+      "source": "assets/live/guide-water-material.png",
+      "original": "resources/assets/xrift-studio/operation-guide/water-assigned.png",
+      "originalSha256": "c833834eae96d73b7ffcdd7dc4f62c3e88a8be178665913c203be860dd5e3d39",
+      "cropPixels": [
+        1946,
+        730,
+        2368,
+        831
+      ],
+      "sha256": "0b16640093ce20f7b601635592c15ad35d1cf999caefb89340c6c8a7b0720d22",
+      "targets": [
+        {
+          "pixels": [
+            61.0,
+            44.75,
+            307.5,
+            42.0
+          ],
+          "label": "material"
+        }
+      ]
+    },
+    {
+      "source": "assets/live/guide-water-collision.png",
+      "original": "resources/assets/xrift-studio/operation-guide/water-assigned.png",
+      "originalSha256": "c833834eae96d73b7ffcdd7dc4f62c3e88a8be178665913c203be860dd5e3d39",
+      "cropPixels": [
+        1946,
+        402,
+        2368,
+        501
+      ],
+      "sha256": "ec1ed73b9a26946a08179238a96f2d415f524f28888b361ac8127ed7bb339e6d",
+      "targets": [
+        {
+          "pixels": [
+            228.625,
+            45.0,
+            59.4140625,
+            39.0
+          ],
+          "label": "remove"
+        }
+      ]
+    },
+    {
+      "source": "assets/live/guide-light-rotation.png",
+      "original": "resources/assets/xrift-studio/operation-guide/light-rotation.png",
+      "originalSha256": "3704d7ad4ed172700bd198cbd873de0cf661b027218dcda134e771ebf5faee16",
+      "cropPixels": [
+        1942,
+        150,
+        2378,
+        254
+      ],
+      "sha256": "cfd00f187dcba1c1058e106d2118a215694a9e57c5e5e40b4ab22a3f29dcbb68",
+      "targets": [
+        {
+          "pixels": [
+            104.0,
+            46.5,
+            100.5,
+            42.0
+          ],
+          "label": "x"
+        },
+        {
+          "pixels": [
+            213.5,
+            46.5,
+            100.5,
+            42.0
+          ],
+          "label": "y"
+        },
+        {
+          "pixels": [
+            323.0,
+            46.5,
+            100.5,
+            42.0
+          ],
+          "label": "z"
+        }
+      ]
+    },
+    {
+      "source": "assets/live/guide-light-color.png",
+      "original": "resources/assets/xrift-studio/operation-guide/light-color.png",
+      "originalSha256": "3b5e4549bddee09088dedad5a3bf5523e2a4cb0651d940027cc54f66afcba978",
+      "cropPixels": [
+        1942,
+        598,
+        2378,
+        765
+      ],
+      "sha256": "fc561da3aabfb2ab3aacfb8329cf2906431b70820f1b57a1198884980fc36152",
+      "targets": [
+        {
+          "pixels": [
+            243.5,
+            42.5,
+            180.0,
+            48.0
+          ],
+          "label": "color"
+        },
+        {
+          "pixels": [
+            285.5,
+            102.5,
+            138.0,
+            48.0
+          ],
+          "label": "intensity"
+        }
+      ]
+    },
+    {
+      "source": "assets/live/guide-models-button.png",
+      "original": "resources/assets/xrift-studio/operation-guide/models-imported.png",
+      "originalSha256": "096fefc98848b74ceac2883bc3b6922429cba02aefd09d176a98f0cdd8d69f67",
+      "cropPixels": [
+        278,
+        1420,
+        538,
+        1486
+      ],
+      "sha256": "7baca9aa4695a409f0657c9f3a1d1c6a6d11963d710c651f71566bcb7d28ee21",
+      "targets": [
+        {
+          "pixels": [
+            8.5,
+            15.5,
+            244.5,
+            36.0
+          ],
+          "label": "models"
+        }
+      ]
+    },
+    {
+      "source": "assets/live/guide-models-list.png",
+      "original": "resources/assets/xrift-studio/operation-guide/models-imported.png",
+      "originalSha256": "096fefc98848b74ceac2883bc3b6922429cba02aefd09d176a98f0cdd8d69f67",
+      "cropPixels": [
+        548,
+        1332,
+        998,
+        1497
+      ],
+      "sha256": "c728fe28b4807bdc3c7dc568b1ef7975082242fe662c6caa8e858e3b0337e679",
+      "targets": [
+        {
+          "pixels": [
+            1.0,
+            10.5,
+            201.0,
+            150.0
+          ],
+          "label": "bench"
+        },
+        {
+          "pixels": [
+            229.0,
+            10.5,
+            198.0,
+            150.0
+          ],
+          "label": "tree"
+        }
+      ]
+    },
+    {
+      "source": "assets/live/guide-model-place.png",
+      "original": "resources/assets/xrift-studio/operation-guide/models-place-menu.png",
+      "originalSha256": "c0e926080140442ddb8cf36476e972e201cd9f12b1b036d0863a8148b2387cc1",
+      "cropPixels": [
+        651,
+        992,
+        1005,
+        1162
+      ],
+      "sha256": "1c2f895d940d7f148b615e5856c848e0000b406acd308b2322cf2f75825c4c09",
+      "targets": [
+        {
+          "pixels": [
+            15.0,
+            17.5,
+            321.0,
+            42.0
+          ],
+          "label": "place"
+        }
+      ]
+    },
+    {
+      "source": "assets/live/guide-tree-duplicate.png",
+      "original": "resources/assets/xrift-studio/operation-guide/tree-duplicate-menu.png",
+      "originalSha256": "d926f5868de3486d694252b8166c7a762b4d200503bbdeced0b2c99fac93dda1",
+      "cropPixels": [
+        123,
+        582,
+        522,
+        756
+      ],
+      "sha256": "c9a9d726a7cc9834661d4fabeaff1e6c83f34428d7404d698a795bbd10544cb2",
+      "targets": [
+        {
+          "pixels": [
+            15.0,
+            74.25,
+            369.0,
+            36.0
+          ],
+          "label": "duplicate"
+        }
+      ]
+    },
+    {
+      "source": "assets/live/guide-bench-transform.png",
+      "original": "resources/assets/xrift-studio/operation-guide/bench-transform.png",
+      "originalSha256": "69eb0774fb1fdca3c68276623b07b14b5024e1415d4c4ff2d396a1d65d7579e0",
+      "cropPixels": [
+        1942,
+        246,
+        2378,
+        478
+      ],
+      "sha256": "144dd547176d7ad42408ad43889e324f5239b9a70c08e6eeff4321983bbf4958",
+      "targets": [
+        {
+          "pixels": [
+            104.0,
+            67.5,
+            100.5,
+            42.0
+          ],
+          "label": "x"
+        },
+        {
+          "pixels": [
+            213.5,
+            67.5,
+            100.5,
+            42.0
+          ],
+          "label": "y"
+        },
+        {
+          "pixels": [
+            323.0,
+            67.5,
+            100.5,
+            42.0
+          ],
+          "label": "z"
+        },
+        {
+          "pixels": [
+            213.5,
+            121.5,
+            100.5,
+            42.0
+          ],
+          "label": "rotation"
+        },
+        {
+          "pixels": [
+            104.0,
+            175.5,
+            100.5,
+            42.0
+          ],
+          "label": "scale"
+        }
+      ]
+    },
+    {
+      "source": "assets/live/guide-placement-scene.png",
+      "original": "resources/technical-book/assets/live/finished.png",
+      "originalSha256": "6d0151f87b476eb429164327966516f1d4e6f607c21ddd5246fdaafb3052cc1f",
+      "cropPixels": [
+        0,
+        0,
+        810,
+        442
+      ],
+      "sha256": "971a691dd0503b28480dedd7b40715d5929e79a1dbc1cc5b9d8689fa88d82a27",
+      "targets": [
+        {
+          "pixels": [
+            362,
+            225,
+            86,
+            27
+          ],
+          "label": "ベンチの脚"
+        },
+        {
+          "pixels": [
+            119,
+            270,
+            39,
+            30
+          ],
+          "label": "左の木の根元"
+        },
+        {
+          "pixels": [
+            644,
+            269,
+            46,
+            31
+          ],
+          "label": "右の木の根元"
+        }
+      ]
+    },
+    {
+      "source": "assets/live/guide-terrain-collider.png",
+      "original": "resources/assets/xrift-studio/operation-guide/terrain-collision.png",
+      "originalSha256": "3436bc9e0fe9d45887ad883ba179cc2c051880e2d80d83efabafc6ff9077f809",
+      "cropPixels": [
+        1942,
+        543,
+        2378,
+        669
+      ],
+      "sha256": "7bce4b1a86a1d72c999a0bee71e6862b57972a69ec6efa55b3f7f11a15c4052c",
+      "targets": [
+        {
+          "pixels": [
+            315.6875,
+            39.0,
+            107.8125,
+            24.0
+          ],
+          "label": "collision"
+        }
+      ]
+    },
+    {
+      "source": "assets/live/guide-spawn-transform.png",
+      "original": "resources/assets/xrift-studio/operation-guide/spawn-transform.png",
+      "originalSha256": "aae41e137d6d5152324f053913795fade3818eace5361c33e014ec7fc5ce666b",
+      "cropPixels": [
+        1942,
+        249,
+        2378,
+        477
+      ],
+      "sha256": "a393dc5f8bd2a9f33a5d53a9e9f653fe0a7e8dd93e73bebdd0f7b69521e2317d",
+      "targets": [
+        {
+          "pixels": [
+            104.0,
+            64.5,
+            100.5,
+            42.0
+          ],
+          "label": "x"
+        },
+        {
+          "pixels": [
+            213.5,
+            64.5,
+            100.5,
+            42.0
+          ],
+          "label": "y"
+        },
+        {
+          "pixels": [
+            323.0,
+            64.5,
+            100.5,
+            42.0
+          ],
+          "label": "z"
+        },
+        {
+          "pixels": [
+            213.5,
+            118.5,
+            100.5,
+            42.0
+          ],
+          "label": "rotation"
+        }
+      ]
+    },
+    {
+      "source": "assets/live/guide-play-button.png",
+      "original": "resources/assets/xrift-studio/operation-guide/editor-baseline.png",
+      "originalSha256": "62d4e730303328f077799d9f64dcdd27723bc694124ef4aa7faacd47de935e01",
+      "cropPixels": [
+        765,
+        84,
+        921,
+        142
+      ],
+      "sha256": "96df229f9b85078eb601bdff4ea00b006c1add1aae4412d9134b1f7d9a370c20",
+      "targets": [
+        {
+          "pixels": [
+            20.550000000000068,
+            5.25,
+            120.0,
+            42.0
+          ],
+          "label": "Play"
+        }
+      ]
+    },
+    {
+      "source": "assets/live/guide-walk-view.png",
+      "original": "resources/assets/xrift-studio/operation-guide/play-current.png",
+      "originalSha256": "86e321fce2ebea6140fcce1d86e48f4e2cefe4b15731907f28d665d32d6c7780",
+      "cropPixels": [
+        285,
+        352,
+        1905,
+        1250
+      ],
+      "sha256": "f8c62f0854307fb136ff77abea1759a0a4068a880dbeeaa1528021b62504e246",
+      "targets": [
+        {
+          "pixels": [
+            255.0,
+            515.0,
+            1080.0,
+            369.0
+          ],
+          "label": "ベンチまで歩いて確認"
+        }
+      ]
+    },
+    {
+      "source": "assets/live/guide-stop-button.png",
+      "original": "resources/assets/xrift-studio/operation-guide/play-current.png",
+      "originalSha256": "86e321fce2ebea6140fcce1d86e48f4e2cefe4b15731907f28d665d32d6c7780",
+      "cropPixels": [
+        772,
+        81,
+        922,
+        146
+      ],
+      "sha256": "b1da7823e1d22a95d210c8d87df10352acdd1c0819b7ed75ee4344be7e88c031",
+      "targets": [
+        {
+          "pixels": [
+            13.5546875,
+            8.25,
+            120.0,
+            42.0
+          ],
+          "label": "stop"
+        }
+      ]
+    },
+    {
+      "source": "assets/live/guide-scene-settings-button.png",
+      "original": "resources/assets/xrift-studio/operation-guide/publication-metadata.png",
+      "originalSha256": "c7915cf8d1f173bb6ea5c61322c24a53855d402f869a30c65b591bfd07a93091",
+      "cropPixels": [
+        0,
+        1581,
+        78,
+        1650
+      ],
+      "sha256": "6ff4be89da6787b621ee217aeebf90ee4f7bf6342ade85a677c7cb21e286a2d9",
+      "targets": [
+        {
+          "pixels": [
+            12.0,
+            15.0,
+            48.0,
+            48.0
+          ],
+          "label": "settings"
+        }
+      ]
+    },
+    {
+      "source": "assets/live/guide-publication-fields.png",
+      "original": "resources/assets/xrift-studio/operation-guide/publication-metadata.png",
+      "originalSha256": "c7915cf8d1f173bb6ea5c61322c24a53855d402f869a30c65b591bfd07a93091",
+      "cropPixels": [
+        1941,
+        158,
+        2378,
+        484
+      ],
+      "sha256": "3b0b487eff62309fd1a774fabad0476117f71f06130e7f3be18bdc089974a594",
+      "targets": [
+        {
+          "pixels": [
+            18.0,
+            68.5,
+            403.5,
+            51.0
+          ],
+          "label": "title"
+        },
+        {
+          "pixels": [
+            18.0,
+            164.5,
+            403.5,
+            147.0
+          ],
+          "label": "description"
+        }
+      ]
+    },
+    {
+      "source": "assets/live/guide-publish-open.png",
+      "original": "resources/assets/xrift-studio/operation-guide/bench-view-current.png",
+      "originalSha256": "d3dc7c43f50ed0e1e5bda42fbd80dbd197eb24ff77a1eeeff4c0132eb9347a1b",
+      "cropPixels": [
+        2220,
+        6,
+        2400,
+        75
+      ],
+      "sha256": "0af7071f300d6258e9c4f961f65341287300266e0bb3d9d86d3f43a22ab9bab2",
+      "targets": [
+        {
+          "pixels": [
+            7.6349999999997635,
+            11.25,
+            154.36500000000024,
+            48.0
+          ],
+          "label": "XRiftへ公開"
+        }
+      ]
+    },
+    {
+      "source": "assets/live/guide-publish-capture.png",
+      "original": "resources/assets/xrift-studio/operation-guide/publish-browser-overview.png",
+      "originalSha256": "44f33a26d64b234494586efced2bc94674a6fa77a917e7ce32468a5118ab47dd",
+      "cropPixels": [
+        837,
+        885,
+        1191,
+        970
+      ],
+      "sha256": "2d52d6a1eb606ba8a272b1c18bff5c16199c7d2925f67d44368d8a0906975936",
+      "targets": [
+        {
+          "pixels": [
+            10.5,
+            12.75,
+            154.734375,
+            60.0
+          ],
+          "label": "capture"
+        }
+      ]
+    },
+    {
+      "source": "assets/live/guide-publish-key.png",
+      "original": "resources/assets/xrift-studio/operation-guide/publish-browser-controls.png",
+      "originalSha256": "44f33a26d64b234494586efced2bc94674a6fa77a917e7ce32468a5118ab47dd",
+      "cropPixels": [
+        832,
+        966,
+        1568,
+        1191
+      ],
+      "sha256": "76c922b059c9cf8c02b5b86d5d7c8937e84f55ad3b2bb0ecfaf5f0ddc614fe26",
+      "targets": [
+        {
+          "pixels": [
+            574.53125,
+            41.25,
+            145.96875,
+            24.0
+          ],
+          "label": "settings"
+        },
+        {
+          "pixels": [
+            15.5,
+            77.25,
+            627.0,
+            66.0
+          ],
+          "label": "key"
+        }
+      ]
+    },
+    {
+      "source": "assets/live/guide-publish-send.png",
+      "original": "resources/assets/xrift-studio/operation-guide/publish-browser-controls.png",
+      "originalSha256": "44f33a26d64b234494586efced2bc94674a6fa77a917e7ce32468a5118ab47dd",
+      "cropPixels": [
+        1302,
+        1254,
+        1569,
+        1356
+      ],
+      "sha256": "1f0bee38cf8b01b28e3867b21d01a284c361d35c61e8cd4daece654b1050413d",
+      "targets": [
+        {
+          "pixels": [
+            20.0625,
+            24.0,
+            230.4375,
+            60.0
+          ],
+          "label": "upload"
+        }
+      ]
+    },
+    {
+      "source": "assets/live/guide-review-tab.png",
+      "original": "resources/technical-book/assets/live/xrift-review.jpg",
+      "originalSha256": "844e096e7e561b46c3184b0ced08ee95c2a9e65d9590c24348c2efa3bee7ab3d",
+      "cropPixels": [
+        430,
+        360,
+        608,
+        426
+      ],
+      "sha256": "6dd4a73790108a6cbab94dd00c9980fc08b53599768a6cb4575f04678a0dec99",
+      "targets": [
+        {
+          "pixels": [
+            8,
+            5,
+            158,
+            55
+          ],
+          "label": "バージョン履歴"
+        }
+      ]
+    },
+    {
+      "source": "assets/live/guide-review-current.png",
+      "original": "resources/technical-book/assets/live/xrift-review.jpg",
+      "originalSha256": "844e096e7e561b46c3184b0ced08ee95c2a9e65d9590c24348c2efa3bee7ab3d",
+      "cropPixels": [
+        309,
+        497,
+        414,
+        537
+      ],
+      "sha256": "9afae9a82168c1a5f10a1fe642359d49de6d879e19410ab163f7a2d80ca32e4e",
+      "targets": [
+        {
+          "pixels": [
+            32,
+            8,
+            68,
+            25
+          ],
+          "label": "現在使用中"
+        }
+      ]
+    },
+    {
+      "source": "assets/live/guide-review-approved.png",
+      "original": "resources/technical-book/assets/live/xrift-review.jpg",
+      "originalSha256": "844e096e7e561b46c3184b0ced08ee95c2a9e65d9590c24348c2efa3bee7ab3d",
+      "cropPixels": [
+        1307,
+        494,
+        1403,
+        541
+      ],
+      "sha256": "efebbef541adf5b44f5a7d4fd6a680ad99b01d8e09c082bed2c83d139fe36e85",
+      "targets": [
+        {
+          "pixels": [
+            8,
+            8,
+            81,
+            30
+          ],
+          "label": "審査通過"
+        }
+      ]
+    },
+    {
+      "source": "assets/live/guide-world-settings-tab.png",
+      "original": "resources/technical-book/assets/live/xrift-settings.jpg",
+      "originalSha256": "14961790faaf4010afe6c56efdaa95b982828cc42b38eeef6b227029b9ff10b3",
+      "cropPixels": [
+        592,
+        363,
+        690,
+        430
+      ],
+      "sha256": "9347b6f73ca46bc8eb8ba5ed5c317d036edbc2a516b20c1d9f03ad2cf2ba72fa",
+      "targets": [
+        {
+          "pixels": [
+            10,
+            7,
+            79,
+            54
+          ],
+          "label": "設定"
+        }
+      ]
+    },
+    {
+      "source": "assets/live/guide-world-listing.png",
+      "original": "resources/technical-book/assets/live/xrift-settings.jpg",
+      "originalSha256": "14961790faaf4010afe6c56efdaa95b982828cc42b38eeef6b227029b9ff10b3",
+      "cropPixels": [
+        311,
+        449,
+        631,
+        494
+      ],
+      "sha256": "f110633d967686911b3bb07136e9ae8bdfc8fef721ced8400dffe26ef1f75b36",
+      "targets": [
+        {
+          "pixels": [
+            7,
+            7,
+            215,
+            28
+          ],
+          "label": "ワールド一覧に公開する"
+        }
+      ]
+    },
+    {
+      "source": "assets/live/guide-instance-tab.png",
+      "original": "resources/technical-book/assets/live/xrift-instance.jpg",
+      "originalSha256": "d5176467f6bead7cea95cd00c9b381a903f1edc736b5aa551b802c32d9b7498c",
+      "cropPixels": [
+        0,
+        365,
+        149,
+        429
+      ],
+      "sha256": "0fddcf3ff270b7d2b36bda663ae92fc40ce34ae6159ea8df7d1564b38522e4a5",
+      "targets": [
+        {
+          "pixels": [
+            0,
+            4,
+            142,
+            55
+          ],
+          "label": "インスタンス"
+        }
+      ]
+    },
+    {
+      "source": "assets/live/guide-instance-create.png",
+      "original": "resources/technical-book/assets/live/xrift-instance.jpg",
+      "originalSha256": "d5176467f6bead7cea95cd00c9b381a903f1edc736b5aa551b802c32d9b7498c",
+      "cropPixels": [
+        1024,
+        431,
+        1140,
+        488
+      ],
+      "sha256": "9efd5c38e692dfe254a0daca689657a61184c9986135f0e456e138002f330292",
+      "targets": [
+        {
+          "pixels": [
+            7,
+            9,
+            109,
+            43
+          ],
+          "label": "新規作成"
+        }
+      ]
+    },
+    {
+      "source": "assets/live/guide-instance-entry.png",
+      "original": "resources/technical-book/assets/live/xrift-instance.jpg",
+      "originalSha256": "d5176467f6bead7cea95cd00c9b381a903f1edc736b5aa551b802c32d9b7498c",
+      "cropPixels": [
+        0,
+        494,
+        281,
+        630
+      ],
+      "sha256": "275473ace0fc64b6d9187c560bc502f38fba2563319bbc654e1eb0fd5222c605",
+      "targets": [
+        {
+          "pixels": [
+            10,
+            10,
+            235,
+            42
+          ],
+          "label": "入室する部屋の名前"
+        }
+      ]
+    },
+    {
+      "source": "assets/live/guide-same-instance.png",
+      "original": "resources/technical-book/assets/live/xrift-world-detail.jpg",
+      "originalSha256": "9a6124892d1bcf67b407be839e25df9cdc5b58cd4f85dfd51b5ae4a5e1114864",
+      "cropPixels": [
+        300,
+        492,
+        581,
+        634
+      ],
+      "sha256": "a451b5ddca7fb34844515f203df0ebd02f7b5046329e064768c04d62b1821f53",
+      "targets": [
+        {
+          "pixels": [
+            17,
+            15,
+            220,
+            40
+          ],
+          "label": "同じインスタンスの名前を選ぶ"
+        }
+      ]
+    }
+  ],
+  "callouts": [
+    {
+      "pageKey": "new-project",
+      "frameId": "four-new-project-step-1-image",
+      "calloutId": "guide-callout-new-project-001",
+      "label": "create",
+      "millimetres": [
+        20.721,
+        77.75,
+        80.521,
+        24.111
+      ]
+    },
+    {
+      "pageKey": "new-project",
+      "frameId": "four-new-project-step-2-image",
+      "calloutId": "guide-callout-new-project-002",
+      "label": "world",
+      "millimetres": [
+        110.498,
+        82.581,
+        80.004,
+        12.256
+      ]
+    },
+    {
+      "pageKey": "new-project",
+      "frameId": "four-new-project-step-3-image",
+      "calloutId": "guide-callout-new-project-003",
+      "label": "name",
+      "millimetres": [
+        19.498,
+        190.212,
+        80.004,
+        7.943
+      ]
+    },
+    {
+      "pageKey": "new-project",
+      "frameId": "four-new-project-step-4-image-0",
+      "calloutId": "guide-callout-new-project-004",
+      "label": "create",
+      "millimetres": [
+        112.99,
+        187.841,
+        27.333,
+        11.833
+      ]
+    },
+    {
+      "pageKey": "new-project",
+      "frameId": "four-new-project-step-4-image-1",
+      "calloutId": "guide-callout-new-project-005",
+      "label": "ブラウザに保存済み",
+      "millimetres": [
+        150.881,
+        187.706,
+        39.723,
+        9.216
+      ]
+    },
+    {
+      "pageKey": "editor-layout",
+      "frameId": "diagram-01903",
+      "calloutId": "guide-callout-editor-layout-006",
+      "label": "1 ヒエラルキー",
+      "millimetres": [
+        25.477,
+        80.299,
+        18.733,
+        99.888
+      ]
+    },
+    {
+      "pageKey": "editor-layout",
+      "frameId": "diagram-01903",
+      "calloutId": "guide-callout-editor-layout-007",
+      "label": "2 シーン",
+      "millimetres": [
+        43.809,
+        80.299,
+        109.005,
+        78.088
+      ]
+    },
+    {
+      "pageKey": "editor-layout",
+      "frameId": "diagram-01903",
+      "calloutId": "guide-callout-editor-layout-008",
+      "label": "3 インスペクター",
+      "millimetres": [
+        152.314,
+        80.299,
+        32.209,
+        99.888
+      ]
+    },
+    {
+      "pageKey": "editor-layout",
+      "frameId": "diagram-01903",
+      "calloutId": "guide-callout-editor-layout-009",
+      "label": "4 アセット",
+      "millimetres": [
+        43.809,
+        157.887,
+        109.005,
+        22.3
+      ]
+    },
+    {
+      "pageKey": "material-color",
+      "frameId": "four-material-color-step-1-image",
+      "calloutId": "guide-callout-material-color-010",
+      "label": "基本色",
+      "millimetres": [
+        71.509,
+        77.75,
+        29.734,
+        8.61
+      ]
+    },
+    {
+      "pageKey": "material-color",
+      "frameId": "four-material-color-step-2-image-0",
+      "calloutId": "guide-callout-material-color-011",
+      "label": "透過画像",
+      "millimetres": [
+        108.925,
+        82.642,
+        50.976,
+        20.236
+      ]
+    },
+    {
+      "pageKey": "material-color",
+      "frameId": "four-material-color-step-2-image-1",
+      "calloutId": "guide-callout-material-color-012",
+      "label": "うさぎを選択",
+      "millimetres": [
+        163.88,
+        77.88,
+        28.24,
+        28.24
+      ]
+    },
+    {
+      "pageKey": "material-color",
+      "frameId": "four-material-color-step-3-image",
+      "calloutId": "guide-callout-material-color-013",
+      "label": "位置",
+      "millimetres": [
+        36.214,
+        196.289,
+        59.792,
+        8.843
+      ]
+    },
+    {
+      "pageKey": "material-color",
+      "frameId": "four-material-color-step-3-image",
+      "calloutId": "guide-callout-material-color-014",
+      "label": "回転",
+      "millimetres": [
+        36.214,
+        206.94,
+        59.792,
+        8.666
+      ]
+    },
+    {
+      "pageKey": "material-color",
+      "frameId": "four-material-color-step-3-image",
+      "calloutId": "guide-callout-material-color-015",
+      "label": "大きさ",
+      "millimetres": [
+        36.214,
+        216.881,
+        59.792,
+        9.021
+      ]
+    },
+    {
+      "pageKey": "material-color",
+      "frameId": "four-material-color-step-4-image",
+      "calloutId": "guide-callout-material-color-016",
+      "label": "うさぎのマテリアル",
+      "millimetres": [
+        119.474,
+        192.891,
+        62.251,
+        9.435
+      ]
+    },
+    {
+      "pageKey": "material-color",
+      "frameId": "four-material-color-step-1-result",
+      "calloutId": "guide-callout-material-color-017",
+      "label": "色の変更結果",
+      "millimetres": [
+        20.717,
+        89.81,
+        27.202,
+        28.049
+      ]
+    },
+    {
+      "pageKey": "material-color",
+      "frameId": "four-material-color-step-2-add",
+      "calloutId": "guide-callout-material-color-018",
+      "label": "プロジェクトに追加",
+      "millimetres": [
+        108.942,
+        108.934,
+        83.116,
+        12.092
+      ]
+    },
+    {
+      "pageKey": "material-color",
+      "frameId": "four-material-color-step-4-result",
+      "calloutId": "guide-callout-material-color-019",
+      "label": "透過する看板を確認",
+      "millimetres": [
+        130.732,
+        207.007,
+        26.145,
+        38.827
+      ]
+    },
+    {
+      "pageKey": "add-sphere",
+      "frameId": "four-add-sphere-step-1-image",
+      "calloutId": "guide-callout-add-sphere-020",
+      "label": "sphere",
+      "millimetres": [
+        20.34,
+        106.042,
+        70.864,
+        8.709
+      ]
+    },
+    {
+      "pageKey": "add-sphere",
+      "frameId": "four-add-sphere-step-2-image",
+      "calloutId": "guide-callout-add-sphere-021",
+      "label": "x",
+      "millimetres": [
+        128.548,
+        87.769,
+        19.632,
+        8.495
+      ]
+    },
+    {
+      "pageKey": "add-sphere",
+      "frameId": "four-add-sphere-step-2-image",
+      "calloutId": "guide-callout-add-sphere-022",
+      "label": "y",
+      "millimetres": [
+        149.393,
+        87.769,
+        19.632,
+        8.495
+      ]
+    },
+    {
+      "pageKey": "add-sphere",
+      "frameId": "four-add-sphere-step-2-image",
+      "calloutId": "guide-callout-add-sphere-023",
+      "label": "z",
+      "millimetres": [
+        170.239,
+        87.769,
+        19.632,
+        8.495
+      ]
+    },
+    {
+      "pageKey": "add-sphere",
+      "frameId": "four-add-sphere-step-3-image",
+      "calloutId": "guide-callout-add-sphere-024",
+      "label": "位置",
+      "millimetres": [
+        36.94,
+        197.301,
+        59.454,
+        8.25
+      ]
+    },
+    {
+      "pageKey": "add-sphere",
+      "frameId": "four-add-sphere-step-3-image",
+      "calloutId": "guide-callout-add-sphere-025",
+      "label": "回転",
+      "millimetres": [
+        36.94,
+        207.265,
+        59.454,
+        8.25
+      ]
+    },
+    {
+      "pageKey": "add-sphere",
+      "frameId": "four-add-sphere-step-3-image",
+      "calloutId": "guide-callout-add-sphere-026",
+      "label": "大きさ",
+      "millimetres": [
+        36.94,
+        217.229,
+        59.454,
+        8.25
+      ]
+    },
+    {
+      "pageKey": "add-sphere",
+      "frameId": "four-add-sphere-step-4-image",
+      "calloutId": "guide-callout-add-sphere-027",
+      "label": "duplicate",
+      "millimetres": [
+        110.18,
+        191.035,
+        35.64,
+        5.5
+      ]
+    },
+    {
+      "pageKey": "add-sphere",
+      "frameId": "guide-photo-add-sphere-4-1",
+      "calloutId": "guide-callout-add-sphere-028",
+      "label": "複製したBox",
+      "millimetres": [
+        164.036,
+        209.543,
+        18.144,
+        5.5
+      ]
+    },
+    {
+      "pageKey": "park-light",
+      "frameId": "four-park-light-step-1-image",
+      "calloutId": "guide-callout-park-light-029",
+      "label": "card",
+      "millimetres": [
+        19.418,
+        77.775,
+        63.251,
+        18.647
+      ]
+    },
+    {
+      "pageKey": "park-light",
+      "frameId": "guide-photo-park-light-1-1",
+      "calloutId": "guide-callout-park-light-030",
+      "label": "check",
+      "millimetres": [
+        19.853,
+        100.364,
+        5.5,
+        5.5
+      ]
+    },
+    {
+      "pageKey": "park-light",
+      "frameId": "guide-photo-park-light-1-2",
+      "calloutId": "guide-callout-park-light-031",
+      "label": "add",
+      "millimetres": [
+        18.813,
+        111.76,
+        68.091,
+        9.002
+      ]
+    },
+    {
+      "pageKey": "park-light",
+      "frameId": "four-park-light-step-2-image",
+      "calloutId": "guide-callout-park-light-032",
+      "label": "card",
+      "millimetres": [
+        110.006,
+        78.935,
+        37.934,
+        32.652
+      ]
+    },
+    {
+      "pageKey": "park-light",
+      "frameId": "guide-photo-park-light-2-1",
+      "calloutId": "guide-callout-park-light-033",
+      "label": "add",
+      "millimetres": [
+        110.01,
+        114.952,
+        80.644,
+        10.581
+      ]
+    },
+    {
+      "pageKey": "park-light",
+      "frameId": "four-park-light-step-3-image",
+      "calloutId": "guide-callout-park-light-034",
+      "label": "preset",
+      "millimetres": [
+        20.644,
+        210.218,
+        47.586,
+        9.606
+      ]
+    },
+    {
+      "pageKey": "park-light",
+      "frameId": "four-park-light-step-3-image",
+      "calloutId": "guide-callout-park-light-035",
+      "label": "apply",
+      "millimetres": [
+        70.007,
+        210.788,
+        28.823,
+        8.468
+      ]
+    },
+    {
+      "pageKey": "park-light",
+      "frameId": "four-park-light-step-3-image",
+      "calloutId": "guide-callout-park-light-036",
+      "label": "表面",
+      "millimetres": [
+        67.882,
+        188.165,
+        15.297,
+        13.59
+      ]
+    },
+    {
+      "pageKey": "park-light",
+      "frameId": "four-park-light-step-4-image",
+      "calloutId": "guide-callout-park-light-037",
+      "label": "radius",
+      "millimetres": [
+        131.089,
+        195.08,
+        17.014,
+        5.5
+      ]
+    },
+    {
+      "pageKey": "park-light",
+      "frameId": "four-park-light-step-4-image",
+      "calloutId": "guide-callout-park-light-038",
+      "label": "strength",
+      "millimetres": [
+        131.089,
+        200.584,
+        17.014,
+        5.5
+      ]
+    },
+    {
+      "pageKey": "park-light",
+      "frameId": "four-park-light-step-4-image",
+      "calloutId": "guide-callout-park-light-039",
+      "label": "height",
+      "millimetres": [
+        131.089,
+        206.089,
+        17.014,
+        5.5
+      ]
+    },
+    {
+      "pageKey": "park-light",
+      "frameId": "guide-photo-park-light-4-1",
+      "calloutId": "guide-callout-park-light-040",
+      "label": "centerX",
+      "millimetres": [
+        172.822,
+        189.487,
+        18.044,
+        5.5
+      ]
+    },
+    {
+      "pageKey": "park-light",
+      "frameId": "guide-photo-park-light-4-1",
+      "calloutId": "guide-callout-park-light-041",
+      "label": "centerZ",
+      "millimetres": [
+        172.822,
+        195.335,
+        18.044,
+        5.5
+      ]
+    },
+    {
+      "pageKey": "park-light",
+      "frameId": "guide-photo-park-light-4-1",
+      "calloutId": "guide-callout-park-light-042",
+      "label": "apply",
+      "millimetres": [
+        153.085,
+        201.183,
+        37.781,
+        5.5
+      ]
+    },
+    {
+      "pageKey": "park-plan",
+      "frameId": "four-park-plan-step-1-image",
+      "calloutId": "guide-callout-park-plan-043",
+      "label": "x",
+      "millimetres": [
+        37.548,
+        86.077,
+        19.632,
+        8.495
+      ]
+    },
+    {
+      "pageKey": "park-plan",
+      "frameId": "four-park-plan-step-1-image",
+      "calloutId": "guide-callout-park-plan-044",
+      "label": "y",
+      "millimetres": [
+        58.393,
+        86.077,
+        19.632,
+        8.495
+      ]
+    },
+    {
+      "pageKey": "park-plan",
+      "frameId": "four-park-plan-step-1-image",
+      "calloutId": "guide-callout-park-plan-045",
+      "label": "z",
+      "millimetres": [
+        79.239,
+        86.077,
+        19.632,
+        8.495
+      ]
+    },
+    {
+      "pageKey": "park-plan",
+      "frameId": "four-park-plan-step-1-image",
+      "calloutId": "guide-callout-park-plan-046",
+      "label": "rotation",
+      "millimetres": [
+        37.548,
+        96.357,
+        19.632,
+        8.495
+      ]
+    },
+    {
+      "pageKey": "park-plan",
+      "frameId": "four-park-plan-step-1-image",
+      "calloutId": "guide-callout-park-plan-047",
+      "label": "scale",
+      "millimetres": [
+        37.548,
+        106.637,
+        19.632,
+        8.495
+      ]
+    },
+    {
+      "pageKey": "park-plan",
+      "frameId": "four-park-plan-step-2-image",
+      "calloutId": "guide-callout-park-plan-048",
+      "label": "card",
+      "millimetres": [
+        109.696,
+        78.75,
+        32.741,
+        28.898
+      ]
+    },
+    {
+      "pageKey": "park-plan",
+      "frameId": "guide-photo-park-plan-2-1",
+      "calloutId": "guide-callout-park-plan-049",
+      "label": "material",
+      "millimetres": [
+        155.072,
+        81.903,
+        31.615,
+        5.5
+      ]
+    },
+    {
+      "pageKey": "park-plan",
+      "frameId": "guide-photo-park-plan-2-2",
+      "calloutId": "guide-callout-park-plan-050",
+      "label": "remove",
+      "millimetres": [
+        172.041,
+        94.804,
+        6.537,
+        5.5
+      ]
+    },
+    {
+      "pageKey": "park-plan",
+      "frameId": "four-park-plan-step-3-image",
+      "calloutId": "guide-callout-park-plan-051",
+      "label": "x",
+      "millimetres": [
+        37.601,
+        193.581,
+        19.585,
+        8.476
+      ]
+    },
+    {
+      "pageKey": "park-plan",
+      "frameId": "four-park-plan-step-3-image",
+      "calloutId": "guide-callout-park-plan-052",
+      "label": "y",
+      "millimetres": [
+        58.395,
+        193.581,
+        19.585,
+        8.476
+      ]
+    },
+    {
+      "pageKey": "park-plan",
+      "frameId": "four-park-plan-step-3-image",
+      "calloutId": "guide-callout-park-plan-053",
+      "label": "z",
+      "millimetres": [
+        79.19,
+        193.581,
+        19.585,
+        8.476
+      ]
+    },
+    {
+      "pageKey": "park-plan",
+      "frameId": "four-park-plan-step-4-image",
+      "calloutId": "guide-callout-park-plan-054",
+      "label": "color",
+      "millimetres": [
+        155.101,
+        192.835,
+        34.743,
+        9.631
+      ]
+    },
+    {
+      "pageKey": "park-plan",
+      "frameId": "four-park-plan-step-4-image",
+      "calloutId": "guide-callout-park-plan-055",
+      "label": "intensity",
+      "millimetres": [
+        163.091,
+        204.25,
+        26.753,
+        9.631
+      ]
+    },
+    {
+      "pageKey": "import-assets",
+      "frameId": "four-import-assets-step-1-image",
+      "calloutId": "guide-callout-import-assets-056",
+      "label": "models",
+      "millimetres": [
+        19.239,
+        80.303,
+        40.768,
+        6.429
+      ]
+    },
+    {
+      "pageKey": "import-assets",
+      "frameId": "guide-photo-import-assets-1-1",
+      "calloutId": "guide-callout-import-assets-057",
+      "label": "bench",
+      "millimetres": [
+        17.939,
+        91.686,
+        37.569,
+        28.164
+      ]
+    },
+    {
+      "pageKey": "import-assets",
+      "frameId": "guide-photo-import-assets-1-1",
+      "calloutId": "guide-callout-import-assets-058",
+      "label": "tree",
+      "millimetres": [
+        59.988,
+        91.686,
+        37.016,
+        28.164
+      ]
+    },
+    {
+      "pageKey": "import-assets",
+      "frameId": "four-import-assets-step-2-image",
+      "calloutId": "guide-callout-import-assets-059",
+      "label": "place",
+      "millimetres": [
+        112.267,
+        81.969,
+        75.763,
+        10.347
+      ]
+    },
+    {
+      "pageKey": "import-assets",
+      "frameId": "four-import-assets-step-3-image",
+      "calloutId": "guide-callout-import-assets-060",
+      "label": "duplicate",
+      "millimetres": [
+        20.87,
+        200.198,
+        77.259,
+        7.989
+      ]
+    },
+    {
+      "pageKey": "import-assets",
+      "frameId": "four-import-assets-step-4-image",
+      "calloutId": "guide-callout-import-assets-061",
+      "label": "x",
+      "millimetres": [
+        127.94,
+        197.301,
+        19.044,
+        8.25
+      ]
+    },
+    {
+      "pageKey": "import-assets",
+      "frameId": "four-import-assets-step-4-image",
+      "calloutId": "guide-callout-import-assets-062",
+      "label": "y",
+      "millimetres": [
+        148.145,
+        197.301,
+        19.044,
+        8.25
+      ]
+    },
+    {
+      "pageKey": "import-assets",
+      "frameId": "four-import-assets-step-4-image",
+      "calloutId": "guide-callout-import-assets-063",
+      "label": "z",
+      "millimetres": [
+        168.349,
+        197.301,
+        19.044,
+        8.25
+      ]
+    },
+    {
+      "pageKey": "import-assets",
+      "frameId": "four-import-assets-step-4-image",
+      "calloutId": "guide-callout-import-assets-064",
+      "label": "rotation",
+      "millimetres": [
+        148.145,
+        207.265,
+        19.044,
+        8.25
+      ]
+    },
+    {
+      "pageKey": "import-assets",
+      "frameId": "four-import-assets-step-4-image",
+      "calloutId": "guide-callout-import-assets-065",
+      "label": "scale",
+      "millimetres": [
+        127.94,
+        217.229,
+        19.044,
+        8.25
+      ]
+    },
+    {
+      "pageKey": "park-placement",
+      "frameId": "learn-00505",
+      "calloutId": "guide-callout-park-placement-066",
+      "label": "ベンチの脚",
+      "millimetres": [
+        95.513,
+        129.109,
+        18.974,
+        6.3
+      ]
+    },
+    {
+      "pageKey": "park-placement",
+      "frameId": "learn-00505",
+      "calloutId": "guide-callout-park-placement-067",
+      "label": "左の木の根元",
+      "millimetres": [
+        43.313,
+        138.776,
+        8.878,
+        6.944
+      ]
+    },
+    {
+      "pageKey": "park-placement",
+      "frameId": "learn-00505",
+      "calloutId": "guide-callout-park-placement-068",
+      "label": "右の木の根元",
+      "millimetres": [
+        156.091,
+        138.561,
+        10.381,
+        7.159
+      ]
+    },
+    {
+      "pageKey": "collider-spawn",
+      "frameId": "four-collider-spawn-step-1-image",
+      "calloutId": "guide-callout-collider-spawn-069",
+      "label": "collision",
+      "millimetres": [
+        77.846,
+        84.986,
+        21.024,
+        5.5
+      ]
+    },
+    {
+      "pageKey": "collider-spawn",
+      "frameId": "four-collider-spawn-step-2-image",
+      "calloutId": "guide-callout-collider-spawn-070",
+      "label": "x",
+      "millimetres": [
+        128.319,
+        89.936,
+        19.411,
+        8.403
+      ]
+    },
+    {
+      "pageKey": "collider-spawn",
+      "frameId": "four-collider-spawn-step-2-image",
+      "calloutId": "guide-callout-collider-spawn-071",
+      "label": "y",
+      "millimetres": [
+        148.923,
+        89.936,
+        19.411,
+        8.403
+      ]
+    },
+    {
+      "pageKey": "collider-spawn",
+      "frameId": "four-collider-spawn-step-2-image",
+      "calloutId": "guide-callout-collider-spawn-072",
+      "label": "z",
+      "millimetres": [
+        169.527,
+        89.936,
+        19.411,
+        8.403
+      ]
+    },
+    {
+      "pageKey": "collider-spawn",
+      "frameId": "four-collider-spawn-step-2-image",
+      "calloutId": "guide-callout-collider-spawn-073",
+      "label": "rotation",
+      "millimetres": [
+        148.923,
+        100.097,
+        19.411,
+        8.403
+      ]
+    },
+    {
+      "pageKey": "collider-spawn",
+      "frameId": "four-collider-spawn-step-3-image",
+      "calloutId": "guide-callout-collider-spawn-074",
+      "label": "Play",
+      "millimetres": [
+        21.307,
+        185.699,
+        21.269,
+        7.769
+      ]
+    },
+    {
+      "pageKey": "collider-spawn",
+      "frameId": "guide-photo-collider-spawn-3-1",
+      "calloutId": "guide-callout-collider-spawn-075",
+      "label": "ベンチまで歩いて確認",
+      "millimetres": [
+        56.957,
+        201.261,
+        35.125,
+        12.33
+      ]
+    },
+    {
+      "pageKey": "collider-spawn",
+      "frameId": "four-collider-spawn-step-4-image",
+      "calloutId": "guide-callout-collider-spawn-076",
+      "label": "stop",
+      "millimetres": [
+        113.239,
+        187.37,
+        38.605,
+        13.837
+      ]
+    },
+    {
+      "pageKey": "publish-prepare",
+      "frameId": "four-publish-prepare-step-1-image",
+      "calloutId": "guide-callout-publish-prepare-077",
+      "label": "settings",
+      "millimetres": [
+        19.75,
+        80.25,
+        8.5,
+        8.5
+      ]
+    },
+    {
+      "pageKey": "publish-prepare",
+      "frameId": "guide-photo-publish-prepare-1-1",
+      "calloutId": "guide-callout-publish-prepare-078",
+      "label": "title",
+      "millimetres": [
+        39.386,
+        87.885,
+        59.594,
+        7.969
+      ]
+    },
+    {
+      "pageKey": "publish-prepare",
+      "frameId": "guide-photo-publish-prepare-1-1",
+      "calloutId": "guide-callout-publish-prepare-079",
+      "label": "description",
+      "millimetres": [
+        39.386,
+        101.945,
+        59.594,
+        22.029
+      ]
+    },
+    {
+      "pageKey": "publish-prepare",
+      "frameId": "four-publish-prepare-step-2-image",
+      "calloutId": "guide-callout-publish-prepare-080",
+      "label": "XRiftへ公開",
+      "millimetres": [
+        110.451,
+        80.249,
+        34.796,
+        11.164
+      ]
+    },
+    {
+      "pageKey": "publish-prepare",
+      "frameId": "guide-photo-publish-prepare-2-1",
+      "calloutId": "guide-callout-publish-prepare-081",
+      "label": "capture",
+      "millimetres": [
+        111.212,
+        99.8,
+        36.78,
+        14.568
+      ]
+    },
+    {
+      "pageKey": "publish-prepare",
+      "frameId": "four-publish-prepare-step-3-image",
+      "calloutId": "guide-callout-publish-prepare-082",
+      "label": "settings",
+      "millimetres": [
+        82.541,
+        188.273,
+        16.961,
+        5.5
+      ]
+    },
+    {
+      "pageKey": "publish-prepare",
+      "frameId": "four-publish-prepare-step-3-image",
+      "calloutId": "guide-callout-publish-prepare-083",
+      "label": "key",
+      "millimetres": [
+        19.498,
+        193.48,
+        71.208,
+        7.943
+      ]
+    },
+    {
+      "pageKey": "publish-prepare",
+      "frameId": "four-publish-prepare-step-4-image",
+      "calloutId": "guide-callout-publish-prepare-084",
+      "label": "upload",
+      "millimetres": [
+        114.012,
+        191.042,
+        60.911,
+        16.229
+      ]
+    },
+    {
+      "pageKey": "publish-review",
+      "frameId": "four-publish-review-step-1-image",
+      "calloutId": "guide-callout-publish-review-085",
+      "label": "バージョン履歴",
+      "millimetres": [
+        19.687,
+        78.958,
+        38.659,
+        13.783
+      ]
+    },
+    {
+      "pageKey": "publish-review",
+      "frameId": "guide-photo-publish-review-1-1",
+      "calloutId": "guide-callout-publish-review-086",
+      "label": "現在使用中",
+      "millimetres": [
+        29.026,
+        100.571,
+        24.462,
+        9.31
+      ]
+    },
+    {
+      "pageKey": "publish-review",
+      "frameId": "guide-photo-publish-review-1-2",
+      "calloutId": "guide-callout-publish-review-087",
+      "label": "審査通過",
+      "millimetres": [
+        67.75,
+        100.752,
+        30.875,
+        11.75
+      ]
+    },
+    {
+      "pageKey": "publish-review",
+      "frameId": "four-publish-review-step-2-image",
+      "calloutId": "guide-callout-publish-review-088",
+      "label": "設定",
+      "millimetres": [
+        111.403,
+        79.609,
+        21.459,
+        14.827
+      ]
+    },
+    {
+      "pageKey": "publish-review",
+      "frameId": "guide-photo-publish-review-2-1",
+      "calloutId": "guide-callout-publish-review-089",
+      "label": "ワールド一覧に公開する",
+      "millimetres": [
+        110.572,
+        100.565,
+        56.257,
+        7.761
+      ]
+    },
+    {
+      "pageKey": "publish-review",
+      "frameId": "four-publish-review-step-3-image",
+      "calloutId": "guide-callout-publish-review-090",
+      "label": "インスタンス",
+      "millimetres": [
+        17.754,
+        185.716,
+        34.802,
+        13.786
+      ]
+    },
+    {
+      "pageKey": "publish-review",
+      "frameId": "guide-photo-publish-review-3-1",
+      "calloutId": "guide-callout-publish-review-091",
+      "label": "新規作成",
+      "millimetres": [
+        64.562,
+        187.077,
+        28.687,
+        11.62
+      ]
+    },
+    {
+      "pageKey": "publish-review",
+      "frameId": "guide-photo-publish-review-3-2",
+      "calloutId": "guide-callout-publish-review-092",
+      "label": "入室する部屋の名前",
+      "millimetres": [
+        19.529,
+        204.53,
+        42.315,
+        7.973
+      ]
+    },
+    {
+      "pageKey": "publish-review",
+      "frameId": "four-publish-review-step-4-image",
+      "calloutId": "guide-callout-publish-review-093",
+      "label": "同じインスタンスの名前を選ぶ",
+      "millimetres": [
+        112.561,
+        188.115,
+        49.824,
+        9.468
+      ]
+    }
+  ],
+  "publicUploadPerformed": false,
+  "apiKeyIncluded": false,
+  "originalsNotInRepository": "2026-12-05: the authenticated XRift captures xrift-review.jpg, xrift-settings.jpg, xrift-instance.jpg and xrift-world-detail.jpg were removed before publication because they show an account name. The crops made from them remain."
+}

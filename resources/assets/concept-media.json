@@ -1,0 +1,173 @@
+[
+  {
+    "id": "concept-image-basic-3d",
+    "kind": "image",
+    "name": "basic-3d",
+    "category": "XRift / 用語解説",
+    "description": "用語の意味を示す実画面の切り出し",
+    "tags": [
+      "用語",
+      "解説",
+      "画像",
+      "XRift",
+      "concept",
+      "explanation",
+      "screenshot"
+    ],
+    "source": "live/box-blue.png",
+    "crop": null,
+    "sha256": "0e2bcb37f77ec63b4660b382275fcc4e3c3a38e3905c0f08dbaa220733827e09",
+    "provenance": "resources/technical-book/live-capture-provenance.json",
+    "assets": [
+      {
+        "source": "assets/concepts/basic-3d.png",
+        "path": ":/book/assets/concepts/basic-3d.png"
+      }
+    ]
+  },
+  {
+    "id": "concept-image-material-color",
+    "kind": "image",
+    "name": "material-color",
+    "category": "XRift / 用語解説",
+    "description": "用語の意味を示す実画面の切り出し",
+    "tags": [
+      "用語",
+      "解説",
+      "画像",
+      "XRift",
+      "concept",
+      "explanation",
+      "screenshot"
+    ],
+    "source": "live/box-pink.png",
+    "crop": null,
+    "sha256": "d8eddaeda12dcb7b23333da077e2ceef6361948bdde4a75efe427deac932a299",
+    "provenance": "resources/technical-book/live-capture-provenance.json",
+    "assets": [
+      {
+        "source": "assets/concepts/material-color.png",
+        "path": ":/book/assets/concepts/material-color.png"
+      }
+    ]
+  },
+  {
+    "id": "concept-image-basic-texture",
+    "kind": "image",
+    "name": "basic-texture",
+    "category": "XRift / 用語解説",
+    "description": "既存のAI生成うさぎテクスチャ",
+    "tags": [
+      "用語",
+      "解説",
+      "画像",
+      "XRift",
+      "concept",
+      "explanation",
+      "screenshot"
+    ],
+    "source": "rabbit-texture.png",
+    "crop": null,
+    "sha256": "d14b847f4c9f917060d3ff01f754deda9a65862259d4b2fc9052ef296433d8d5",
+    "provenance": "resources/technical-book/rabbit-texture-prompt.txt",
+    "assets": [
+      {
+        "source": "assets/concepts/basic-texture.png",
+        "path": ":/book/assets/concepts/basic-texture.png"
+      }
+    ]
+  },
+  {
+    "id": "concept-image-park-light",
+    "kind": "image",
+    "name": "park-light",
+    "category": "XRift / 用語解説",
+    "description": "用語の意味を示す実画面の切り出し",
+    "tags": [
+      "用語",
+      "解説",
+      "画像",
+      "XRift",
+      "concept",
+      "explanation",
+      "screenshot"
+    ],
+    "source": "live/skybox-picker-detail.png",
+    "crop": [
+      1680,
+      65,
+      2190,
+      350
+    ],
+    "sha256": "a6362ef3a54ff1d232b2c3e157a41037f350aafce2b78af79b65fd8993d07d66",
+    "provenance": "resources/technical-book/live-capture-provenance.json",
+    "assets": [
+      {
+        "source": "assets/concepts/park-light.png",
+        "path": ":/book/assets/concepts/park-light.png"
+      }
+    ]
+  },
+  {
+    "id": "concept-image-park-floor",
+    "kind": "image",
+    "name": "park-floor",
+    "category": "XRift / 用語解説",
+    "description": "用語の意味を示す実画面の切り出し",
+    "tags": [
+      "用語",
+      "解説",
+      "画像",
+      "XRift",
+      "concept",
+      "explanation",
+      "screenshot"
+    ],
+    "source": "live/terrain-picker-detail.png",
+    "crop": [
+      1680,
+      65,
+      2190,
+      430
+    ],
+    "sha256": "e286cb65bdfc07c2340f6d63c45b884d8e9d28dfaf526d2b01b1535c42c25c42",
+    "provenance": "resources/technical-book/live-capture-provenance.json",
+    "assets": [
+      {
+        "source": "assets/concepts/park-floor.png",
+        "path": ":/book/assets/concepts/park-floor.png"
+      }
+    ]
+  },
+  {
+    "id": "concept-image-light-hdri",
+    "kind": "image",
+    "name": "light-hdri",
+    "category": "XRift / 用語解説",
+    "description": "用語の意味を示す実画面の切り出し",
+    "tags": [
+      "用語",
+      "解説",
+      "画像",
+      "XRift",
+      "concept",
+      "explanation",
+      "screenshot"
+    ],
+    "source": "live/light.png",
+    "crop": [
+      570,
+      400,
+      1620,
+      838
+    ],
+    "sha256": "883dba16100b2d51b40a56ea5f9392fc68acc718edabae3afbd2e5c4a978126c",
+    "provenance": "resources/technical-book/live-capture-provenance.json",
+    "assets": [
+      {
+        "source": "assets/concepts/light-hdri.png",
+        "path": ":/book/assets/concepts/light-hdri.png"
+      }
+    ]
+  }
+]

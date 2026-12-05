@@ -1,0 +1,448 @@
+{
+  "assets": [
+    {
+      "name": "studio-screen-park",
+      "source": "assets/a3630b6fd442f27c4413d62b23edb849a52a83f2b1a40519a7147ffc0383b071.png"
+    },
+    {
+      "name": "studio-screen-path",
+      "source": "assets/8d18d375d28aee4dffcf20490a43b821ceb0d0c65c34e5edb4ce9aaaa3ec54f9.jpeg"
+    },
+    {
+      "name": "studio-screen-editor",
+      "source": "assets/9ea3eb031e82fb5dd0d115362937faa616c722e412bd39ccf2c30b71378313f8.jpeg"
+    },
+    {
+      "name": "guide-create-name",
+      "source": "assets/28a643439badcd8b8289ff922442057441948fa6090001fdf94d4a74c9f92537.jpeg"
+    },
+    {
+      "name": "studio-screen-path",
+      "source": "assets/8d18d375d28aee4dffcf20490a43b821ceb0d0c65c34e5edb4ce9aaaa3ec54f9.jpeg"
+    },
+    {
+      "name": "studio-path-inset",
+      "source": "assets/57c198798c57b8ad374b59943af504dd42c345dbc683ea2a7b8bdf8db293ea97.png"
+    }
+  ],
+  "footer": [],
+  "header": [],
+  "masterStartPage": 1,
+  "pageSize": "A4",
+  "pages": [
+    {
+      "frames": [
+        {
+          "bold": true,
+          "color": "#21314a",
+          "fontFamily": "Noto Sans JP",
+          "fontSize": 25,
+          "height": 24,
+          "id": "cbe80ebc-b422-46aa-8aef-e39860584a68",
+          "lineHeight": 1.65,
+          "text": "今回作る公園",
+          "type": "text",
+          "width": 174,
+          "x": 18,
+          "y": 18
+        },
+        {
+          "color": "#21314a",
+          "fontFamily": "Noto Sans JP",
+          "fontSize": 11,
+          "height": 18,
+          "id": "cd348730-24da-466b-9bb9-47632800983e",
+          "lineHeight": 1.65,
+          "text": "歩道と木、ベンチのある小さなワールドを作ります。",
+          "type": "text",
+          "width": 174,
+          "x": 18,
+          "y": 49
+        },
+        {
+          "fit": "contain",
+          "height": 110,
+          "id": "f4a1bfa4-1b54-4020-bb3a-4e774295db4f",
+          "source": "assets/a3630b6fd442f27c4413d62b23edb849a52a83f2b1a40519a7147ffc0383b071.png",
+          "type": "image",
+          "width": 174,
+          "x": 18,
+          "y": 76
+        },
+        {
+          "bold": true,
+          "color": "#21314a",
+          "fontFamily": "Noto Sans JP",
+          "fontSize": 12,
+          "height": 12,
+          "id": "9e5d9da5-1f86-4917-a18e-2e268c8be148",
+          "lineHeight": 1.65,
+          "text": "どんな作品にする？",
+          "type": "text",
+          "width": 80,
+          "x": 18,
+          "y": 199
+        },
+        {
+          "color": "#21314a",
+          "fontFamily": "Noto Sans JP",
+          "fontSize": 11,
+          "height": 58,
+          "id": "9b610287-4f18-484a-8095-15c26cc995f6",
+          "lineHeight": 1.65,
+          "text": "初めて入った人が、道を歩いて木やベンチを見られる公園です。床と歩道はCubeから作ります。",
+          "type": "text",
+          "width": 80,
+          "x": 18,
+          "y": 219
+        },
+        {
+          "bold": true,
+          "color": "#21314a",
+          "fontFamily": "Noto Sans JP",
+          "fontSize": 12,
+          "height": 12,
+          "id": "7dc50d8c-9aa4-4593-8ba9-8de497dd3bc1",
+          "lineHeight": 1.65,
+          "text": "この本で作る範囲",
+          "type": "text",
+          "width": 82,
+          "x": 110,
+          "y": 199
+        },
+        {
+          "color": "#21314a",
+          "fontFamily": "Noto Sans JP",
+          "fontSize": 11,
+          "height": 58,
+          "id": "2d532e05-2d3d-4276-9bde-7bf78dd3236d",
+          "lineHeight": 1.65,
+          "text": "形を置き、色と空を整えます。人の開始位置を決め、Playで歩いてから公開の設定を行います。",
+          "type": "text",
+          "width": 82,
+          "x": 110,
+          "y": 219
+        }
+      ],
+      "id": "b1d902ed-16b8-4517-b5e5-2445d1a8f549",
+      "title": "作るプロジェクトの紹介"
+    },
+    {
+      "frames": [
+        {
+          "bold": true,
+          "color": "#21314a",
+          "fontFamily": "Noto Sans JP",
+          "fontSize": 12,
+          "height": 12,
+          "id": "1301a0aa-3512-4e49-97cf-8603dd74ba03",
+          "lineHeight": 1.65,
+          "text": "この節で作るもの",
+          "type": "text",
+          "width": 174,
+          "x": 18,
+          "y": 18
+        },
+        {
+          "bold": true,
+          "color": "#21314a",
+          "fontFamily": "Noto Sans JP",
+          "fontSize": 25,
+          "height": 25,
+          "id": "d39708c4-abd8-4143-b0ce-17ba1abdd184",
+          "lineHeight": 1.65,
+          "text": "公園に歩道を作る",
+          "type": "text",
+          "width": 174,
+          "x": 18,
+          "y": 36
+        },
+        {
+          "fit": "contain",
+          "height": 112,
+          "id": "d1a7c763-3018-4934-b523-98e183d49f05",
+          "source": "assets/8d18d375d28aee4dffcf20490a43b821ceb0d0c65c34e5edb4ce9aaaa3ec54f9.jpeg",
+          "type": "image",
+          "width": 174,
+          "x": 18,
+          "y": 70
+        },
+        {
+          "bold": true,
+          "color": "#21314a",
+          "fontFamily": "Noto Sans JP",
+          "fontSize": 13,
+          "height": 13,
+          "id": "eee2d980-c281-45ec-8c21-5d10fe55867f",
+          "lineHeight": 1.65,
+          "text": "ゴール：床の上に、細長い歩道が見える",
+          "type": "text",
+          "width": 174,
+          "x": 18,
+          "y": 189
+        },
+        {
+          "bold": true,
+          "color": "#21314a",
+          "fontFamily": "Noto Sans JP",
+          "fontSize": 12,
+          "height": 12,
+          "id": "709b5f20-8fe0-49b3-a8cd-9484994c22b1",
+          "lineHeight": 1.65,
+          "text": "ここから行う操作",
+          "type": "text",
+          "width": 78,
+          "x": 18,
+          "y": 212
+        },
+        {
+          "color": "#21314a",
+          "fontFamily": "Noto Sans JP",
+          "fontSize": 11,
+          "height": 49,
+          "id": "d6f1f10c-4e27-480a-beb4-dd2fdc900aeb",
+          "lineHeight": 1.65,
+          "text": "1  歩道にするCubeを追加する\n2  横幅・高さ・長さを入力する\n3  床より少し上に置く",
+          "type": "text",
+          "width": 78,
+          "x": 18,
+          "y": 231
+        },
+        {
+          "bold": true,
+          "color": "#21314a",
+          "fontFamily": "Noto Sans JP",
+          "fontSize": 12,
+          "height": 12,
+          "id": "3d3faf27-5049-4853-a4c1-f9d954cf1c7a",
+          "lineHeight": 1.65,
+          "text": "できた状態の確かめ方",
+          "type": "text",
+          "width": 84,
+          "x": 108,
+          "y": 212
+        },
+        {
+          "color": "#21314a",
+          "fontFamily": "Noto Sans JP",
+          "fontSize": 11,
+          "height": 49,
+          "id": "2b4782ac-361e-4f12-b195-7d73f67c5ef7",
+          "lineHeight": 1.65,
+          "text": "上の画面と見比べます。歩道が床に埋まっていたら、Yの位置を確認します。",
+          "type": "text",
+          "width": 84,
+          "x": 108,
+          "y": 231
+        }
+      ],
+      "id": "78cc28b7-0cd5-4643-8fe2-47daa6add47d",
+      "title": "セクションのゴールと完成例"
+    },
+    {
+      "frames": [
+        {
+          "bold": true,
+          "color": "#21314a",
+          "fontFamily": "Noto Sans JP",
+          "fontSize": 24,
+          "height": 24,
+          "id": "ed3179d8-667f-4ad7-ae67-c8f48fa0bd0b",
+          "lineHeight": 1.65,
+          "text": "新しいワールドを開く",
+          "type": "text",
+          "width": 174,
+          "x": 18,
+          "y": 18
+        },
+        {
+          "bold": true,
+          "color": "#21314a",
+          "fontFamily": "Noto Sans JP",
+          "fontSize": 12,
+          "height": 19,
+          "id": "b3373482-dd65-489c-975d-09d377a15d5f",
+          "lineHeight": 1.65,
+          "text": "ゴール：何も置いていない編集画面を開きます。",
+          "type": "text",
+          "width": 174,
+          "x": 18,
+          "y": 51
+        },
+        {
+          "bold": true,
+          "color": "#21314a",
+          "fontFamily": "Noto Sans JP",
+          "fontSize": 13,
+          "height": 14,
+          "id": "79565f6c-eb5d-4cc5-8999-a45c521f6710",
+          "lineHeight": 1.65,
+          "text": "1  新しいプロジェクトを作る",
+          "type": "text",
+          "width": 174,
+          "x": 18,
+          "y": 82
+        },
+        {
+          "fit": "contain",
+          "height": 77,
+          "id": "7114bd3d-50b7-4c97-a20a-d469f5cc0c00",
+          "source": "assets/28a643439badcd8b8289ff922442057441948fa6090001fdf94d4a74c9f92537.jpeg",
+          "type": "image",
+          "width": 102,
+          "x": 18,
+          "y": 102
+        },
+        {
+          "color": "#21314a",
+          "fontFamily": "Noto Sans JP",
+          "fontSize": 11,
+          "height": 67,
+          "id": "2d2794b1-f2f8-4fe8-808d-eb11ade18b27",
+          "lineHeight": 1.65,
+          "text": "Studioで新規作成を選び、プロジェクトの名前を入力します。「空のワールド」を選び、作成ボタンを押します。",
+          "type": "text",
+          "width": 62,
+          "x": 130,
+          "y": 106
+        },
+        {
+          "bold": true,
+          "color": "#21314a",
+          "fontFamily": "Noto Sans JP",
+          "fontSize": 13,
+          "height": 14,
+          "id": "c4e4ea3a-fb11-4ad6-8aca-1a4e4688f29f",
+          "lineHeight": 1.65,
+          "text": "2  開いた画面を確かめる",
+          "type": "text",
+          "width": 174,
+          "x": 18,
+          "y": 192
+        },
+        {
+          "fit": "contain",
+          "height": 73,
+          "id": "0491ee50-1226-4233-949b-7053056ff550",
+          "source": "assets/9ea3eb031e82fb5dd0d115362937faa616c722e412bd39ccf2c30b71378313f8.jpeg",
+          "type": "image",
+          "width": 102,
+          "x": 18,
+          "y": 212
+        },
+        {
+          "color": "#21314a",
+          "fontFamily": "Noto Sans JP",
+          "fontSize": 11,
+          "height": 67,
+          "id": "da62bc85-25e0-4111-8b78-82c465476b03",
+          "lineHeight": 1.65,
+          "text": "左の画面のように、中央に床の目盛りが見えたら次へ進みます。",
+          "type": "text",
+          "width": 62,
+          "x": 130,
+          "y": 216
+        }
+      ],
+      "id": "8139f80c-cc87-4a0d-96d8-b7a0aa43977f",
+      "title": "ステップバイステップ"
+    },
+    {
+      "frames": [
+        {
+          "bold": true,
+          "color": "#21314a",
+          "fontFamily": "Noto Sans JP",
+          "fontSize": 23,
+          "height": 26,
+          "id": "becaa0a1-7f18-411b-9e32-881b916c27b3",
+          "lineHeight": 1.65,
+          "text": "画面のどこに入力する？",
+          "type": "text",
+          "width": 174,
+          "x": 18,
+          "y": 18
+        },
+        {
+          "color": "#21314a",
+          "fontFamily": "Noto Sans JP",
+          "fontSize": 11,
+          "height": 18,
+          "id": "913594d7-c106-4ad3-8ffb-b0005af9039e",
+          "lineHeight": 1.65,
+          "text": "全体で場所を確認し、拡大図で入力欄を見ます。",
+          "type": "text",
+          "width": 174,
+          "x": 18,
+          "y": 50
+        },
+        {
+          "fit": "contain",
+          "height": 110,
+          "id": "5dd6cac8-4293-4a60-ade3-b7dbc28067e8",
+          "source": "assets/8d18d375d28aee4dffcf20490a43b821ceb0d0c65c34e5edb4ce9aaaa3ec54f9.jpeg",
+          "type": "image",
+          "width": 174,
+          "x": 18,
+          "y": 78
+        },
+        {
+          "fit": "contain",
+          "height": 78,
+          "id": "d7f94dbe-d884-4d09-9a6d-3be9ab3723e0",
+          "source": "assets/57c198798c57b8ad374b59943af504dd42c345dbc683ea2a7b8bdf8db293ea97.png",
+          "type": "image",
+          "width": 82,
+          "x": 18,
+          "y": 200
+        },
+        {
+          "bold": true,
+          "color": "#21314a",
+          "fontFamily": "Noto Sans JP",
+          "fontSize": 12,
+          "height": 12,
+          "id": "18a38b3a-65ba-4401-89e9-3aca062f0f3a",
+          "lineHeight": 1.65,
+          "text": "右側の位置・回転・拡大率",
+          "type": "text",
+          "width": 80,
+          "x": 112,
+          "y": 201
+        },
+        {
+          "color": "#21314a",
+          "fontFamily": "Noto Sans JP",
+          "fontSize": 11,
+          "height": 28,
+          "id": "5db01a8b-6e8e-4756-b3f6-0b750193256a",
+          "lineHeight": 1.65,
+          "text": "選んだ歩道の位置と大きさを、X・Y・Zの欄に入力します。",
+          "type": "text",
+          "width": 80,
+          "x": 112,
+          "y": 224
+        },
+        {
+          "background": "#edf4ff",
+          "color": "#21314a",
+          "fontFamily": "Noto Sans JP",
+          "fontSize": 10,
+          "height": 25,
+          "id": "6eaba32c-1999-45c9-b8ae-9be748cd5b04",
+          "lineHeight": 1.65,
+          "padding": 2,
+          "text": "ワンポイント\nYを少し上げると、床に埋まるのを防げます。",
+          "type": "text",
+          "width": 80,
+          "x": 112,
+          "y": 259
+        }
+      ],
+      "id": "bef4f6cc-17e4-424d-a0f9-67b41acb98fd",
+      "title": "画像の全体と細部を見せる"
+    }
+  ],
+  "title": "ゴールに向かって作る誌面",
+  "version": 5
+}

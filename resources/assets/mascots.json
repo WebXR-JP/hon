@@ -1,0 +1,41 @@
+[
+  {
+    "id": "cat",
+    "name": "解説ねこ",
+    "category": "教材記号",
+    "kind": "illustration",
+    "description": "honの編集可能なベクターマスコット",
+    "tags": [
+      "ねこ",
+      "猫",
+      "cat",
+      "mascot"
+    ],
+    "license": "MIT — hon original"
+  },
+  {
+    "id": "rabbit",
+    "name": "うさぎ先生",
+    "category": "教材記号",
+    "kind": "illustration",
+    "description": "honの編集可能なベクターマスコット",
+    "tags": [
+      "うさぎ",
+      "rabbit",
+      "mascot"
+    ],
+    "license": "MIT — hon original"
+  },
+  {
+    "id": "plant",
+    "name": "植物",
+    "category": "教材記号",
+    "kind": "illustration",
+    "description": "honの編集可能なベクターマスコット",
+    "tags": [
+      "植物",
+      "plant"
+    ],
+    "license": "MIT — hon original"
+  }
+]

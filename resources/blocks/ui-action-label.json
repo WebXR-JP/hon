@@ -1,0 +1,59 @@
+{
+  "id": "ui-action-label",
+  "name": "操作番号と日本語の案内",
+  "category": "教材記号",
+  "description": "操作画面に番号と日本語の意味を添える",
+  "tags": [
+    "番号",
+    "操作",
+    "日本語",
+    "label",
+    "step"
+  ],
+  "frames": [
+    {
+      "id": "replace-at-load",
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "width": 10,
+      "height": 10,
+      "text": "1",
+      "fontFamily": "@sans",
+      "fontSize": 12,
+      "lineHeight": 1.55,
+      "color": "#ffffff",
+      "background": "#276de5",
+      "bold": true,
+      "align": "center",
+      "borderRadius": 5
+    },
+    {
+      "id": "replace-at-load",
+      "type": "text",
+      "x": 14,
+      "y": 0,
+      "width": 104,
+      "height": 10,
+      "text": "Spawn Pointを選ぶ",
+      "fontFamily": "@sans",
+      "fontSize": 12,
+      "lineHeight": 1.55,
+      "color": "#11213a",
+      "bold": true
+    },
+    {
+      "id": "replace-at-load",
+      "type": "text",
+      "x": 14,
+      "y": 12,
+      "width": 104,
+      "height": 16,
+      "text": "人が最初に立つ場所を選びます。",
+      "fontFamily": "@sans",
+      "fontSize": 10,
+      "lineHeight": 1.55,
+      "color": "#11213a"
+    }
+  ]
+}

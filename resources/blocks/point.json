@@ -1,0 +1,66 @@
+{
+  "id": "point",
+  "name": "POINT",
+  "category": "教材記号",
+  "description": "ポイントを本文の途中へ配置",
+  "tags": [
+    "POINT",
+    "ポイント",
+    "callout",
+    "補足"
+  ],
+  "frames": [
+    {
+      "id": "replace-at-load",
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "width": 166,
+      "height": 36,
+      "text": "",
+      "fontFamily": "@sans",
+      "fontSize": 4,
+      "lineHeight": 1.6,
+      "color": "#11213a",
+      "background": "#edf5ff",
+      "borderRadius": 2
+    },
+    {
+      "id": "replace-at-load",
+      "type": "vector",
+      "asset": "tip",
+      "x": 5,
+      "y": 3,
+      "width": 8,
+      "height": 8,
+      "color": "#2588f5"
+    },
+    {
+      "id": "replace-at-load",
+      "type": "text",
+      "x": 16,
+      "y": 3,
+      "width": 143,
+      "height": 9,
+      "text": "ポイント",
+      "fontFamily": "@sans",
+      "fontSize": 12,
+      "lineHeight": 1.3,
+      "color": "#2588f5",
+      "bold": true
+    },
+    {
+      "id": "replace-at-load",
+      "type": "text",
+      "x": 6,
+      "y": 13,
+      "width": 154,
+      "height": 21,
+      "text": "素材を作る操作と、Entityへ割り当てる操作を分けて確認します。",
+      "fontFamily": "@sans",
+      "fontSize": 10,
+      "lineHeight": 1.5,
+      "color": "#11213a"
+    }
+  ]
+}

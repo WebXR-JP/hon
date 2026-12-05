@@ -1,0 +1,103 @@
+{
+  "id": "visual-comparison",
+  "name": "画像で変化を比較",
+  "category": "説明",
+  "description": "変更前と変更後を並べ、変わった点を説明する",
+  "tags": [
+    "画像",
+    "比較",
+    "変更前",
+    "変更後",
+    "before",
+    "after",
+    "comparison"
+  ],
+  "frames": [
+    {
+      "id": "title",
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "width": 174,
+      "height": 10,
+      "text": "基本色を変えると表面の色が変わる",
+      "fontFamily": "@sans",
+      "fontSize": 13,
+      "lineHeight": 1.45,
+      "color": "#252132",
+      "bold": true
+    },
+    {
+      "id": "before-image",
+      "type": "image",
+      "x": 0,
+      "y": 14,
+      "width": 82,
+      "height": 45,
+      "source": "assets/live/box-blue.png",
+      "fit": "contain"
+    },
+    {
+      "id": "after-image",
+      "type": "image",
+      "x": 92,
+      "y": 14,
+      "width": 82,
+      "height": 45,
+      "source": "assets/live/box-pink.png",
+      "fit": "contain"
+    },
+    {
+      "id": "before-label",
+      "type": "text",
+      "x": 0,
+      "y": 62,
+      "width": 82,
+      "height": 8,
+      "text": "変更前：青いBox",
+      "fontFamily": "@sans",
+      "fontSize": 10,
+      "lineHeight": 1.45,
+      "color": "#7944c5",
+      "bold": true
+    },
+    {
+      "id": "after-label",
+      "type": "text",
+      "x": 92,
+      "y": 62,
+      "width": 82,
+      "height": 8,
+      "text": "変更後：ピンク色のBox",
+      "fontFamily": "@sans",
+      "fontSize": 10,
+      "lineHeight": 1.45,
+      "color": "#7944c5",
+      "bold": true
+    },
+    {
+      "id": "summary",
+      "type": "text",
+      "x": 0,
+      "y": 73,
+      "width": 174,
+      "height": 13,
+      "text": "マテリアルの基本色を変えると、Boxの形や位置を保ったまま表面の色が変わります。",
+      "fontFamily": "@sans",
+      "fontSize": 10,
+      "lineHeight": 1.45,
+      "color": "#252132",
+      "bold": false
+    }
+  ],
+  "assets": [
+    {
+      "source": "assets/live/box-blue.png",
+      "path": ":/book/assets/live/box-blue.png"
+    },
+    {
+      "source": "assets/live/box-pink.png",
+      "path": ":/book/assets/live/box-pink.png"
+    }
+  ]
+}

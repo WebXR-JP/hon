@@ -1,0 +1,17 @@
+{
+  "category": "本一冊",
+  "description": "実画面のメニューと入力欄を拡大して、新規ワールド作成から公開まで進める入門書",
+  "id": "book-tech",
+  "name": "はじめてのXRift Studio 小さな公園をつくって公開しよう",
+  "pageSize": "A4",
+  "thumbnail": "auto",
+  "documentSource": ":/book/book.hon.json",
+  "tags": [
+    "はじめてのXRift Studio",
+    "本一冊",
+    "公開",
+    "ワールド",
+    "publishing",
+    "world"
+  ]
+}

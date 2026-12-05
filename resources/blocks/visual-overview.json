@@ -1,0 +1,118 @@
+{
+  "id": "visual-overview",
+  "name": "図版と要点",
+  "category": "説明",
+  "description": "画像と短い要点を左右に置き、全体像を伝える",
+  "tags": [
+    "図版",
+    "概要",
+    "要点",
+    "image",
+    "overview",
+    "summary"
+  ],
+  "frames": [
+    {
+      "id": "title",
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "width": 174,
+      "height": 10,
+      "text": "海辺の休憩所を歩いて確かめる",
+      "fontFamily": "@sans",
+      "fontSize": 13,
+      "lineHeight": 1.45,
+      "color": "#252132",
+      "bold": true
+    },
+    {
+      "id": "view",
+      "type": "image",
+      "x": 0,
+      "y": 14,
+      "width": 91,
+      "height": 51,
+      "source": "assets/live/beginner-walk-view.png",
+      "fit": "contain"
+    },
+    {
+      "id": "caption",
+      "type": "text",
+      "x": 0,
+      "y": 67,
+      "width": 91,
+      "height": 7,
+      "text": "ワールド内から見たベンチと海",
+      "fontFamily": "@sans",
+      "fontSize": 8,
+      "lineHeight": 1.45,
+      "color": "#625d68",
+      "bold": false
+    },
+    {
+      "id": "heading",
+      "type": "text",
+      "x": 99,
+      "y": 15,
+      "width": 75,
+      "height": 9,
+      "text": "完成した場所を体験する",
+      "fontFamily": "@sans",
+      "fontSize": 11,
+      "lineHeight": 1.45,
+      "color": "#7944c5",
+      "bold": true
+    },
+    {
+      "id": "body",
+      "type": "text",
+      "x": 99,
+      "y": 27,
+      "width": 75,
+      "height": 33,
+      "text": "Playで歩き、ベンチの周りに通路があるか、地面の上を進めるか確かめます。",
+      "fontFamily": "@sans",
+      "fontSize": 10,
+      "lineHeight": 1.45,
+      "color": "#252132",
+      "bold": false
+    },
+    {
+      "id": "note-bg",
+      "type": "text",
+      "x": 99,
+      "y": 65,
+      "width": 75,
+      "height": 19,
+      "text": "",
+      "fontFamily": "@sans",
+      "fontSize": 4,
+      "lineHeight": 1.45,
+      "color": "#252132",
+      "bold": false,
+      "background": "#f6f2fb",
+      "borderRadius": 3
+    },
+    {
+      "id": "note",
+      "type": "text",
+      "x": 103,
+      "y": 68,
+      "width": 67,
+      "height": 12,
+      "text": "確認：地面をすり抜けず歩ける",
+      "fontFamily": "@sans",
+      "fontSize": 9,
+      "lineHeight": 1.45,
+      "color": "#252132",
+      "bold": true
+    }
+  ],
+  "assets": [
+    {
+      "source": "assets/live/beginner-walk-view.png",
+      "path": ":/book/assets/live/beginner-walk-view.png"
+    }
+  ]
+}

@@ -1,0 +1,403 @@
+{
+  "version": 5,
+  "title": "XRift Studioの素材と誌面例",
+  "pageSize": "A4",
+  "pages": [
+    {
+      "frames": [
+        {
+          "background": "#18243e",
+          "color": "#11213a",
+          "fontFamily": "Noto Sans JP",
+          "fontSize": 4,
+          "height": 72,
+          "id": "c7e9c34a-4c16-46d5-a0cc-1b409109d699",
+          "lineHeight": 1.55,
+          "text": "",
+          "type": "text",
+          "width": 210,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "asset": "xrift-official-logo",
+          "color": "#276de5",
+          "height": 96,
+          "id": "b7d588d0-865d-4d67-a5d1-8c5980fc3fb9",
+          "type": "vector",
+          "width": 96,
+          "x": 18,
+          "y": 0
+        },
+        {
+          "fit": "contain",
+          "height": 30,
+          "id": "ca722f62-ee19-492a-a0bf-94e1b4015906",
+          "source": "assets/b98f70c87021cc2f308687de58829da2639b16995cc0c53e47c3901704fcc430.png",
+          "type": "image",
+          "width": 30,
+          "x": 158,
+          "y": 23
+        },
+        {
+          "bold": true,
+          "color": "#11213a",
+          "fontFamily": "Noto Sans JP",
+          "fontSize": 23,
+          "height": 22,
+          "id": "b19f650d-1cbb-4374-8b00-18843fb1fde9",
+          "lineHeight": 1.55,
+          "text": "Studioで作って、XRiftで遊ぶ",
+          "type": "text",
+          "width": 174,
+          "x": 18,
+          "y": 77
+        },
+        {
+          "color": "#11213a",
+          "fontFamily": "Noto Sans JP",
+          "fontSize": 11,
+          "height": 26,
+          "id": "2869abc3-ad50-488c-b234-dadd7acde5c7",
+          "lineHeight": 1.55,
+          "text": "Studioで形と色を設定し、Playで歩いて確認します。作品をXRiftへ公開すると、ほかの人もワールドへ入れます。",
+          "type": "text",
+          "width": 174,
+          "x": 18,
+          "y": 106
+        },
+        {
+          "fit": "contain",
+          "height": 113,
+          "id": "7b8afab8-f8ad-460b-9823-5e8033a52f59",
+          "source": "assets/9ea3eb031e82fb5dd0d115362937faa616c722e412bd39ccf2c30b71378313f8.jpeg",
+          "type": "image",
+          "width": 174,
+          "x": 18,
+          "y": 140
+        },
+        {
+          "color": "#11213a",
+          "fontFamily": "Noto Sans JP",
+          "fontSize": 9,
+          "height": 15,
+          "id": "68f90636-e1cd-4eec-b8f8-0891a43b353c",
+          "lineHeight": 1.55,
+          "text": "実際の編集画面を使った、ツール紹介の誌面例です。",
+          "type": "text",
+          "width": 174,
+          "x": 18,
+          "y": 262
+        }
+      ],
+      "id": "cdcb66fe-111a-46fa-992a-735dd498db12"
+    },
+    {
+      "frames": [
+        {
+          "bold": true,
+          "color": "#11213a",
+          "fontFamily": "Noto Sans JP",
+          "fontSize": 23,
+          "height": 18,
+          "id": "bdace6fc-f385-461e-bb6c-1ef81d8343a2",
+          "lineHeight": 1.55,
+          "text": "歩道の位置と大きさを設定する",
+          "type": "text",
+          "width": 174,
+          "x": 18,
+          "y": 18
+        },
+        {
+          "color": "#11213a",
+          "fontFamily": "Noto Sans JP",
+          "fontSize": 11,
+          "height": 22,
+          "id": "606b5632-e1ec-48e8-ac96-27d51fb2a703",
+          "lineHeight": 1.55,
+          "text": "左で歩道を選び、右の入力欄で位置と大きさを変えます。",
+          "type": "text",
+          "width": 174,
+          "x": 18,
+          "y": 43
+        },
+        {
+          "fit": "contain",
+          "height": 113,
+          "id": "0f7fe285-6d3c-40a1-9d6e-ded2330d6134",
+          "source": "assets/8d18d375d28aee4dffcf20490a43b821ceb0d0c65c34e5edb4ce9aaaa3ec54f9.jpeg",
+          "type": "image",
+          "width": 174,
+          "x": 18,
+          "y": 72
+        },
+        {
+          "borderColor": "#e35945",
+          "borderWidth": 0.8,
+          "color": "#11213a",
+          "fontFamily": "Noto Sans JP",
+          "fontSize": 4,
+          "height": 57,
+          "id": "035a29ac-d7bc-4cc7-9415-594e0dde29c1",
+          "lineHeight": 1.55,
+          "text": "",
+          "type": "text",
+          "width": 38,
+          "x": 148,
+          "y": 90
+        },
+        {
+          "color": "#11213a",
+          "fontFamily": "Noto Sans JP",
+          "fontSize": 11,
+          "height": 62,
+          "id": "7e736044-3f8b-4cc9-8b04-b4e1f7576a42",
+          "lineHeight": 1.55,
+          "text": "入力する値\n位置　X=0、Y=0.015、Z=0\n大きさ　X=3、Y=0.03、Z=14",
+          "type": "text",
+          "width": 75,
+          "x": 18,
+          "y": 202
+        },
+        {
+          "color": "#11213a",
+          "fontFamily": "Noto Sans JP",
+          "fontSize": 9,
+          "height": 10,
+          "id": "d8fa90ee-1589-4322-bea4-b957b6d39719",
+          "lineHeight": 1.55,
+          "text": "数値を入力したらEnterで確定します。中央で細長い道を確認してください。",
+          "type": "text",
+          "width": 174,
+          "x": 18,
+          "y": 281
+        },
+        {
+          "fit": "contain",
+          "height": 83,
+          "id": "6e8119b0-6671-4d7c-9a90-5c7cda9363ab",
+          "source": "assets/57c198798c57b8ad374b59943af504dd42c345dbc683ea2a7b8bdf8db293ea97.png",
+          "type": "image",
+          "width": 87,
+          "x": 105,
+          "y": 195
+        }
+      ],
+      "id": "a93aef0b-74d1-4038-a88b-e5b756359af5"
+    },
+    {
+      "frames": [
+        {
+          "bold": true,
+          "color": "#11213a",
+          "fontFamily": "Noto Sans JP",
+          "fontSize": 23,
+          "height": 18,
+          "id": "a0d275f0-a382-40d5-ba35-ff54b8112677",
+          "lineHeight": 1.55,
+          "text": "形を置いてから、色と空を整える",
+          "type": "text",
+          "width": 174,
+          "x": 18,
+          "y": 18
+        },
+        {
+          "color": "#11213a",
+          "fontFamily": "Noto Sans JP",
+          "fontSize": 11,
+          "height": 22,
+          "id": "cbc9c401-a150-47ec-9bd0-a1138ea18798",
+          "lineHeight": 1.55,
+          "text": "形を作る段階と、見た目を整えた段階を比べます。",
+          "type": "text",
+          "width": 174,
+          "x": 18,
+          "y": 43
+        },
+        {
+          "bold": true,
+          "color": "#11213a",
+          "fontFamily": "Noto Sans JP",
+          "fontSize": 12,
+          "height": 10,
+          "id": "f9f5e642-b852-4b4f-b732-ec0f8b56831c",
+          "lineHeight": 1.55,
+          "text": "形を置いた段階",
+          "type": "text",
+          "width": 174,
+          "x": 18,
+          "y": 71
+        },
+        {
+          "fit": "contain",
+          "height": 96,
+          "id": "573e5f63-2bcd-4a83-9995-d68c19e67b84",
+          "source": "assets/8d18d375d28aee4dffcf20490a43b821ceb0d0c65c34e5edb4ce9aaaa3ec54f9.jpeg",
+          "type": "image",
+          "width": 174,
+          "x": 18,
+          "y": 87
+        },
+        {
+          "bold": true,
+          "color": "#11213a",
+          "fontFamily": "Noto Sans JP",
+          "fontSize": 12,
+          "height": 10,
+          "id": "d685f907-275c-474b-894c-1a688322e4bd",
+          "lineHeight": 1.55,
+          "text": "色・空・ベンチを加えた段階",
+          "type": "text",
+          "width": 174,
+          "x": 18,
+          "y": 196
+        },
+        {
+          "fit": "contain",
+          "height": 69,
+          "id": "8608fd72-8d81-4694-9dde-49fa2132c106",
+          "source": "assets/a3630b6fd442f27c4413d62b23edb849a52a83f2b1a40519a7147ffc0383b071.png",
+          "type": "image",
+          "width": 111,
+          "x": 18,
+          "y": 213
+        },
+        {
+          "color": "#11213a",
+          "fontFamily": "Noto Sans JP",
+          "fontSize": 10,
+          "height": 65,
+          "id": "ce375708-b0dc-462a-84fd-7364bc5b1fec",
+          "lineHeight": 1.55,
+          "text": "床を緑、歩道を砂色にしました。木に色を付け、ベンチと明るい空を加えています。",
+          "type": "text",
+          "width": 54,
+          "x": 138,
+          "y": 216
+        }
+      ],
+      "id": "2468c176-2852-4afb-8951-523f8e4ea822"
+    },
+    {
+      "frames": [
+        {
+          "bold": true,
+          "color": "#11213a",
+          "fontFamily": "Noto Sans JP",
+          "fontSize": 23,
+          "height": 18,
+          "id": "19cb4b0e-7543-4166-9918-860e965aa78f",
+          "lineHeight": 1.55,
+          "text": "開始位置を決めて、Playで確認する",
+          "type": "text",
+          "width": 174,
+          "x": 18,
+          "y": 18
+        },
+        {
+          "color": "#11213a",
+          "fontFamily": "Noto Sans JP",
+          "fontSize": 11,
+          "height": 22,
+          "id": "97861adc-6397-4c0b-b80f-eeb861bd0672",
+          "lineHeight": 1.55,
+          "text": "Spawn Pointは、ワールドに入った人が最初に立つ場所です。",
+          "type": "text",
+          "width": 174,
+          "x": 18,
+          "y": 43
+        },
+        {
+          "fit": "contain",
+          "height": 75,
+          "id": "511307ac-d144-4c16-a618-aa857e135724",
+          "source": "assets/95f3c050dd9303cccb804342e74de30c1f9da462d61db3be355ffe224ad434f6.png",
+          "type": "image",
+          "width": 78,
+          "x": 18,
+          "y": 76
+        },
+        {
+          "color": "#11213a",
+          "fontFamily": "Noto Sans JP",
+          "fontSize": 11,
+          "height": 58,
+          "id": "cec074d7-483f-40d6-b8e0-23c4850abab9",
+          "lineHeight": 1.55,
+          "text": "位置をX=0、Y=0.05、Z=5に設定します。人が道の手前に立つ配置です。回転はすべて0のままです。",
+          "type": "text",
+          "width": 82,
+          "x": 110,
+          "y": 80
+        },
+        {
+          "asset": "arrow-down",
+          "color": "#276de5",
+          "height": 16,
+          "id": "c119cbef-b0f6-44bc-9ffc-689c275591cd",
+          "type": "vector",
+          "width": 16,
+          "x": 97,
+          "y": 153
+        },
+        {
+          "fit": "contain",
+          "height": 95,
+          "id": "b166a501-024c-48a3-8c9c-cc673e946278",
+          "source": "assets/0e4e84449a57722440a542ba131e9c08f9c095ea8a46299cf52ad905ad863d7f.jpeg",
+          "type": "image",
+          "width": 174,
+          "x": 18,
+          "y": 180
+        },
+        {
+          "color": "#11213a",
+          "fontFamily": "Noto Sans JP",
+          "fontSize": 9,
+          "height": 8,
+          "id": "c147d195-3d11-4bce-b240-58ca63c89d46",
+          "lineHeight": 1.55,
+          "text": "Playで床に立てるか、道の先が見えるかを確認します。",
+          "type": "text",
+          "width": 174,
+          "x": 18,
+          "y": 280
+        }
+      ],
+      "id": "a67e9b35-ccab-4107-bdd5-e80044669b26"
+    }
+  ],
+  "assets": [
+    {
+      "source": "assets/0e4e84449a57722440a542ba131e9c08f9c095ea8a46299cf52ad905ad863d7f.jpeg",
+      "name": "0e4e84449a57722440a542ba131e9c08f9c095ea8a46299cf52ad905ad863d7f"
+    },
+    {
+      "source": "assets/57c198798c57b8ad374b59943af504dd42c345dbc683ea2a7b8bdf8db293ea97.png",
+      "name": "57c198798c57b8ad374b59943af504dd42c345dbc683ea2a7b8bdf8db293ea97"
+    },
+    {
+      "source": "assets/8d18d375d28aee4dffcf20490a43b821ceb0d0c65c34e5edb4ce9aaaa3ec54f9.jpeg",
+      "name": "8d18d375d28aee4dffcf20490a43b821ceb0d0c65c34e5edb4ce9aaaa3ec54f9"
+    },
+    {
+      "source": "assets/95f3c050dd9303cccb804342e74de30c1f9da462d61db3be355ffe224ad434f6.png",
+      "name": "95f3c050dd9303cccb804342e74de30c1f9da462d61db3be355ffe224ad434f6"
+    },
+    {
+      "source": "assets/9ea3eb031e82fb5dd0d115362937faa616c722e412bd39ccf2c30b71378313f8.jpeg",
+      "name": "9ea3eb031e82fb5dd0d115362937faa616c722e412bd39ccf2c30b71378313f8"
+    },
+    {
+      "source": "assets/a3630b6fd442f27c4413d62b23edb849a52a83f2b1a40519a7147ffc0383b071.png",
+      "name": "a3630b6fd442f27c4413d62b23edb849a52a83f2b1a40519a7147ffc0383b071"
+    },
+    {
+      "source": "assets/b98f70c87021cc2f308687de58829da2639b16995cc0c53e47c3901704fcc430.png",
+      "name": "b98f70c87021cc2f308687de58829da2639b16995cc0c53e47c3901704fcc430"
+    }
+  ],
+  "header": [],
+  "footer": [],
+  "masterStartPage": 1
+}

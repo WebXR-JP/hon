@@ -1,0 +1,17 @@
+{
+  "category": "基本",
+  "description": "明るい公園のイラストと編集可能な大きなタイトル",
+  "id": "cover-tech",
+  "name": "技術書の表紙",
+  "pageSize": "A4",
+  "thumbnail": "auto",
+  "documentSource": ":/book/book.hon.json",
+  "pageSelection": [
+    0
+  ],
+  "masterStartPage": 2,
+  "tags": [
+    "技術書の表紙",
+    "表紙"
+  ]
+}

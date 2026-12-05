@@ -1,0 +1,94 @@
+{
+  "id": "concept-explanation",
+  "name": "用語と設定の説明",
+  "category": "説明",
+  "description": "短い定義と設定後の変化を並べた、初心者向けの用語説明",
+  "tags": [
+    "用語",
+    "定義",
+    "初心者",
+    "マテリアル",
+    "concept",
+    "definition",
+    "beginner",
+    "material"
+  ],
+  "frames": [
+    {
+      "id": "learn-01192",
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "width": 174,
+      "height": 29,
+      "text": "",
+      "fontFamily": "Noto Sans JP",
+      "fontSize": 4,
+      "lineHeight": 1.65,
+      "color": "#171c24",
+      "bold": false,
+      "background": "#fcfbff",
+      "borderRadius": 3,
+      "borderColor": "#ddd4ee",
+      "borderWidth": 0.2
+    },
+    {
+      "id": "learn-01194",
+      "type": "text",
+      "x": 9,
+      "y": 10,
+      "width": 36,
+      "height": 8,
+      "text": "マテリアルとは",
+      "fontFamily": "Noto Sans JP",
+      "fontSize": 10,
+      "lineHeight": 1.65,
+      "color": "#7944c5",
+      "bold": true
+    },
+    {
+      "id": "learn-01196",
+      "type": "text",
+      "x": 50,
+      "y": 4,
+      "width": 73,
+      "height": 8,
+      "text": "3Dの表面の見え方を決める設定",
+      "fontFamily": "Noto Sans JP",
+      "fontSize": 10.5,
+      "lineHeight": 1.3,
+      "color": "#171c24",
+      "bold": true
+    },
+    {
+      "id": "learn-01197",
+      "type": "text",
+      "x": 50,
+      "y": 14,
+      "width": 73,
+      "height": 12,
+      "text": "基本色で表面の色が変わります。\n形や位置は変わりません。",
+      "fontFamily": "Noto Sans JP",
+      "fontSize": 9.2,
+      "lineHeight": 1.4,
+      "color": "#171c24",
+      "bold": false
+    },
+    {
+      "id": "concept-photo-material",
+      "type": "image",
+      "source": "assets/concepts/material-color.png",
+      "x": 128,
+      "y": 3,
+      "width": 40,
+      "height": 23,
+      "fit": "contain"
+    }
+  ],
+  "assets": [
+    {
+      "source": "assets/concepts/material-color.png",
+      "path": ":/book/assets/concepts/material-color.png"
+    }
+  ]
+}

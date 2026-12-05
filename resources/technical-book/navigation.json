@@ -1,0 +1,434 @@
+{
+  "schemaVersion": 1,
+  "tocPageKeys": [
+    "toc-1"
+  ],
+  "chapters": [
+    {
+      "id": "01",
+      "title": "XRiftと制作環境",
+      "description": "サービスと画面を知り、新しいワールドを開きます。",
+      "pageKeys": [
+        "studio-role",
+        "new-project",
+        "editor-layout"
+      ]
+    },
+    {
+      "id": "02",
+      "title": "基本の操作方法",
+      "description": "色・画像・形・配置を試します。",
+      "pageKeys": [
+        "material-color",
+        "add-sphere"
+      ]
+    },
+    {
+      "id": "03",
+      "title": "空・島・海の作成方法",
+      "description": "空と地形、海と光を設定します。",
+      "pageKeys": [
+        "park-light",
+        "park-plan"
+      ]
+    },
+    {
+      "id": "04",
+      "title": "好きなモデルの配置",
+      "description": "モデルを配置し、数値の目安を確認します。",
+      "pageKeys": [
+        "import-assets",
+        "park-placement"
+      ]
+    },
+    {
+      "id": "05",
+      "title": "動作確認と歩行",
+      "description": "床と開始位置を設定して、実際に歩きます。",
+      "pageKeys": [
+        "collider-spawn"
+      ]
+    },
+    {
+      "id": "06",
+      "title": "公開データの送信",
+      "description": "公開の直前にアカウントとAPIキーを用意し、作品を送信します。",
+      "pageKeys": [
+        "account-prepare",
+        "publish-prepare"
+      ]
+    },
+    {
+      "id": "07",
+      "title": "公開後の確認と招待",
+      "description": "公開状況を確認し、友達を招きます。",
+      "pageKeys": [
+        "publish-review"
+      ]
+    }
+  ],
+  "appendices": [],
+  "pages": [
+    {
+      "id": "cover",
+      "title": "はじめてのXRift Studio"
+    },
+    {
+      "id": "toc-1",
+      "title": "目次"
+    },
+    {
+      "id": "studio-role",
+      "title": "XRiftとXRift Studio"
+    },
+    {
+      "id": "new-project",
+      "title": "制作を始める"
+    },
+    {
+      "id": "editor-layout",
+      "title": "画面の構成と各部の役割"
+    },
+    {
+      "id": "material-color",
+      "title": "色と画像を設定する"
+    },
+    {
+      "id": "add-sphere",
+      "title": "形と配置を調整する"
+    },
+    {
+      "id": "park-light",
+      "title": "空と地形を作る"
+    },
+    {
+      "id": "park-plan",
+      "title": "海と光を設定する"
+    },
+    {
+      "id": "import-assets",
+      "title": "ストアのベンチと木を配置する"
+    },
+    {
+      "id": "park-placement",
+      "title": "配置の調整と数値の目安"
+    },
+    {
+      "id": "collider-spawn",
+      "title": "床と開始位置を確認して歩く"
+    },
+    {
+      "id": "account-prepare",
+      "title": "XRiftのアカウントを準備する"
+    },
+    {
+      "id": "publish-prepare",
+      "title": "作品を紹介して公開する"
+    },
+    {
+      "id": "publish-review",
+      "title": "公開を確認して友達を招く"
+    }
+  ],
+  "links": [
+    {
+      "sourcePageId": "toc-1",
+      "frameId": "four-toc-1-toc",
+      "targetPageId": "toc-1"
+    },
+    {
+      "sourcePageId": "toc-1",
+      "frameId": "four-toc-link-studio-role",
+      "targetPageId": "studio-role"
+    },
+    {
+      "sourcePageId": "toc-1",
+      "frameId": "four-toc-number-studio-role",
+      "targetPageId": "studio-role"
+    },
+    {
+      "sourcePageId": "toc-1",
+      "frameId": "four-toc-link-new-project",
+      "targetPageId": "new-project"
+    },
+    {
+      "sourcePageId": "toc-1",
+      "frameId": "four-toc-number-new-project",
+      "targetPageId": "new-project"
+    },
+    {
+      "sourcePageId": "toc-1",
+      "frameId": "four-toc-link-editor-layout",
+      "targetPageId": "editor-layout"
+    },
+    {
+      "sourcePageId": "toc-1",
+      "frameId": "four-toc-number-editor-layout",
+      "targetPageId": "editor-layout"
+    },
+    {
+      "sourcePageId": "toc-1",
+      "frameId": "four-toc-link-material-color",
+      "targetPageId": "material-color"
+    },
+    {
+      "sourcePageId": "toc-1",
+      "frameId": "four-toc-number-material-color",
+      "targetPageId": "material-color"
+    },
+    {
+      "sourcePageId": "toc-1",
+      "frameId": "four-toc-link-add-sphere",
+      "targetPageId": "add-sphere"
+    },
+    {
+      "sourcePageId": "toc-1",
+      "frameId": "four-toc-number-add-sphere",
+      "targetPageId": "add-sphere"
+    },
+    {
+      "sourcePageId": "toc-1",
+      "frameId": "four-toc-link-park-light",
+      "targetPageId": "park-light"
+    },
+    {
+      "sourcePageId": "toc-1",
+      "frameId": "four-toc-number-park-light",
+      "targetPageId": "park-light"
+    },
+    {
+      "sourcePageId": "toc-1",
+      "frameId": "four-toc-link-park-plan",
+      "targetPageId": "park-plan"
+    },
+    {
+      "sourcePageId": "toc-1",
+      "frameId": "four-toc-number-park-plan",
+      "targetPageId": "park-plan"
+    },
+    {
+      "sourcePageId": "toc-1",
+      "frameId": "four-toc-link-import-assets",
+      "targetPageId": "import-assets"
+    },
+    {
+      "sourcePageId": "toc-1",
+      "frameId": "four-toc-number-import-assets",
+      "targetPageId": "import-assets"
+    },
+    {
+      "sourcePageId": "toc-1",
+      "frameId": "four-toc-link-park-placement",
+      "targetPageId": "park-placement"
+    },
+    {
+      "sourcePageId": "toc-1",
+      "frameId": "four-toc-number-park-placement",
+      "targetPageId": "park-placement"
+    },
+    {
+      "sourcePageId": "toc-1",
+      "frameId": "four-toc-link-collider-spawn",
+      "targetPageId": "collider-spawn"
+    },
+    {
+      "sourcePageId": "toc-1",
+      "frameId": "four-toc-number-collider-spawn",
+      "targetPageId": "collider-spawn"
+    },
+    {
+      "sourcePageId": "toc-1",
+      "frameId": "four-toc-link-publish-prepare",
+      "targetPageId": "publish-prepare"
+    },
+    {
+      "sourcePageId": "toc-1",
+      "frameId": "four-toc-number-publish-prepare",
+      "targetPageId": "publish-prepare"
+    },
+    {
+      "sourcePageId": "toc-1",
+      "frameId": "four-toc-link-publish-review",
+      "targetPageId": "publish-review"
+    },
+    {
+      "sourcePageId": "toc-1",
+      "frameId": "four-toc-number-publish-review",
+      "targetPageId": "publish-review"
+    },
+    {
+      "sourcePageId": "toc-1",
+      "frameId": "four-toc-link-account-prepare",
+      "targetPageId": "account-prepare"
+    },
+    {
+      "sourcePageId": "toc-1",
+      "frameId": "four-toc-number-account-prepare",
+      "targetPageId": "account-prepare"
+    },
+    {
+      "sourcePageId": "studio-role",
+      "frameId": "learn-01018",
+      "targetPageId": "toc-1"
+    },
+    {
+      "sourcePageId": "studio-role",
+      "frameId": "learn-01031",
+      "uri": "https://webxr-jp.github.io/xrift-studio/"
+    },
+    {
+      "sourcePageId": "new-project",
+      "frameId": "four-new-project-toc",
+      "targetPageId": "toc-1"
+    },
+    {
+      "sourcePageId": "new-project",
+      "frameId": "four-new-project-step-1-body",
+      "uri": "https://webxr-jp.github.io/xrift-studio/editor.html"
+    },
+    {
+      "sourcePageId": "new-project",
+      "frameId": "four-new-project-video",
+      "uri": "https://webxr-jp.github.io/xrift-studio/guide/lesson-01-01.html"
+    },
+    {
+      "sourcePageId": "editor-layout",
+      "frameId": "learn-01045",
+      "targetPageId": "toc-1"
+    },
+    {
+      "sourcePageId": "material-color",
+      "frameId": "four-material-color-toc",
+      "targetPageId": "toc-1"
+    },
+    {
+      "sourcePageId": "add-sphere",
+      "frameId": "four-add-sphere-toc",
+      "targetPageId": "toc-1"
+    },
+    {
+      "sourcePageId": "add-sphere",
+      "frameId": "four-add-sphere-video",
+      "uri": "https://webxr-jp.github.io/xrift-studio/guide/lesson-01-04.html"
+    },
+    {
+      "sourcePageId": "park-light",
+      "frameId": "four-park-light-toc",
+      "targetPageId": "toc-1"
+    },
+    {
+      "sourcePageId": "park-light",
+      "frameId": "four-park-light-video",
+      "uri": "https://webxr-jp.github.io/xrift-studio/guide/lesson-01-07.html"
+    },
+    {
+      "sourcePageId": "park-plan",
+      "frameId": "four-park-plan-toc",
+      "targetPageId": "toc-1"
+    },
+    {
+      "sourcePageId": "park-plan",
+      "frameId": "four-park-plan-video",
+      "uri": "https://webxr-jp.github.io/xrift-studio/guide/lesson-01-06.html"
+    },
+    {
+      "sourcePageId": "import-assets",
+      "frameId": "four-import-assets-toc",
+      "targetPageId": "toc-1"
+    },
+    {
+      "sourcePageId": "park-placement",
+      "frameId": "learn-00503",
+      "targetPageId": "toc-1"
+    },
+    {
+      "sourcePageId": "collider-spawn",
+      "frameId": "four-collider-spawn-toc",
+      "targetPageId": "toc-1"
+    },
+    {
+      "sourcePageId": "collider-spawn",
+      "frameId": "four-collider-spawn-video",
+      "uri": "https://webxr-jp.github.io/xrift-studio/guide/lesson-01-05.html"
+    },
+    {
+      "sourcePageId": "account-prepare",
+      "frameId": "four-account-prepare-toc",
+      "targetPageId": "toc-1"
+    },
+    {
+      "sourcePageId": "account-prepare",
+      "frameId": "four-account-prepare-step-1-body",
+      "uri": "https://app.xrift.net/login"
+    },
+    {
+      "sourcePageId": "account-prepare",
+      "frameId": "four-account-prepare-step-4-body",
+      "uri": "https://app.xrift.net/settings"
+    },
+    {
+      "sourcePageId": "publish-prepare",
+      "frameId": "four-publish-prepare-toc",
+      "targetPageId": "toc-1"
+    },
+    {
+      "sourcePageId": "publish-review",
+      "frameId": "four-publish-review-toc",
+      "targetPageId": "toc-1"
+    }
+  ],
+  "pageReferences": [
+    {
+      "frameId": "four-toc-number-studio-role",
+      "targetPageId": "studio-role"
+    },
+    {
+      "frameId": "four-toc-number-new-project",
+      "targetPageId": "new-project"
+    },
+    {
+      "frameId": "four-toc-number-editor-layout",
+      "targetPageId": "editor-layout"
+    },
+    {
+      "frameId": "four-toc-number-material-color",
+      "targetPageId": "material-color"
+    },
+    {
+      "frameId": "four-toc-number-add-sphere",
+      "targetPageId": "add-sphere"
+    },
+    {
+      "frameId": "four-toc-number-park-light",
+      "targetPageId": "park-light"
+    },
+    {
+      "frameId": "four-toc-number-park-plan",
+      "targetPageId": "park-plan"
+    },
+    {
+      "frameId": "four-toc-number-import-assets",
+      "targetPageId": "import-assets"
+    },
+    {
+      "frameId": "four-toc-number-park-placement",
+      "targetPageId": "park-placement"
+    },
+    {
+      "frameId": "four-toc-number-collider-spawn",
+      "targetPageId": "collider-spawn"
+    },
+    {
+      "frameId": "four-toc-number-publish-prepare",
+      "targetPageId": "publish-prepare"
+    },
+    {
+      "frameId": "four-toc-number-publish-review",
+      "targetPageId": "publish-review"
+    },
+    {
+      "frameId": "four-toc-number-account-prepare",
+      "targetPageId": "account-prepare"
+    }
+  ]
+}

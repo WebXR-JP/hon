@@ -1,0 +1,1702 @@
+[
+  {
+    "id": "beginner-image-1",
+    "kind": "image",
+    "name": "beginner-bench-add",
+    "category": "XRift",
+    "description": "XRift入門書の実画面・公式素材・QR。表紙はAI生成イラスト",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "海辺",
+      "image",
+      "screenshot",
+      "seaside",
+      "tutorial"
+    ],
+    "source": "assets/live/beginner-bench-add.png",
+    "provenance": "resources/technical-book/beginner-review-2026-10-26.json",
+    "assets": [
+      {
+        "source": "assets/live/beginner-bench-add.png",
+        "path": ":/book/assets/live/beginner-bench-add.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-2",
+    "kind": "image",
+    "name": "beginner-bench-store",
+    "category": "XRift",
+    "description": "XRift入門書の実画面・公式素材・QR。表紙はAI生成イラスト",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "海辺",
+      "image",
+      "screenshot",
+      "seaside",
+      "tutorial"
+    ],
+    "source": "assets/live/beginner-bench-store.png",
+    "provenance": "resources/technical-book/beginner-review-2026-10-26.json",
+    "assets": [
+      {
+        "source": "assets/live/beginner-bench-store.png",
+        "path": ":/book/assets/live/beginner-bench-store.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-3",
+    "kind": "image",
+    "name": "beginner-bench-transform",
+    "category": "XRift",
+    "description": "XRift入門書の実画面・公式素材・QR。表紙はAI生成イラスト",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "海辺",
+      "image",
+      "screenshot",
+      "seaside",
+      "tutorial"
+    ],
+    "source": "assets/live/beginner-bench-transform.png",
+    "provenance": "resources/technical-book/beginner-review-2026-10-26.json",
+    "assets": [
+      {
+        "source": "assets/live/beginner-bench-transform.png",
+        "path": ":/book/assets/live/beginner-bench-transform.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-4",
+    "kind": "image",
+    "name": "beginner-login-fields",
+    "category": "XRift",
+    "description": "XRift入門書の実画面・公式素材・QR。表紙はAI生成イラスト",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "海辺",
+      "image",
+      "screenshot",
+      "seaside",
+      "tutorial"
+    ],
+    "source": "assets/live/beginner-login-fields.png",
+    "provenance": "resources/technical-book/beginner-review-2026-10-26.json",
+    "assets": [
+      {
+        "source": "assets/live/beginner-login-fields.png",
+        "path": ":/book/assets/live/beginner-login-fields.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-5",
+    "kind": "image",
+    "name": "beginner-reference",
+    "category": "XRift",
+    "description": "XRift入門書の実画面・公式素材・QR。表紙はAI生成イラスト",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "海辺",
+      "image",
+      "screenshot",
+      "seaside",
+      "tutorial"
+    ],
+    "source": "assets/live/beginner-reference.png",
+    "provenance": "resources/technical-book/beginner-review-2026-10-26.json",
+    "assets": [
+      {
+        "source": "assets/live/beginner-reference.png",
+        "path": ":/book/assets/live/beginner-reference.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-6",
+    "kind": "image",
+    "name": "beginner-register-fields",
+    "category": "XRift",
+    "description": "XRift入門書の実画面・公式素材・QR。表紙はAI生成イラスト",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "海辺",
+      "image",
+      "screenshot",
+      "seaside",
+      "tutorial"
+    ],
+    "source": "assets/live/beginner-register-fields.png",
+    "provenance": "resources/technical-book/beginner-review-2026-10-26.json",
+    "assets": [
+      {
+        "source": "assets/live/beginner-register-fields.png",
+        "path": ":/book/assets/live/beginner-register-fields.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-7",
+    "kind": "image",
+    "name": "beginner-register-submit",
+    "category": "XRift",
+    "description": "XRift入門書の実画面・公式素材・QR。表紙はAI生成イラスト",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "海辺",
+      "image",
+      "screenshot",
+      "seaside",
+      "tutorial"
+    ],
+    "source": "assets/live/beginner-register-submit.png",
+    "provenance": "resources/technical-book/beginner-review-2026-10-26.json",
+    "assets": [
+      {
+        "source": "assets/live/beginner-register-submit.png",
+        "path": ":/book/assets/live/beginner-register-submit.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-8",
+    "kind": "image",
+    "name": "beginner-register-tab",
+    "category": "XRift",
+    "description": "XRift入門書の実画面・公式素材・QR。表紙はAI生成イラスト",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "海辺",
+      "image",
+      "screenshot",
+      "seaside",
+      "tutorial"
+    ],
+    "source": "assets/live/beginner-register-tab.png",
+    "provenance": "resources/technical-book/beginner-review-2026-10-26.json",
+    "assets": [
+      {
+        "source": "assets/live/beginner-register-tab.png",
+        "path": ":/book/assets/live/beginner-register-tab.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-9",
+    "kind": "image",
+    "name": "beginner-set-category",
+    "category": "XRift",
+    "description": "XRift入門書の実画面・公式素材・QR。表紙はAI生成イラスト",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "海辺",
+      "image",
+      "screenshot",
+      "seaside",
+      "tutorial"
+    ],
+    "source": "assets/live/beginner-set-category.png",
+    "provenance": "resources/technical-book/beginner-review-2026-10-26.json",
+    "assets": [
+      {
+        "source": "assets/live/beginner-set-category.png",
+        "path": ":/book/assets/live/beginner-set-category.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-10",
+    "kind": "image",
+    "name": "beginner-spawn",
+    "category": "XRift",
+    "description": "XRift入門書の実画面・公式素材・QR。表紙はAI生成イラスト",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "海辺",
+      "image",
+      "screenshot",
+      "seaside",
+      "tutorial"
+    ],
+    "source": "assets/live/beginner-spawn.png",
+    "provenance": "resources/technical-book/beginner-review-2026-10-26.json",
+    "assets": [
+      {
+        "source": "assets/live/beginner-spawn.png",
+        "path": ":/book/assets/live/beginner-spawn.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-11",
+    "kind": "image",
+    "name": "beginner-terrain-apply",
+    "category": "XRift",
+    "description": "XRift入門書の実画面・公式素材・QR。表紙はAI生成イラスト",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "海辺",
+      "image",
+      "screenshot",
+      "seaside",
+      "tutorial"
+    ],
+    "source": "assets/live/beginner-terrain-apply.png",
+    "provenance": "resources/technical-book/beginner-review-2026-10-26.json",
+    "assets": [
+      {
+        "source": "assets/live/beginner-terrain-apply.png",
+        "path": ":/book/assets/live/beginner-terrain-apply.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-12",
+    "kind": "image",
+    "name": "beginner-terrain-brush",
+    "category": "XRift",
+    "description": "XRift入門書の実画面・公式素材・QR。表紙はAI生成イラスト",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "海辺",
+      "image",
+      "screenshot",
+      "seaside",
+      "tutorial"
+    ],
+    "source": "assets/live/beginner-terrain-brush.png",
+    "provenance": "resources/technical-book/beginner-review-2026-10-26.json",
+    "assets": [
+      {
+        "source": "assets/live/beginner-terrain-brush.png",
+        "path": ":/book/assets/live/beginner-terrain-brush.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-13",
+    "kind": "image",
+    "name": "beginner-tree-add",
+    "category": "XRift",
+    "description": "XRift入門書の実画面・公式素材・QR。表紙はAI生成イラスト",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "海辺",
+      "image",
+      "screenshot",
+      "seaside",
+      "tutorial"
+    ],
+    "source": "assets/live/beginner-tree-add.png",
+    "provenance": "resources/technical-book/beginner-review-2026-10-26.json",
+    "assets": [
+      {
+        "source": "assets/live/beginner-tree-add.png",
+        "path": ":/book/assets/live/beginner-tree-add.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-14",
+    "kind": "image",
+    "name": "beginner-tree-choice",
+    "category": "XRift",
+    "description": "XRift入門書の実画面・公式素材・QR。表紙はAI生成イラスト",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "海辺",
+      "image",
+      "screenshot",
+      "seaside",
+      "tutorial"
+    ],
+    "source": "assets/live/beginner-tree-choice.png",
+    "provenance": "resources/technical-book/beginner-review-2026-10-26.json",
+    "assets": [
+      {
+        "source": "assets/live/beginner-tree-choice.png",
+        "path": ":/book/assets/live/beginner-tree-choice.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-15",
+    "kind": "image",
+    "name": "beginner-tree-duplicate",
+    "category": "XRift",
+    "description": "XRift入門書の実画面・公式素材・QR。表紙はAI生成イラスト",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "海辺",
+      "image",
+      "screenshot",
+      "seaside",
+      "tutorial"
+    ],
+    "source": "assets/live/beginner-tree-duplicate.png",
+    "provenance": "resources/technical-book/beginner-review-2026-10-26.json",
+    "assets": [
+      {
+        "source": "assets/live/beginner-tree-duplicate.png",
+        "path": ":/book/assets/live/beginner-tree-duplicate.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-16",
+    "kind": "image",
+    "name": "beginner-walk-view",
+    "category": "XRift",
+    "description": "XRift入門書の実画面・公式素材・QR。表紙はAI生成イラスト",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "海辺",
+      "image",
+      "screenshot",
+      "seaside",
+      "tutorial"
+    ],
+    "source": "assets/live/beginner-walk-view.png",
+    "provenance": "resources/technical-book/beginner-review-2026-10-26.json",
+    "assets": [
+      {
+        "source": "assets/live/beginner-walk-view.png",
+        "path": ":/book/assets/live/beginner-walk-view.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-17",
+    "kind": "image",
+    "name": "guide-box-transform",
+    "category": "XRift",
+    "description": "XRift入門書の実画面・公式素材・QR。表紙はAI生成イラスト",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "海辺",
+      "image",
+      "screenshot",
+      "seaside",
+      "tutorial"
+    ],
+    "source": "assets/live/guide-box-transform.png",
+    "provenance": "resources/technical-book/operation-callouts-2026-10-25.json",
+    "assets": [
+      {
+        "source": "assets/live/guide-box-transform.png",
+        "path": ":/book/assets/live/guide-box-transform.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-18",
+    "kind": "image",
+    "name": "guide-duplicate-command",
+    "category": "XRift",
+    "description": "XRift入門書の実画面・公式素材・QR。表紙はAI生成イラスト",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "海辺",
+      "image",
+      "screenshot",
+      "seaside",
+      "tutorial"
+    ],
+    "source": "assets/live/guide-duplicate-command.png",
+    "provenance": "resources/technical-book/operation-callouts-2026-10-25.json",
+    "assets": [
+      {
+        "source": "assets/live/guide-duplicate-command.png",
+        "path": ":/book/assets/live/guide-duplicate-command.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-19",
+    "kind": "image",
+    "name": "guide-duplicate-hierarchy",
+    "category": "XRift",
+    "description": "XRift入門書の実画面・公式素材・QR。表紙はAI生成イラスト",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "海辺",
+      "image",
+      "screenshot",
+      "seaside",
+      "tutorial"
+    ],
+    "source": "assets/live/guide-duplicate-hierarchy.png",
+    "provenance": "resources/technical-book/operation-callouts-2026-10-25.json",
+    "assets": [
+      {
+        "source": "assets/live/guide-duplicate-hierarchy.png",
+        "path": ":/book/assets/live/guide-duplicate-hierarchy.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-20",
+    "kind": "image",
+    "name": "guide-editor-regions",
+    "category": "XRift",
+    "description": "XRift入門書の実画面・公式素材・QR。表紙はAI生成イラスト",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "海辺",
+      "image",
+      "screenshot",
+      "seaside",
+      "tutorial"
+    ],
+    "source": "assets/live/guide-editor-regions.png",
+    "provenance": "resources/technical-book/operation-callouts-2026-10-25.json",
+    "assets": [
+      {
+        "source": "assets/live/guide-editor-regions.png",
+        "path": ":/book/assets/live/guide-editor-regions.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-21",
+    "kind": "image",
+    "name": "guide-instance-create",
+    "category": "XRift",
+    "description": "XRift入門書の実画面・公式素材・QR。表紙はAI生成イラスト",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "海辺",
+      "image",
+      "screenshot",
+      "seaside",
+      "tutorial"
+    ],
+    "source": "assets/live/guide-instance-create.png",
+    "provenance": "resources/technical-book/operation-callouts-2026-10-25.json",
+    "assets": [
+      {
+        "source": "assets/live/guide-instance-create.png",
+        "path": ":/book/assets/live/guide-instance-create.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-22",
+    "kind": "image",
+    "name": "guide-instance-entry",
+    "category": "XRift",
+    "description": "XRift入門書の実画面・公式素材・QR。表紙はAI生成イラスト",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "海辺",
+      "image",
+      "screenshot",
+      "seaside",
+      "tutorial"
+    ],
+    "source": "assets/live/guide-instance-entry.png",
+    "provenance": "resources/technical-book/operation-callouts-2026-10-25.json",
+    "assets": [
+      {
+        "source": "assets/live/guide-instance-entry.png",
+        "path": ":/book/assets/live/guide-instance-entry.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-23",
+    "kind": "image",
+    "name": "guide-instance-tab",
+    "category": "XRift",
+    "description": "XRift入門書の実画面・公式素材・QR。表紙はAI生成イラスト",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "海辺",
+      "image",
+      "screenshot",
+      "seaside",
+      "tutorial"
+    ],
+    "source": "assets/live/guide-instance-tab.png",
+    "provenance": "resources/technical-book/operation-callouts-2026-10-25.json",
+    "assets": [
+      {
+        "source": "assets/live/guide-instance-tab.png",
+        "path": ":/book/assets/live/guide-instance-tab.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-24",
+    "kind": "image",
+    "name": "guide-island-add",
+    "category": "XRift",
+    "description": "XRift入門書の実画面・公式素材・QR。表紙はAI生成イラスト",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "海辺",
+      "image",
+      "screenshot",
+      "seaside",
+      "tutorial"
+    ],
+    "source": "assets/live/guide-island-add.png",
+    "provenance": "resources/technical-book/operation-callouts-2026-10-25.json",
+    "assets": [
+      {
+        "source": "assets/live/guide-island-add.png",
+        "path": ":/book/assets/live/guide-island-add.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-25",
+    "kind": "image",
+    "name": "guide-island-choice",
+    "category": "XRift",
+    "description": "XRift入門書の実画面・公式素材・QR。表紙はAI生成イラスト",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "海辺",
+      "image",
+      "screenshot",
+      "seaside",
+      "tutorial"
+    ],
+    "source": "assets/live/guide-island-choice.png",
+    "provenance": "resources/technical-book/operation-callouts-2026-10-25.json",
+    "assets": [
+      {
+        "source": "assets/live/guide-island-choice.png",
+        "path": ":/book/assets/live/guide-island-choice.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-26",
+    "kind": "image",
+    "name": "guide-light-color",
+    "category": "XRift",
+    "description": "XRift入門書の実画面・公式素材・QR。表紙はAI生成イラスト",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "海辺",
+      "image",
+      "screenshot",
+      "seaside",
+      "tutorial"
+    ],
+    "source": "assets/live/guide-light-color.png",
+    "provenance": "resources/technical-book/operation-callouts-2026-10-25.json",
+    "assets": [
+      {
+        "source": "assets/live/guide-light-color.png",
+        "path": ":/book/assets/live/guide-light-color.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-27",
+    "kind": "image",
+    "name": "guide-light-rotation",
+    "category": "XRift",
+    "description": "XRift入門書の実画面・公式素材・QR。表紙はAI生成イラスト",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "海辺",
+      "image",
+      "screenshot",
+      "seaside",
+      "tutorial"
+    ],
+    "source": "assets/live/guide-light-rotation.png",
+    "provenance": "resources/technical-book/operation-callouts-2026-10-25.json",
+    "assets": [
+      {
+        "source": "assets/live/guide-light-rotation.png",
+        "path": ":/book/assets/live/guide-light-rotation.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-28",
+    "kind": "image",
+    "name": "guide-new-create",
+    "category": "XRift",
+    "description": "XRift入門書の実画面・公式素材・QR。表紙はAI生成イラスト",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "海辺",
+      "image",
+      "screenshot",
+      "seaside",
+      "tutorial"
+    ],
+    "source": "assets/live/guide-new-create.png",
+    "provenance": "resources/technical-book/operation-callouts-2026-10-25.json",
+    "assets": [
+      {
+        "source": "assets/live/guide-new-create.png",
+        "path": ":/book/assets/live/guide-new-create.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-29",
+    "kind": "image",
+    "name": "guide-new-name",
+    "category": "XRift",
+    "description": "XRift入門書の実画面・公式素材・QR。表紙はAI生成イラスト",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "海辺",
+      "image",
+      "screenshot",
+      "seaside",
+      "tutorial"
+    ],
+    "source": "assets/live/guide-new-name.png",
+    "provenance": "resources/technical-book/operation-callouts-2026-10-25.json",
+    "assets": [
+      {
+        "source": "assets/live/guide-new-name.png",
+        "path": ":/book/assets/live/guide-new-name.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-30",
+    "kind": "image",
+    "name": "guide-new-open",
+    "category": "XRift",
+    "description": "XRift入門書の実画面・公式素材・QR。表紙はAI生成イラスト",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "海辺",
+      "image",
+      "screenshot",
+      "seaside",
+      "tutorial"
+    ],
+    "source": "assets/live/guide-new-open.png",
+    "provenance": "resources/technical-book/operation-callouts-2026-10-25.json",
+    "assets": [
+      {
+        "source": "assets/live/guide-new-open.png",
+        "path": ":/book/assets/live/guide-new-open.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-31",
+    "kind": "image",
+    "name": "guide-new-saved",
+    "category": "XRift",
+    "description": "XRift入門書の実画面・公式素材・QR。表紙はAI生成イラスト",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "海辺",
+      "image",
+      "screenshot",
+      "seaside",
+      "tutorial"
+    ],
+    "source": "assets/live/guide-new-saved.png",
+    "provenance": "resources/technical-book/operation-callouts-2026-10-25.json",
+    "assets": [
+      {
+        "source": "assets/live/guide-new-saved.png",
+        "path": ":/book/assets/live/guide-new-saved.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-32",
+    "kind": "image",
+    "name": "guide-new-world",
+    "category": "XRift",
+    "description": "XRift入門書の実画面・公式素材・QR。表紙はAI生成イラスト",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "海辺",
+      "image",
+      "screenshot",
+      "seaside",
+      "tutorial"
+    ],
+    "source": "assets/live/guide-new-world.png",
+    "provenance": "resources/technical-book/operation-callouts-2026-10-25.json",
+    "assets": [
+      {
+        "source": "assets/live/guide-new-world.png",
+        "path": ":/book/assets/live/guide-new-world.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-33",
+    "kind": "image",
+    "name": "guide-play-button",
+    "category": "XRift",
+    "description": "XRift入門書の実画面・公式素材・QR。表紙はAI生成イラスト",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "海辺",
+      "image",
+      "screenshot",
+      "seaside",
+      "tutorial"
+    ],
+    "source": "assets/live/guide-play-button.png",
+    "provenance": "resources/technical-book/operation-callouts-2026-10-25.json",
+    "assets": [
+      {
+        "source": "assets/live/guide-play-button.png",
+        "path": ":/book/assets/live/guide-play-button.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-34",
+    "kind": "image",
+    "name": "guide-publication-fields",
+    "category": "XRift",
+    "description": "XRift入門書の実画面・公式素材・QR。表紙はAI生成イラスト",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "海辺",
+      "image",
+      "screenshot",
+      "seaside",
+      "tutorial"
+    ],
+    "source": "assets/live/guide-publication-fields.png",
+    "provenance": "resources/technical-book/operation-callouts-2026-10-25.json",
+    "assets": [
+      {
+        "source": "assets/live/guide-publication-fields.png",
+        "path": ":/book/assets/live/guide-publication-fields.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-35",
+    "kind": "image",
+    "name": "guide-publish-capture",
+    "category": "XRift",
+    "description": "XRift入門書の実画面・公式素材・QR。表紙はAI生成イラスト",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "海辺",
+      "image",
+      "screenshot",
+      "seaside",
+      "tutorial"
+    ],
+    "source": "assets/live/guide-publish-capture.png",
+    "provenance": "resources/technical-book/operation-callouts-2026-10-25.json",
+    "assets": [
+      {
+        "source": "assets/live/guide-publish-capture.png",
+        "path": ":/book/assets/live/guide-publish-capture.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-36",
+    "kind": "image",
+    "name": "guide-publish-key",
+    "category": "XRift",
+    "description": "XRift入門書の実画面・公式素材・QR。表紙はAI生成イラスト",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "海辺",
+      "image",
+      "screenshot",
+      "seaside",
+      "tutorial"
+    ],
+    "source": "assets/live/guide-publish-key.png",
+    "provenance": "resources/technical-book/operation-callouts-2026-10-25.json",
+    "assets": [
+      {
+        "source": "assets/live/guide-publish-key.png",
+        "path": ":/book/assets/live/guide-publish-key.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-37",
+    "kind": "image",
+    "name": "guide-publish-open",
+    "category": "XRift",
+    "description": "XRift入門書の実画面・公式素材・QR。表紙はAI生成イラスト",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "海辺",
+      "image",
+      "screenshot",
+      "seaside",
+      "tutorial"
+    ],
+    "source": "assets/live/guide-publish-open.png",
+    "provenance": "resources/technical-book/operation-callouts-2026-10-25.json",
+    "assets": [
+      {
+        "source": "assets/live/guide-publish-open.png",
+        "path": ":/book/assets/live/guide-publish-open.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-38",
+    "kind": "image",
+    "name": "guide-publish-send",
+    "category": "XRift",
+    "description": "XRift入門書の実画面・公式素材・QR。表紙はAI生成イラスト",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "海辺",
+      "image",
+      "screenshot",
+      "seaside",
+      "tutorial"
+    ],
+    "source": "assets/live/guide-publish-send.png",
+    "provenance": "resources/technical-book/operation-callouts-2026-10-25.json",
+    "assets": [
+      {
+        "source": "assets/live/guide-publish-send.png",
+        "path": ":/book/assets/live/guide-publish-send.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-39",
+    "kind": "image",
+    "name": "guide-review-approved",
+    "category": "XRift",
+    "description": "XRift入門書の実画面・公式素材・QR。表紙はAI生成イラスト",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "海辺",
+      "image",
+      "screenshot",
+      "seaside",
+      "tutorial"
+    ],
+    "source": "assets/live/guide-review-approved.png",
+    "provenance": "resources/technical-book/operation-callouts-2026-10-25.json",
+    "assets": [
+      {
+        "source": "assets/live/guide-review-approved.png",
+        "path": ":/book/assets/live/guide-review-approved.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-40",
+    "kind": "image",
+    "name": "guide-review-current",
+    "category": "XRift",
+    "description": "XRift入門書の実画面・公式素材・QR。表紙はAI生成イラスト",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "海辺",
+      "image",
+      "screenshot",
+      "seaside",
+      "tutorial"
+    ],
+    "source": "assets/live/guide-review-current.png",
+    "provenance": "resources/technical-book/operation-callouts-2026-10-25.json",
+    "assets": [
+      {
+        "source": "assets/live/guide-review-current.png",
+        "path": ":/book/assets/live/guide-review-current.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-41",
+    "kind": "image",
+    "name": "guide-review-tab",
+    "category": "XRift",
+    "description": "XRift入門書の実画面・公式素材・QR。表紙はAI生成イラスト",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "海辺",
+      "image",
+      "screenshot",
+      "seaside",
+      "tutorial"
+    ],
+    "source": "assets/live/guide-review-tab.png",
+    "provenance": "resources/technical-book/operation-callouts-2026-10-25.json",
+    "assets": [
+      {
+        "source": "assets/live/guide-review-tab.png",
+        "path": ":/book/assets/live/guide-review-tab.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-42",
+    "kind": "image",
+    "name": "guide-same-instance",
+    "category": "XRift",
+    "description": "XRift入門書の実画面・公式素材・QR。表紙はAI生成イラスト",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "海辺",
+      "image",
+      "screenshot",
+      "seaside",
+      "tutorial"
+    ],
+    "source": "assets/live/guide-same-instance.png",
+    "provenance": "resources/technical-book/operation-callouts-2026-10-25.json",
+    "assets": [
+      {
+        "source": "assets/live/guide-same-instance.png",
+        "path": ":/book/assets/live/guide-same-instance.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-43",
+    "kind": "image",
+    "name": "guide-scene-settings-button",
+    "category": "XRift",
+    "description": "XRift入門書の実画面・公式素材・QR。表紙はAI生成イラスト",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "海辺",
+      "image",
+      "screenshot",
+      "seaside",
+      "tutorial"
+    ],
+    "source": "assets/live/guide-scene-settings-button.png",
+    "provenance": "resources/technical-book/operation-callouts-2026-10-25.json",
+    "assets": [
+      {
+        "source": "assets/live/guide-scene-settings-button.png",
+        "path": ":/book/assets/live/guide-scene-settings-button.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-44",
+    "kind": "image",
+    "name": "guide-sky-apply",
+    "category": "XRift",
+    "description": "XRift入門書の実画面・公式素材・QR。表紙はAI生成イラスト",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "海辺",
+      "image",
+      "screenshot",
+      "seaside",
+      "tutorial"
+    ],
+    "source": "assets/live/guide-sky-apply.png",
+    "provenance": "resources/technical-book/operation-callouts-2026-10-25.json",
+    "assets": [
+      {
+        "source": "assets/live/guide-sky-apply.png",
+        "path": ":/book/assets/live/guide-sky-apply.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-45",
+    "kind": "image",
+    "name": "guide-sky-check",
+    "category": "XRift",
+    "description": "XRift入門書の実画面・公式素材・QR。表紙はAI生成イラスト",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "海辺",
+      "image",
+      "screenshot",
+      "seaside",
+      "tutorial"
+    ],
+    "source": "assets/live/guide-sky-check.png",
+    "provenance": "resources/technical-book/operation-callouts-2026-10-25.json",
+    "assets": [
+      {
+        "source": "assets/live/guide-sky-check.png",
+        "path": ":/book/assets/live/guide-sky-check.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-46",
+    "kind": "image",
+    "name": "guide-sky-choice",
+    "category": "XRift",
+    "description": "XRift入門書の実画面・公式素材・QR。表紙はAI生成イラスト",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "海辺",
+      "image",
+      "screenshot",
+      "seaside",
+      "tutorial"
+    ],
+    "source": "assets/live/guide-sky-choice.png",
+    "provenance": "resources/technical-book/operation-callouts-2026-10-25.json",
+    "assets": [
+      {
+        "source": "assets/live/guide-sky-choice.png",
+        "path": ":/book/assets/live/guide-sky-choice.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-47",
+    "kind": "image",
+    "name": "guide-sphere-menu",
+    "category": "XRift",
+    "description": "XRift入門書の実画面・公式素材・QR。表紙はAI生成イラスト",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "海辺",
+      "image",
+      "screenshot",
+      "seaside",
+      "tutorial"
+    ],
+    "source": "assets/live/guide-sphere-menu.png",
+    "provenance": "resources/technical-book/operation-callouts-2026-10-25.json",
+    "assets": [
+      {
+        "source": "assets/live/guide-sphere-menu.png",
+        "path": ":/book/assets/live/guide-sphere-menu.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-48",
+    "kind": "image",
+    "name": "guide-sphere-position",
+    "category": "XRift",
+    "description": "XRift入門書の実画面・公式素材・QR。表紙はAI生成イラスト",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "海辺",
+      "image",
+      "screenshot",
+      "seaside",
+      "tutorial"
+    ],
+    "source": "assets/live/guide-sphere-position.png",
+    "provenance": "resources/technical-book/operation-callouts-2026-10-25.json",
+    "assets": [
+      {
+        "source": "assets/live/guide-sphere-position.png",
+        "path": ":/book/assets/live/guide-sphere-position.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-49",
+    "kind": "image",
+    "name": "guide-stop-button",
+    "category": "XRift",
+    "description": "XRift入門書の実画面・公式素材・QR。表紙はAI生成イラスト",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "海辺",
+      "image",
+      "screenshot",
+      "seaside",
+      "tutorial"
+    ],
+    "source": "assets/live/guide-stop-button.png",
+    "provenance": "resources/technical-book/operation-callouts-2026-10-25.json",
+    "assets": [
+      {
+        "source": "assets/live/guide-stop-button.png",
+        "path": ":/book/assets/live/guide-stop-button.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-50",
+    "kind": "image",
+    "name": "guide-terrain-collider",
+    "category": "XRift",
+    "description": "XRift入門書の実画面・公式素材・QR。表紙はAI生成イラスト",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "海辺",
+      "image",
+      "screenshot",
+      "seaside",
+      "tutorial"
+    ],
+    "source": "assets/live/guide-terrain-collider.png",
+    "provenance": "resources/technical-book/operation-callouts-2026-10-25.json",
+    "assets": [
+      {
+        "source": "assets/live/guide-terrain-collider.png",
+        "path": ":/book/assets/live/guide-terrain-collider.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-51",
+    "kind": "image",
+    "name": "guide-terrain-surface",
+    "category": "XRift",
+    "description": "XRift入門書の実画面・公式素材・QR。表紙はAI生成イラスト",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "海辺",
+      "image",
+      "screenshot",
+      "seaside",
+      "tutorial"
+    ],
+    "source": "assets/live/guide-terrain-surface.png",
+    "provenance": "resources/technical-book/operation-callouts-2026-10-25.json",
+    "assets": [
+      {
+        "source": "assets/live/guide-terrain-surface.png",
+        "path": ":/book/assets/live/guide-terrain-surface.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-52",
+    "kind": "image",
+    "name": "guide-water-choice",
+    "category": "XRift",
+    "description": "XRift入門書の実画面・公式素材・QR。表紙はAI生成イラスト",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "海辺",
+      "image",
+      "screenshot",
+      "seaside",
+      "tutorial"
+    ],
+    "source": "assets/live/guide-water-choice.png",
+    "provenance": "resources/technical-book/operation-callouts-2026-10-25.json",
+    "assets": [
+      {
+        "source": "assets/live/guide-water-choice.png",
+        "path": ":/book/assets/live/guide-water-choice.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-53",
+    "kind": "image",
+    "name": "guide-water-collision",
+    "category": "XRift",
+    "description": "XRift入門書の実画面・公式素材・QR。表紙はAI生成イラスト",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "海辺",
+      "image",
+      "screenshot",
+      "seaside",
+      "tutorial"
+    ],
+    "source": "assets/live/guide-water-collision.png",
+    "provenance": "resources/technical-book/operation-callouts-2026-10-25.json",
+    "assets": [
+      {
+        "source": "assets/live/guide-water-collision.png",
+        "path": ":/book/assets/live/guide-water-collision.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-54",
+    "kind": "image",
+    "name": "guide-water-material",
+    "category": "XRift",
+    "description": "XRift入門書の実画面・公式素材・QR。表紙はAI生成イラスト",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "海辺",
+      "image",
+      "screenshot",
+      "seaside",
+      "tutorial"
+    ],
+    "source": "assets/live/guide-water-material.png",
+    "provenance": "resources/technical-book/operation-callouts-2026-10-25.json",
+    "assets": [
+      {
+        "source": "assets/live/guide-water-material.png",
+        "path": ":/book/assets/live/guide-water-material.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-55",
+    "kind": "image",
+    "name": "guide-water-transform",
+    "category": "XRift",
+    "description": "XRift入門書の実画面・公式素材・QR。表紙はAI生成イラスト",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "海辺",
+      "image",
+      "screenshot",
+      "seaside",
+      "tutorial"
+    ],
+    "source": "assets/live/guide-water-transform.png",
+    "provenance": "resources/technical-book/operation-callouts-2026-10-25.json",
+    "assets": [
+      {
+        "source": "assets/live/guide-water-transform.png",
+        "path": ":/book/assets/live/guide-water-transform.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-56",
+    "kind": "image",
+    "name": "guide-world-listing",
+    "category": "XRift",
+    "description": "XRift入門書の実画面・公式素材・QR。表紙はAI生成イラスト",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "海辺",
+      "image",
+      "screenshot",
+      "seaside",
+      "tutorial"
+    ],
+    "source": "assets/live/guide-world-listing.png",
+    "provenance": "resources/technical-book/operation-callouts-2026-10-25.json",
+    "assets": [
+      {
+        "source": "assets/live/guide-world-listing.png",
+        "path": ":/book/assets/live/guide-world-listing.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-57",
+    "kind": "image",
+    "name": "guide-world-settings-tab",
+    "category": "XRift",
+    "description": "XRift入門書の実画面・公式素材・QR。表紙はAI生成イラスト",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "海辺",
+      "image",
+      "screenshot",
+      "seaside",
+      "tutorial"
+    ],
+    "source": "assets/live/guide-world-settings-tab.png",
+    "provenance": "resources/technical-book/operation-callouts-2026-10-25.json",
+    "assets": [
+      {
+        "source": "assets/live/guide-world-settings-tab.png",
+        "path": ":/book/assets/live/guide-world-settings-tab.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-58",
+    "kind": "image",
+    "name": "rabbit-store-add",
+    "category": "XRift",
+    "description": "XRift入門書の実画面・公式素材・QR。表紙はAI生成イラスト",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "海辺",
+      "image",
+      "screenshot",
+      "seaside",
+      "tutorial"
+    ],
+    "source": "assets/live/rabbit-store-add.png",
+    "provenance": "resources/technical-book/rabbit-store-capture-2026-10-25.json",
+    "assets": [
+      {
+        "source": "assets/live/rabbit-store-add.png",
+        "path": ":/book/assets/live/rabbit-store-add.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-59",
+    "kind": "image",
+    "name": "rabbit-store-card",
+    "category": "XRift",
+    "description": "XRift入門書の実画面・公式素材・QR。表紙はAI生成イラスト",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "海辺",
+      "image",
+      "screenshot",
+      "seaside",
+      "tutorial"
+    ],
+    "source": "assets/live/rabbit-store-card.png",
+    "provenance": "resources/technical-book/rabbit-store-capture-2026-10-25.json",
+    "assets": [
+      {
+        "source": "assets/live/rabbit-store-card.png",
+        "path": ":/book/assets/live/rabbit-store-card.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-60",
+    "kind": "image",
+    "name": "rabbit-store-color-field",
+    "category": "XRift",
+    "description": "XRift入門書の実画面・公式素材・QR。表紙はAI生成イラスト",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "海辺",
+      "image",
+      "screenshot",
+      "seaside",
+      "tutorial"
+    ],
+    "source": "assets/live/rabbit-store-color-field.png",
+    "provenance": "resources/technical-book/rabbit-store-capture-2026-10-25.json",
+    "assets": [
+      {
+        "source": "assets/live/rabbit-store-color-field.png",
+        "path": ":/book/assets/live/rabbit-store-color-field.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-61",
+    "kind": "image",
+    "name": "rabbit-store-material",
+    "category": "XRift",
+    "description": "XRift入門書の実画面・公式素材・QR。表紙はAI生成イラスト",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "海辺",
+      "image",
+      "screenshot",
+      "seaside",
+      "tutorial"
+    ],
+    "source": "assets/live/rabbit-store-material.png",
+    "provenance": "resources/technical-book/rabbit-store-capture-2026-10-25.json",
+    "assets": [
+      {
+        "source": "assets/live/rabbit-store-material.png",
+        "path": ":/book/assets/live/rabbit-store-material.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-62",
+    "kind": "image",
+    "name": "rabbit-store-pink-box",
+    "category": "XRift",
+    "description": "XRift入門書の実画面・公式素材・QR。表紙はAI生成イラスト",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "海辺",
+      "image",
+      "screenshot",
+      "seaside",
+      "tutorial"
+    ],
+    "source": "assets/live/rabbit-store-pink-box.png",
+    "provenance": "resources/technical-book/rabbit-store-capture-2026-10-25.json",
+    "assets": [
+      {
+        "source": "assets/live/rabbit-store-pink-box.png",
+        "path": ":/book/assets/live/rabbit-store-pink-box.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-63",
+    "kind": "image",
+    "name": "rabbit-store-provider",
+    "category": "XRift",
+    "description": "XRift入門書の実画面・公式素材・QR。表紙はAI生成イラスト",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "海辺",
+      "image",
+      "screenshot",
+      "seaside",
+      "tutorial"
+    ],
+    "source": "assets/live/rabbit-store-provider.png",
+    "provenance": "resources/technical-book/rabbit-store-capture-2026-10-25.json",
+    "assets": [
+      {
+        "source": "assets/live/rabbit-store-provider.png",
+        "path": ":/book/assets/live/rabbit-store-provider.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-64",
+    "kind": "image",
+    "name": "rabbit-store-result",
+    "category": "XRift",
+    "description": "XRift入門書の実画面・公式素材・QR。表紙はAI生成イラスト",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "海辺",
+      "image",
+      "screenshot",
+      "seaside",
+      "tutorial"
+    ],
+    "source": "assets/live/rabbit-store-result.png",
+    "provenance": "resources/technical-book/rabbit-store-capture-2026-10-25.json",
+    "assets": [
+      {
+        "source": "assets/live/rabbit-store-result.png",
+        "path": ":/book/assets/live/rabbit-store-result.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-65",
+    "kind": "image",
+    "name": "rabbit-store-transform",
+    "category": "XRift",
+    "description": "XRift入門書の実画面・公式素材・QR。表紙はAI生成イラスト",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "海辺",
+      "image",
+      "screenshot",
+      "seaside",
+      "tutorial"
+    ],
+    "source": "assets/live/rabbit-store-transform.png",
+    "provenance": "resources/technical-book/rabbit-store-capture-2026-10-25.json",
+    "assets": [
+      {
+        "source": "assets/live/rabbit-store-transform.png",
+        "path": ":/book/assets/live/rabbit-store-transform.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-66",
+    "kind": "image",
+    "name": "xrift-intro",
+    "category": "XRift",
+    "description": "XRift入門書の実画面・公式素材・QR。表紙はAI生成イラスト",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "海辺",
+      "image",
+      "screenshot",
+      "seaside",
+      "tutorial"
+    ],
+    "source": "assets/live/xrift-intro.jpg",
+    "provenance": "resources/technical-book/live-capture-provenance.json",
+    "assets": [
+      {
+        "source": "assets/live/xrift-intro.jpg",
+        "path": ":/book/assets/live/xrift-intro.jpg"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-67",
+    "kind": "image",
+    "name": "seaside-cover-art-v2",
+    "category": "XRift",
+    "description": "XRift入門書の実画面・公式素材・QR。表紙はAI生成イラスト",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "海辺",
+      "image",
+      "screenshot",
+      "seaside",
+      "tutorial"
+    ],
+    "source": "assets/seaside-cover-art-v2.png",
+    "provenance": "resources/technical-book/cover-prompt-v2.txt",
+    "assets": [
+      {
+        "source": "assets/seaside-cover-art-v2.png",
+        "path": ":/book/assets/seaside-cover-art-v2.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-68",
+    "kind": "image",
+    "name": "xrift-studio-official-icon",
+    "category": "XRift",
+    "description": "XRift入門書の実画面・公式素材・QR。表紙はAI生成イラスト",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "海辺",
+      "image",
+      "screenshot",
+      "seaside",
+      "tutorial"
+    ],
+    "source": "assets/xrift-studio-official-icon.png",
+    "provenance": "resources/technical-book/seaside-provenance.json",
+    "assets": [
+      {
+        "source": "assets/xrift-studio-official-icon.png",
+        "path": ":/book/assets/xrift-studio-official-icon.png"
+      }
+    ]
+  }
+]

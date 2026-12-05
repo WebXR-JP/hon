@@ -1,0 +1,47 @@
+{
+  "id": "screen-focus-frame",
+  "name": "スクリーンショットの注目枠",
+  "category": "教材記号",
+  "description": "画像の上に重ねて、操作する範囲を示す",
+  "tags": [
+    "囲み",
+    "画面",
+    "注目",
+    "focus",
+    "annotation"
+  ],
+  "frames": [
+    {
+      "id": "replace-at-load",
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "width": 82,
+      "height": 46,
+      "text": "",
+      "fontFamily": "@sans",
+      "fontSize": 4,
+      "lineHeight": 1.55,
+      "color": "#11213a",
+      "borderColor": "#e35945",
+      "borderWidth": 0.8,
+      "borderRadius": 1
+    },
+    {
+      "id": "replace-at-load",
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "width": 10,
+      "height": 10,
+      "text": "1",
+      "fontFamily": "@sans",
+      "fontSize": 12,
+      "lineHeight": 1.55,
+      "color": "#ffffff",
+      "background": "#e35945",
+      "bold": true,
+      "align": "center"
+    }
+  ]
+}

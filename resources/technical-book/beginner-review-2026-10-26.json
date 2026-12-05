@@ -1,0 +1,787 @@
+{
+  "reviewedOn": "2026-10-26",
+  "method": "Actual blank registration forms and a fresh browser project built only from the Studio asset store. Native HON goals, completion checks and red callouts.",
+  "images": [
+    {
+      "source": "assets/live/beginner-register-tab.png",
+      "original": "resources/assets/xrift-studio/beginner-review/account-login.png",
+      "originalSha256": "4447260f69ee100f9c57d5adc22303cbe0874f16e799056c0edd113b9053c4cc",
+      "sha256": "d32fccf1b8476fae909162bddc2888c19916e1826bd85ecddebd948b892e8870",
+      "cropPixels": [
+        1179,
+        469,
+        1470,
+        595
+      ],
+      "targets": [
+        [
+          [
+            800,
+            326.796875,
+            166,
+            56
+          ],
+          "register"
+        ]
+      ]
+    },
+    {
+      "source": "assets/live/beginner-register-fields.png",
+      "original": "resources/assets/xrift-studio/beginner-review/account-register.png",
+      "originalSha256": "32edf12efb5dbf9325f12af04e3098df1bbc8f00b98275d7686edd92e717bf6f",
+      "sha256": "286cdf9c7840368eb80ca4b0a6f414d949c1a0f0d6a1802c7dec8b29cff40289",
+      "cropPixels": [
+        906,
+        532,
+        1494,
+        966
+      ],
+      "targets": [
+        [
+          [
+            634,
+            384.59375,
+            332,
+            46
+          ],
+          "email"
+        ],
+        [
+          [
+            634,
+            476.203125,
+            332,
+            46
+          ],
+          "password"
+        ],
+        [
+          [
+            634,
+            567.8125,
+            332,
+            46
+          ],
+          "display"
+        ]
+      ]
+    },
+    {
+      "source": "assets/live/beginner-register-submit.png",
+      "original": "resources/assets/xrift-studio/beginner-review/account-register.png",
+      "originalSha256": "32edf12efb5dbf9325f12af04e3098df1bbc8f00b98275d7686edd92e717bf6f",
+      "sha256": "98ac857d9da286ae45a7a647e87eef954a2b12bee30f39c34dbfe527cea27361",
+      "cropPixels": [
+        930,
+        1002,
+        1470,
+        1122
+      ],
+      "targets": [
+        [
+          [
+            634,
+            681.8125,
+            332,
+            52
+          ],
+          "submit"
+        ]
+      ]
+    },
+    {
+      "source": "assets/live/beginner-login-fields.png",
+      "original": "resources/assets/xrift-studio/beginner-review/account-login.png",
+      "originalSha256": "4447260f69ee100f9c57d5adc22303cbe0874f16e799056c0edd113b9053c4cc",
+      "sha256": "c1ddffcd8558aed12cc5d0e31960f94678f3fdf5dc773876a6874b12b1a57258",
+      "cropPixels": [
+        906,
+        610,
+        1494,
+        906
+      ],
+      "targets": [
+        [
+          [
+            634,
+            436.40625,
+            332,
+            46
+          ],
+          "email"
+        ],
+        [
+          [
+            634,
+            528.015625,
+            332,
+            46
+          ],
+          "password"
+        ]
+      ]
+    },
+    {
+      "source": "assets/live/beginner-set-category.png",
+      "original": "resources/assets/xrift-studio/beginner-review/fresh-bench-store.png",
+      "originalSha256": "0490d22e9c99d43f1107f5207344d4ebb89b3378442a4b59c04c49e2d8884c92",
+      "sha256": "79c37caf539a0c09d8e0fafcd6165332b54dd316e82b55ee3d3d37a927ac2ff8",
+      "cropPixels": [
+        214,
+        846,
+        519,
+        977
+      ],
+      "targets": [
+        [
+          [
+            149,
+            570,
+            191,
+            75.5
+          ],
+          "category"
+        ]
+      ]
+    },
+    {
+      "source": "assets/live/beginner-bench-store.png",
+      "original": "resources/assets/xrift-studio/beginner-review/fresh-bench-store.png",
+      "originalSha256": "0490d22e9c99d43f1107f5207344d4ebb89b3378442a4b59c04c49e2d8884c92",
+      "sha256": "54075a90bda83428758961fb652e8cb7110da1c059f090a19a6b4a6c92af2690",
+      "cropPixels": [
+        534,
+        438,
+        879,
+        507
+      ],
+      "targets": [
+        [
+          [
+            361,
+            297,
+            220,
+            36
+          ],
+          "ベンチを検索"
+        ]
+      ]
+    },
+    {
+      "source": "assets/live/beginner-bench-add.png",
+      "original": "resources/assets/xrift-studio/beginner-review/fresh-bench-store.png",
+      "originalSha256": "0490d22e9c99d43f1107f5207344d4ebb89b3378442a4b59c04c49e2d8884c92",
+      "sha256": "51c2088f9c3f226efadd20316c2416d155ecae623ef59e1582bafe5596ef451e",
+      "cropPixels": [
+        1538,
+        1178,
+        2180,
+        1256
+      ],
+      "targets": [
+        [
+          [
+            1035,
+            795,
+            408,
+            32
+          ],
+          "add"
+        ]
+      ]
+    },
+    {
+      "source": "assets/live/beginner-tree-choice.png",
+      "original": "resources/assets/xrift-studio/beginner-review/fresh-tree-store.png",
+      "originalSha256": "4e5e662ace637faf4d2e2dd84bd747d640790513359b1176a860bbf99ef362a3",
+      "sha256": "016dc891147f128bebb6b1705f9e8b9954c41da971f8f8e71d3315e9e4487586",
+      "cropPixels": [
+        780,
+        711,
+        1024,
+        935
+      ],
+      "targets": [
+        [
+          [
+            525.25,
+            477.15625,
+            152.25,
+            141.25
+          ],
+          "木のカード"
+        ]
+      ]
+    },
+    {
+      "source": "assets/live/beginner-tree-add.png",
+      "original": "resources/assets/xrift-studio/beginner-review/fresh-tree-store.png",
+      "originalSha256": "4e5e662ace637faf4d2e2dd84bd747d640790513359b1176a860bbf99ef362a3",
+      "sha256": "15925b6d72c824b4609b76355c401593b1b0b392af8453056cadbe0071e9ec7b",
+      "cropPixels": [
+        1538,
+        1214,
+        2180,
+        1292
+      ],
+      "targets": [
+        [
+          [
+            1035,
+            819,
+            408,
+            32
+          ],
+          "add"
+        ]
+      ]
+    },
+    {
+      "source": "assets/live/beginner-tree-duplicate.png",
+      "original": "resources/assets/xrift-studio/beginner-review/fresh-tree-duplicate.png",
+      "originalSha256": "d5d015a0f945bc8a9802a68d5abc9ef45705e30f6da02d5ddb9054564f29a8a4",
+      "sha256": "8b7b92884c1f7a05cbbf77f971b186014b2b1d9af68483d69045f350b665be51",
+      "cropPixels": [
+        128,
+        646,
+        518,
+        703
+      ],
+      "targets": [
+        [
+          [
+            92,
+            437.5,
+            246,
+            24
+          ],
+          "duplicate"
+        ]
+      ]
+    },
+    {
+      "source": "assets/live/beginner-bench-transform.png",
+      "original": "resources/assets/xrift-studio/beginner-review/fresh-bench-transform.png",
+      "originalSha256": "c84fb75259d13aa7a6e0cf2aa591dc50598fe500cf4b47772a760adcf5946054",
+      "sha256": "d698638aee3788bb45e9a879db88a4a290ead3305bbf5cfc6818b926ceaf1c14",
+      "cropPixels": [
+        1935,
+        296,
+        2385,
+        534
+      ],
+      "targets": [
+        [
+          [
+            1364,
+            209,
+            67,
+            28
+          ],
+          "x"
+        ],
+        [
+          [
+            1437,
+            209,
+            67,
+            28
+          ],
+          "y"
+        ],
+        [
+          [
+            1510,
+            209,
+            67,
+            28
+          ],
+          "z"
+        ],
+        [
+          [
+            1437,
+            245,
+            67,
+            28
+          ],
+          "rotation"
+        ],
+        [
+          [
+            1364,
+            281,
+            67,
+            28
+          ],
+          "scale"
+        ]
+      ]
+    },
+    {
+      "source": "assets/live/beginner-terrain-brush.png",
+      "original": "resources/assets/xrift-studio/beginner-review/fresh-terrain-brush.png",
+      "originalSha256": "9d05621418a4368768545f36ba81d7ade793c2593b3aa7ece1a743342b2ce786",
+      "sha256": "4eb5f035705c8407b5b7f52a65cb022e4817fa9e127b42457422c097a3283b01",
+      "cropPixels": [
+        1935,
+        892,
+        2385,
+        1136
+      ],
+      "targets": [
+        [
+          [
+            1457,
+            610,
+            120,
+            32
+          ],
+          "radius"
+        ],
+        [
+          [
+            1457,
+            650,
+            120,
+            32
+          ],
+          "strength"
+        ],
+        [
+          [
+            1457,
+            690,
+            120,
+            32
+          ],
+          "height"
+        ],
+        [
+          [
+            1457,
+            734,
+            120,
+            8
+          ],
+          "softness"
+        ]
+      ]
+    },
+    {
+      "source": "assets/live/beginner-terrain-apply.png",
+      "original": "resources/assets/xrift-studio/beginner-review/fresh-terrain-brush.png",
+      "originalSha256": "9d05621418a4368768545f36ba81d7ade793c2593b3aa7ece1a743342b2ce786",
+      "sha256": "2475e78dbc5d57b30678eba95f748b6f19c34d00323a52ff79279ffd32bebb23",
+      "cropPixels": [
+        1958,
+        1163,
+        2364,
+        1355
+      ],
+      "targets": [
+        [
+          [
+            1448,
+            783.5,
+            120,
+            32
+          ],
+          "x"
+        ],
+        [
+          [
+            1448,
+            823.5,
+            120,
+            32
+          ],
+          "z"
+        ],
+        [
+          [
+            1313,
+            863.5,
+            255,
+            32
+          ],
+          "apply"
+        ]
+      ]
+    },
+    {
+      "source": "assets/live/beginner-spawn.png",
+      "original": "resources/assets/xrift-studio/beginner-review/fresh-spawn.png",
+      "originalSha256": "9a6a29ef4b11ac4e2bf172ce9bff3b95b6939c2613784a22e314eb296a4589c1",
+      "sha256": "fb24bbdf874ceaad1802029b3ca81b75433f284490826ae978b1389a7f7294ae",
+      "cropPixels": [
+        1935,
+        296,
+        2385,
+        534
+      ],
+      "targets": [
+        [
+          [
+            1364,
+            209,
+            67,
+            28
+          ],
+          "x"
+        ],
+        [
+          [
+            1437,
+            209,
+            67,
+            28
+          ],
+          "y"
+        ],
+        [
+          [
+            1510,
+            209,
+            67,
+            28
+          ],
+          "z"
+        ],
+        [
+          [
+            1437,
+            245,
+            67,
+            28
+          ],
+          "rotation"
+        ]
+      ]
+    },
+    {
+      "source": "assets/live/beginner-walk-view.png",
+      "original": "resources/assets/xrift-studio/beginner-review/fresh-play-start.png",
+      "originalSha256": "49e7d5a2bbb3f09633c8a7230d3c618a401d6bfdef6982201e1231d3a2d5a64b",
+      "sha256": "44fa5f1efd4433b09d231a49e4e92d2b130f0fed1b3700f071d9b6e07ede7a17",
+      "cropPixels": [
+        285,
+        300,
+        1905,
+        1260
+      ],
+      "targets": []
+    },
+    {
+      "source": "assets/live/beginner-reference.png",
+      "original": "resources/assets/xrift-studio/beginner-review/fresh-reference.png",
+      "originalSha256": "010340cc9215eea2a6a727310156e27b9960c5dcb2da3b679a081b810872a0c8",
+      "sha256": "7826e1d3fe412b599b2fe6c24d0f9f3a0b13d7ed1e0349b3deb78a09bbf98c02",
+      "cropPixels": [
+        278,
+        285,
+        1912,
+        1178
+      ],
+      "targets": [
+        [
+          [
+            650,
+            540,
+            160,
+            25
+          ],
+          "ベンチの脚"
+        ],
+        [
+          [
+            255,
+            565,
+            75,
+            31
+          ],
+          "左の木の根"
+        ],
+        [
+          [
+            1140,
+            565,
+            65,
+            31
+          ],
+          "右の木の根"
+        ]
+      ]
+    }
+  ],
+  "callouts": [
+    {
+      "pageKey": "account-prepare",
+      "frameId": "beginner-photo-account-prepare-1-0",
+      "calloutId": "beginner-box-account-prepare-1-0-0",
+      "label": "register"
+    },
+    {
+      "pageKey": "account-prepare",
+      "frameId": "beginner-photo-account-prepare-2-0",
+      "calloutId": "beginner-box-account-prepare-2-0-0",
+      "label": "email"
+    },
+    {
+      "pageKey": "account-prepare",
+      "frameId": "beginner-photo-account-prepare-2-0",
+      "calloutId": "beginner-box-account-prepare-2-0-1",
+      "label": "password"
+    },
+    {
+      "pageKey": "account-prepare",
+      "frameId": "beginner-photo-account-prepare-2-0",
+      "calloutId": "beginner-box-account-prepare-2-0-2",
+      "label": "display"
+    },
+    {
+      "pageKey": "account-prepare",
+      "frameId": "beginner-photo-account-prepare-3-0",
+      "calloutId": "beginner-box-account-prepare-3-0-0",
+      "label": "submit"
+    },
+    {
+      "pageKey": "account-prepare",
+      "frameId": "beginner-photo-account-prepare-4-0",
+      "calloutId": "beginner-box-account-prepare-4-0-0",
+      "label": "email"
+    },
+    {
+      "pageKey": "account-prepare",
+      "frameId": "beginner-photo-account-prepare-4-0",
+      "calloutId": "beginner-box-account-prepare-4-0-1",
+      "label": "password"
+    },
+    {
+      "pageKey": "import-assets",
+      "frameId": "beginner-photo-import-assets-1-0",
+      "calloutId": "beginner-box-import-assets-1-0-0",
+      "label": "category"
+    },
+    {
+      "pageKey": "import-assets",
+      "frameId": "beginner-photo-import-assets-1-1",
+      "calloutId": "beginner-box-import-assets-1-1-0",
+      "label": "ベンチを検索"
+    },
+    {
+      "pageKey": "import-assets",
+      "frameId": "beginner-photo-import-assets-1-2",
+      "calloutId": "beginner-box-import-assets-1-2-0",
+      "label": "add"
+    },
+    {
+      "pageKey": "import-assets",
+      "frameId": "beginner-photo-import-assets-2-0",
+      "calloutId": "beginner-box-import-assets-2-0-0",
+      "label": "木のカード"
+    },
+    {
+      "pageKey": "import-assets",
+      "frameId": "beginner-photo-import-assets-2-1",
+      "calloutId": "beginner-box-import-assets-2-1-0",
+      "label": "add"
+    },
+    {
+      "pageKey": "import-assets",
+      "frameId": "beginner-photo-import-assets-3-0",
+      "calloutId": "beginner-box-import-assets-3-0-0",
+      "label": "duplicate"
+    },
+    {
+      "pageKey": "import-assets",
+      "frameId": "beginner-photo-import-assets-4-0",
+      "calloutId": "beginner-box-import-assets-4-0-0",
+      "label": "x"
+    },
+    {
+      "pageKey": "import-assets",
+      "frameId": "beginner-photo-import-assets-4-0",
+      "calloutId": "beginner-box-import-assets-4-0-1",
+      "label": "y"
+    },
+    {
+      "pageKey": "import-assets",
+      "frameId": "beginner-photo-import-assets-4-0",
+      "calloutId": "beginner-box-import-assets-4-0-2",
+      "label": "z"
+    },
+    {
+      "pageKey": "import-assets",
+      "frameId": "beginner-photo-import-assets-4-0",
+      "calloutId": "beginner-box-import-assets-4-0-3",
+      "label": "rotation"
+    },
+    {
+      "pageKey": "import-assets",
+      "frameId": "beginner-photo-import-assets-4-0",
+      "calloutId": "beginner-box-import-assets-4-0-4",
+      "label": "scale"
+    },
+    {
+      "pageKey": "park-light",
+      "frameId": "beginner-photo-park-light-4-0",
+      "calloutId": "beginner-box-park-light-4-0-0",
+      "label": "radius"
+    },
+    {
+      "pageKey": "park-light",
+      "frameId": "beginner-photo-park-light-4-0",
+      "calloutId": "beginner-box-park-light-4-0-1",
+      "label": "strength"
+    },
+    {
+      "pageKey": "park-light",
+      "frameId": "beginner-photo-park-light-4-0",
+      "calloutId": "beginner-box-park-light-4-0-2",
+      "label": "height"
+    },
+    {
+      "pageKey": "park-light",
+      "frameId": "beginner-photo-park-light-4-0",
+      "calloutId": "beginner-box-park-light-4-0-3",
+      "label": "softness"
+    },
+    {
+      "pageKey": "park-light",
+      "frameId": "beginner-photo-park-light-4-1",
+      "calloutId": "beginner-box-park-light-4-1-0",
+      "label": "x"
+    },
+    {
+      "pageKey": "park-light",
+      "frameId": "beginner-photo-park-light-4-1",
+      "calloutId": "beginner-box-park-light-4-1-1",
+      "label": "z"
+    },
+    {
+      "pageKey": "park-light",
+      "frameId": "beginner-photo-park-light-4-1",
+      "calloutId": "beginner-box-park-light-4-1-2",
+      "label": "apply"
+    },
+    {
+      "pageKey": "collider-spawn",
+      "frameId": "beginner-photo-collider-spawn-2-0",
+      "calloutId": "beginner-box-collider-spawn-2-0-0",
+      "label": "x"
+    },
+    {
+      "pageKey": "collider-spawn",
+      "frameId": "beginner-photo-collider-spawn-2-0",
+      "calloutId": "beginner-box-collider-spawn-2-0-1",
+      "label": "y"
+    },
+    {
+      "pageKey": "collider-spawn",
+      "frameId": "beginner-photo-collider-spawn-2-0",
+      "calloutId": "beginner-box-collider-spawn-2-0-2",
+      "label": "z"
+    },
+    {
+      "pageKey": "collider-spawn",
+      "frameId": "beginner-photo-collider-spawn-2-0",
+      "calloutId": "beginner-box-collider-spawn-2-0-3",
+      "label": "rotation"
+    },
+    {
+      "pageKey": "park-placement",
+      "frameId": "learn-00505",
+      "calloutId": "beginner-box-park-placement-0-0-0",
+      "label": "ベンチの脚"
+    },
+    {
+      "pageKey": "park-placement",
+      "frameId": "learn-00505",
+      "calloutId": "beginner-box-park-placement-0-0-1",
+      "label": "左の木の根"
+    },
+    {
+      "pageKey": "park-placement",
+      "frameId": "learn-00505",
+      "calloutId": "beginner-box-park-placement-0-0-2",
+      "label": "右の木の根"
+    }
+  ],
+  "goals": {
+    "account-prepare": {
+      "goal": "XRiftに登録し、自分のアカウントで設定画面を開く。",
+      "completion": "確認：登録したアカウントでログインし、設定画面を開ける。"
+    },
+    "new-project": {
+      "goal": "新しいワールドを作り、保存された編集画面を開く。",
+      "completion": "確認：床・立方体・ライト・開始位置があり、「保存済み」になっている。"
+    },
+    "editor-layout": {
+      "goal": "四つの領域を使い、対象を選んで設定欄を見つける。",
+      "completion": "確認：Boxを選ぶと、右側に位置・回転・大きさの欄が表示される。"
+    },
+    "material-color": {
+      "goal": "Boxをピンク色に変え、うさぎの画像を平面に貼ってみよう。",
+      "completion": "確認：Boxがピンク色になり、看板のうさぎの背景が透けて見える。"
+    },
+    "add-sphere": {
+      "goal": "球体を加え、位置・大きさ・回転・複製を試してみよう。",
+      "completion": "確認：図形を動かせる。練習後はPlane・Light・SpawnPointだけ残す。"
+    },
+    "park-light": {
+      "goal": "雲のある空と島を作り、高さ4の平らな場所を用意する。",
+      "completion": "確認：空と島が表示され、中心X:0 / Z:20の周りが平らになっている。"
+    },
+    "park-plan": {
+      "goal": "島の周りに青い海を作り、ライトで明るさを整える。",
+      "completion": "確認：陸地が海面より上にあり、地面と海の色が区別できる。"
+    },
+    "import-assets": {
+      "goal": "Studioのストアからベンチ1台と木2本を配置してみよう。",
+      "completion": "確認：ベンチ1台と木2本があり、位置や大きさは親の行で変えられる。"
+    },
+    "park-placement": {
+      "goal": "ベンチと木を地面に接地させ、中央の通路を空ける。",
+      "completion": "確認：脚と根が地面に接し、開始位置からベンチへの道が空いている。"
+    },
+    "collider-spawn": {
+      "goal": "開始位置からベンチまで、地面の上を歩いてみよう。",
+      "completion": "確認：地面に埋まらず、ジャンプせずにベンチの前まで歩ける。"
+    },
+    "publish-prepare": {
+      "goal": "作品名と紹介画像を用意し、初めてのワールドを送信する。",
+      "completion": "確認：送信完了の表示が出て、XRiftで自分の作品が見つかる。"
+    },
+    "publish-review": {
+      "goal": "公開された作品に入室し、友達を同じ部屋へ招く。",
+      "completion": "確認：自分と友達が同じ部屋に入り、海辺を歩ける。"
+    }
+  },
+  "accountCreated": false,
+  "apiKeyIssued": false,
+  "publicUploadPerformed": false,
+  "studioUrl": "https://webxr-jp.github.io/xrift-studio/editor.html",
+  "viewport": {
+    "widthCssPixels": 1600,
+    "heightCssPixels": 1100,
+    "deviceScaleFactor": 1.5
+  },
+  "targetUnits": "CSS pixels in the original full viewport",
+  "verification": {
+    "pages": 15,
+    "goals": 12,
+    "completionChecks": 12,
+    "nativeLayoutValid": true,
+    "nativeLayoutWarnings": [],
+    "storeOnlyMaterials": true,
+    "flatGroundHeight": 4,
+    "playerWalkingChecked": true,
+    "publishThumbnailReady": true,
+    "firstUploadTargetChecked": true,
+    "accountRegistrationAndApiKeyIssuancePerformed": false,
+    "publicUploadPerformed": false
+  },
+  "accountPreparationAfter": "collider-spawn",
+  "readingOrder": "Create and play first, then register an XRift account before issuing an API key and publishing."
+}

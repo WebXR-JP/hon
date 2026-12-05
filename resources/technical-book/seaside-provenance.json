@@ -1,0 +1,90 @@
+{
+  "reviewedOn": "2026-10-07",
+  "project": "examples/seaside-rest.xriftstudio",
+  "published": false,
+  "runtimeWalkingVerified": false,
+  "multiplayerVerified": false,
+  "worldUrl": "https://example.com/",
+  "worldUrlStatus": "placeholder; replace URL and QR after publication",
+  "studioUrl": "https://webxr-jp.github.io/xrift-studio/",
+  "upstreamCommit": "141968fdf54eec976f9273fb04e7fa61b7c79749",
+  "assets": [
+    {
+      "source": "assets/seaside-final-wide.png",
+      "origin": "native XRift Studio scene capture",
+      "url": "https://github.com/WebXR-JP/xrift-studio",
+      "sha256": "05a666eff93eddfc186e9d0289e69956fe85608054253ee461c6ac9a17aeeffb",
+      "license": "XRift Studio README: MIT; QR encoding generated locally; screenshot authored for hon"
+    },
+    {
+      "source": "assets/seaside-final-spawn.png",
+      "origin": "native XRift Studio scene capture",
+      "url": "https://github.com/WebXR-JP/xrift-studio",
+      "sha256": "fc894849e739894c18d9690ddea4a07190ed6db72dd9739444502e122cdb4810",
+      "license": "XRift Studio README: MIT; QR encoding generated locally; screenshot authored for hon"
+    },
+    {
+      "source": "assets/seaside-island.png",
+      "origin": "native XRift Studio scene capture",
+      "url": "https://github.com/WebXR-JP/xrift-studio",
+      "sha256": "d33d80bb6b6863843cf7effbe59fd38fe6775086b64c212847776f33fb695d60",
+      "license": "XRift Studio README: MIT; QR encoding generated locally; screenshot authored for hon"
+    },
+    {
+      "source": "assets/guide-seaside-terrain.png",
+      "origin": "official XRift Studio repository asset",
+      "url": "https://github.com/WebXR-JP/xrift-studio",
+      "sha256": "799fbf26e8fbf973a151e3a5006fbaa452ce5f76c3f3fe65554fb29809c78c85",
+      "license": "XRift Studio README: MIT; QR encoding generated locally; screenshot authored for hon"
+    },
+    {
+      "source": "assets/guide-seaside-sky-water.png",
+      "origin": "official XRift Studio repository asset",
+      "url": "https://github.com/WebXR-JP/xrift-studio",
+      "sha256": "1277921cecef85e605393e4f6a293230d08b888d8cb0943ce0b71221df94f655",
+      "license": "XRift Studio README: MIT; QR encoding generated locally; screenshot authored for hon"
+    },
+    {
+      "source": "assets/qr-xrift-studio.png",
+      "origin": "deterministically generated QR",
+      "url": "https://webxr-jp.github.io/xrift-studio/",
+      "sha256": "1abbff3c93101ba493b2b3f518b6d357f9c1371600c90d9cfd8aa95529a370d2",
+      "license": "XRift Studio README: MIT; QR encoding generated locally; screenshot authored for hon"
+    },
+    {
+      "source": "assets/qr-example-world.png",
+      "origin": "deterministically generated QR",
+      "url": "https://example.com/",
+      "sha256": "d61e8dcd4fc4af016e48d879a6436d6ed79df786e83439dc7883c42483a0d932",
+      "license": "XRift Studio README: MIT; QR encoding generated locally; screenshot authored for hon"
+    },
+    {
+      "source": "assets/xrift-studio-official-icon.png",
+      "origin": "official XRift Studio repository asset",
+      "url": "https://github.com/WebXR-JP/xrift-studio",
+      "sha256": "b98f70c87021cc2f308687de58829da2639b16995cc0c53e47c3901704fcc430",
+      "license": "XRift Studio README: MIT; QR encoding generated locally; screenshot authored for hon"
+    },
+    {
+      "source": "bench.glb",
+      "origin": "XRift Studio recipe-assets",
+      "url": "https://github.com/WebXR-JP/xrift-studio/blob/main/public/visual-editor/recipe-assets/bench.glb",
+      "sha256": "79f8ff4b7ab56e73c69d7d82b65686bd3edd051451ed7c4359db76243928ebe0",
+      "license": "README states MIT; not listed under separately licensed THIRD_PARTY_ASSETS",
+      "includedIn": "examples/seaside-rest.xriftstudio"
+    },
+    {
+      "source": "tree.glb",
+      "origin": "XRift Studio recipe-assets",
+      "url": "https://github.com/WebXR-JP/xrift-studio/blob/main/public/visual-editor/recipe-assets/tree.glb",
+      "sha256": "3cbee4a6d0222eecb728397dea471195be15fc32f378ff133fd7cc2bca91a87e",
+      "license": "README states MIT; not listed under separately licensed THIRD_PARTY_ASSETS",
+      "includedIn": "examples/seaside-rest.xriftstudio"
+    }
+  ],
+  "brand": {
+    "logo": "xrift-official-logo / xrift-official-logo-badge",
+    "source": "https://xrift.net/assets",
+    "guidelines": "Keep official color and proportions, clear space and sufficient contrast. Brand materials are not assigned hon MIT license."
+  }
+}

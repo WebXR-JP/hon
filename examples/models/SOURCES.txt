@@ -1,0 +1,13 @@
+海辺の休憩所・教材用実プロジェクト
+制作: hon manuscript, 2026-10-07
+未公開。Playでの歩行・複数人参加は本稿の確認手順で実施してください。
+
+bench.glb / tree.glb
+https://github.com/WebXR-JP/xrift-studio/tree/main/public/visual-editor/recipe-assets
+同リポジトリREADME: MIT。THIRD_PARTY_ASSETS.mdに当該2ファイルの別ライセンス指定はありません。
+
+Water Shaderのライセンスと著作権表示は素材のattributionに保持しています。
+https://github.com/WebXR-JP/xrift-studio/blob/main/THIRD_PARTY_ASSETS.md
+
+XRiftブランド素材は公式ガイドラインに従い使用。honのMIT素材として再許諾しません。
+https://xrift.net/assets

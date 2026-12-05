@@ -1,0 +1,249 @@
+[
+  {
+    "id": "seaside-seaside-final-wide",
+    "kind": "image",
+    "name": "seaside-final-wide",
+    "category": "XRift / 海辺の休憩所",
+    "description": "native XRift Studio scene capture",
+    "tags": [
+      "海",
+      "島",
+      "空",
+      "休憩所",
+      "実画面",
+      "seaside",
+      "terrain",
+      "skybox",
+      "screenshot",
+      "QR"
+    ],
+    "source": "assets/xrift-studio/seaside/seaside-final-wide.png",
+    "url": "https://github.com/WebXR-JP/xrift-studio",
+    "provenance": "resources/technical-book/seaside-provenance.json",
+    "assets": [
+      {
+        "source": "assets/xrift-studio/seaside/seaside-final-wide.png",
+        "path": ":/library/assets/xrift-studio/seaside/seaside-final-wide.png"
+      }
+    ]
+  },
+  {
+    "id": "seaside-seaside-final-spawn",
+    "kind": "image",
+    "name": "seaside-final-spawn",
+    "category": "XRift / 海辺の休憩所",
+    "description": "native XRift Studio scene capture",
+    "tags": [
+      "海",
+      "島",
+      "空",
+      "休憩所",
+      "実画面",
+      "seaside",
+      "terrain",
+      "skybox",
+      "screenshot",
+      "QR"
+    ],
+    "source": "assets/xrift-studio/seaside/seaside-final-spawn.png",
+    "url": "https://github.com/WebXR-JP/xrift-studio",
+    "provenance": "resources/technical-book/seaside-provenance.json",
+    "assets": [
+      {
+        "source": "assets/xrift-studio/seaside/seaside-final-spawn.png",
+        "path": ":/library/assets/xrift-studio/seaside/seaside-final-spawn.png"
+      }
+    ]
+  },
+  {
+    "id": "seaside-seaside-island",
+    "kind": "image",
+    "name": "seaside-island",
+    "category": "XRift / 海辺の休憩所",
+    "description": "native XRift Studio scene capture",
+    "tags": [
+      "海",
+      "島",
+      "空",
+      "休憩所",
+      "実画面",
+      "seaside",
+      "terrain",
+      "skybox",
+      "screenshot",
+      "QR"
+    ],
+    "source": "assets/xrift-studio/seaside/seaside-island.png",
+    "url": "https://github.com/WebXR-JP/xrift-studio",
+    "provenance": "resources/technical-book/seaside-provenance.json",
+    "assets": [
+      {
+        "source": "assets/xrift-studio/seaside/seaside-island.png",
+        "path": ":/library/assets/xrift-studio/seaside/seaside-island.png"
+      }
+    ]
+  },
+  {
+    "id": "seaside-guide-seaside-terrain",
+    "kind": "image",
+    "name": "guide-seaside-terrain",
+    "category": "XRift / 海辺の休憩所",
+    "description": "official XRift Studio repository asset",
+    "tags": [
+      "海",
+      "島",
+      "空",
+      "休憩所",
+      "実画面",
+      "seaside",
+      "terrain",
+      "skybox",
+      "screenshot",
+      "QR"
+    ],
+    "source": "assets/xrift-studio/seaside/guide-seaside-terrain.png",
+    "url": "https://github.com/WebXR-JP/xrift-studio",
+    "provenance": "resources/technical-book/seaside-provenance.json",
+    "assets": [
+      {
+        "source": "assets/xrift-studio/seaside/guide-seaside-terrain.png",
+        "path": ":/library/assets/xrift-studio/seaside/guide-seaside-terrain.png"
+      }
+    ]
+  },
+  {
+    "id": "seaside-guide-seaside-sky-water",
+    "kind": "image",
+    "name": "guide-seaside-sky-water",
+    "category": "XRift / 海辺の休憩所",
+    "description": "official XRift Studio repository asset",
+    "tags": [
+      "海",
+      "島",
+      "空",
+      "休憩所",
+      "実画面",
+      "seaside",
+      "terrain",
+      "skybox",
+      "screenshot",
+      "QR"
+    ],
+    "source": "assets/xrift-studio/seaside/guide-seaside-sky-water.png",
+    "url": "https://github.com/WebXR-JP/xrift-studio",
+    "provenance": "resources/technical-book/seaside-provenance.json",
+    "assets": [
+      {
+        "source": "assets/xrift-studio/seaside/guide-seaside-sky-water.png",
+        "path": ":/library/assets/xrift-studio/seaside/guide-seaside-sky-water.png"
+      }
+    ]
+  },
+  {
+    "id": "seaside-qr-xrift-studio",
+    "kind": "image",
+    "name": "qr-xrift-studio",
+    "category": "XRift / 海辺の休憩所",
+    "description": "deterministically generated QR",
+    "tags": [
+      "海",
+      "島",
+      "空",
+      "休憩所",
+      "実画面",
+      "seaside",
+      "terrain",
+      "skybox",
+      "screenshot",
+      "QR"
+    ],
+    "source": "assets/xrift-studio/seaside/qr-xrift-studio.png",
+    "url": "https://webxr-jp.github.io/xrift-studio/",
+    "provenance": "resources/technical-book/seaside-provenance.json",
+    "assets": [
+      {
+        "source": "assets/xrift-studio/seaside/qr-xrift-studio.png",
+        "path": ":/library/assets/xrift-studio/seaside/qr-xrift-studio.png"
+      }
+    ]
+  },
+  {
+    "id": "seaside-qr-example-world",
+    "kind": "image",
+    "name": "qr-example-world",
+    "category": "XRift / 海辺の休憩所",
+    "description": "deterministically generated QR",
+    "tags": [
+      "海",
+      "島",
+      "空",
+      "休憩所",
+      "実画面",
+      "seaside",
+      "terrain",
+      "skybox",
+      "screenshot",
+      "QR"
+    ],
+    "source": "assets/xrift-studio/seaside/qr-example-world.png",
+    "url": "https://example.com/",
+    "provenance": "resources/technical-book/seaside-provenance.json",
+    "assets": [
+      {
+        "source": "assets/xrift-studio/seaside/qr-example-world.png",
+        "path": ":/library/assets/xrift-studio/seaside/qr-example-world.png"
+      }
+    ]
+  },
+  {
+    "id": "seaside-xrift-studio-official-icon",
+    "kind": "image",
+    "name": "xrift-studio-official-icon",
+    "category": "XRift / 海辺の休憩所",
+    "description": "official XRift Studio repository asset",
+    "tags": [
+      "海",
+      "島",
+      "空",
+      "休憩所",
+      "実画面",
+      "seaside",
+      "terrain",
+      "skybox",
+      "screenshot",
+      "QR"
+    ],
+    "source": "assets/xrift-studio/seaside/xrift-studio-official-icon.png",
+    "url": "https://github.com/WebXR-JP/xrift-studio",
+    "provenance": "resources/technical-book/seaside-provenance.json",
+    "assets": [
+      {
+        "source": "assets/xrift-studio/seaside/xrift-studio-official-icon.png",
+        "path": ":/library/assets/xrift-studio/seaside/xrift-studio-official-icon.png"
+      }
+    ]
+  },
+  {
+    "id": "seaside-cover-art",
+    "kind": "image",
+    "name": "海辺の表紙イラスト",
+    "category": "XRift / 表紙",
+    "description": "AI生成の表紙イラスト。実画面ではありません。",
+    "tags": [
+      "表紙",
+      "海",
+      "イラスト",
+      "cover",
+      "seaside",
+      "illustration"
+    ],
+    "source": "assets/xrift-studio/seaside/seaside-cover-art.png",
+    "provenance": "resources/technical-book/cover-prompt.txt",
+    "assets": [
+      {
+        "source": "assets/xrift-studio/seaside/seaside-cover-art.png",
+        "path": ":/library/assets/xrift-studio/seaside/seaside-cover-art.png"
+      }
+    ]
+  }
+]

@@ -1,0 +1,66 @@
+{
+  "id": "memo",
+  "name": "MEMO",
+  "category": "教材記号",
+  "description": "メモを本文の途中へ配置",
+  "tags": [
+    "MEMO",
+    "メモ",
+    "callout",
+    "補足"
+  ],
+  "frames": [
+    {
+      "id": "replace-at-load",
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "width": 166,
+      "height": 36,
+      "text": "",
+      "fontFamily": "@sans",
+      "fontSize": 4,
+      "lineHeight": 1.6,
+      "color": "#11213a",
+      "background": "#f2f5fa",
+      "borderRadius": 2
+    },
+    {
+      "id": "replace-at-load",
+      "type": "vector",
+      "asset": "file",
+      "x": 5,
+      "y": 3,
+      "width": 8,
+      "height": 8,
+      "color": "#63748b"
+    },
+    {
+      "id": "replace-at-load",
+      "type": "text",
+      "x": 16,
+      "y": 3,
+      "width": 143,
+      "height": 9,
+      "text": "メモ",
+      "fontFamily": "@sans",
+      "fontSize": 12,
+      "lineHeight": 1.3,
+      "color": "#63748b",
+      "bold": true
+    },
+    {
+      "id": "replace-at-load",
+      "type": "text",
+      "x": 6,
+      "y": 13,
+      "width": 154,
+      "height": 21,
+      "text": "変更した値と、確認した視点を一行で残しておきます。",
+      "fontFamily": "@sans",
+      "fontSize": 10,
+      "lineHeight": 1.5,
+      "color": "#11213a"
+    }
+  ]
+}

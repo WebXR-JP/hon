@@ -1,0 +1,530 @@
+[
+  {
+    "id": "live-basic-box-detail",
+    "kind": "image",
+    "name": "basic-box-detail",
+    "category": "XRift / 実画面",
+    "description": "2026年10月7日に撮影した操作・公開画面",
+    "tags": [
+      "実画面",
+      "操作",
+      "公開",
+      "海",
+      "screenshot",
+      "tutorial",
+      "seaside"
+    ],
+    "source": "assets/xrift-studio/live/basic-box-detail.png",
+    "provenance": "resources/technical-book/live-capture-provenance.json",
+    "assets": [
+      {
+        "source": "assets/xrift-studio/live/basic-box-detail.png",
+        "path": ":/library/assets/xrift-studio/live/basic-box-detail.png"
+      }
+    ]
+  },
+  {
+    "id": "live-basic-box",
+    "kind": "image",
+    "name": "basic-box",
+    "category": "XRift / 実画面",
+    "description": "2026年10月7日に撮影した操作・公開画面",
+    "tags": [
+      "実画面",
+      "操作",
+      "公開",
+      "海",
+      "screenshot",
+      "tutorial",
+      "seaside"
+    ],
+    "source": "assets/xrift-studio/live/basic-box.png",
+    "provenance": "resources/technical-book/live-capture-provenance.json",
+    "assets": [
+      {
+        "source": "assets/xrift-studio/live/basic-box.png",
+        "path": ":/library/assets/xrift-studio/live/basic-box.png"
+      }
+    ]
+  },
+  {
+    "id": "live-blank-card",
+    "kind": "image",
+    "name": "blank-card",
+    "category": "XRift / 実画面",
+    "description": "2026年10月7日に撮影した操作・公開画面",
+    "tags": [
+      "実画面",
+      "操作",
+      "公開",
+      "海",
+      "screenshot",
+      "tutorial",
+      "seaside"
+    ],
+    "source": "assets/xrift-studio/live/blank-card.png",
+    "provenance": "resources/technical-book/live-capture-provenance.json",
+    "assets": [
+      {
+        "source": "assets/xrift-studio/live/blank-card.png",
+        "path": ":/library/assets/xrift-studio/live/blank-card.png"
+      }
+    ]
+  },
+  {
+    "id": "live-create-button",
+    "kind": "image",
+    "name": "create-button",
+    "category": "XRift / 実画面",
+    "description": "2026年10月7日に撮影した操作・公開画面",
+    "tags": [
+      "実画面",
+      "操作",
+      "公開",
+      "海",
+      "screenshot",
+      "tutorial",
+      "seaside"
+    ],
+    "source": "assets/xrift-studio/live/create-button.png",
+    "provenance": "resources/technical-book/live-capture-provenance.json",
+    "assets": [
+      {
+        "source": "assets/xrift-studio/live/create-button.png",
+        "path": ":/library/assets/xrift-studio/live/create-button.png"
+      }
+    ]
+  },
+  {
+    "id": "live-duplicate-detail",
+    "kind": "image",
+    "name": "duplicate-detail",
+    "category": "XRift / 実画面",
+    "description": "2026年10月7日に撮影した操作・公開画面",
+    "tags": [
+      "実画面",
+      "操作",
+      "公開",
+      "海",
+      "screenshot",
+      "tutorial",
+      "seaside"
+    ],
+    "source": "assets/xrift-studio/live/duplicate-detail.png",
+    "provenance": "resources/technical-book/live-capture-provenance.json",
+    "assets": [
+      {
+        "source": "assets/xrift-studio/live/duplicate-detail.png",
+        "path": ":/library/assets/xrift-studio/live/duplicate-detail.png"
+      }
+    ]
+  },
+  {
+    "id": "live-finished",
+    "kind": "image",
+    "name": "finished",
+    "category": "XRift / 実画面",
+    "description": "2026年10月7日に撮影した操作・公開画面",
+    "tags": [
+      "実画面",
+      "操作",
+      "公開",
+      "海",
+      "screenshot",
+      "tutorial",
+      "seaside"
+    ],
+    "source": "assets/xrift-studio/live/finished.png",
+    "provenance": "resources/technical-book/live-capture-provenance.json",
+    "assets": [
+      {
+        "source": "assets/xrift-studio/live/finished.png",
+        "path": ":/library/assets/xrift-studio/live/finished.png"
+      }
+    ]
+  },
+  {
+    "id": "live-light-detail",
+    "kind": "image",
+    "name": "light-detail",
+    "category": "XRift / 実画面",
+    "description": "2026年10月7日に撮影した操作・公開画面",
+    "tags": [
+      "実画面",
+      "操作",
+      "公開",
+      "海",
+      "screenshot",
+      "tutorial",
+      "seaside"
+    ],
+    "source": "assets/xrift-studio/live/light-detail.png",
+    "provenance": "resources/technical-book/live-capture-provenance.json",
+    "assets": [
+      {
+        "source": "assets/xrift-studio/live/light-detail.png",
+        "path": ":/library/assets/xrift-studio/live/light-detail.png"
+      }
+    ]
+  },
+  {
+    "id": "live-models-detail",
+    "kind": "image",
+    "name": "models-detail",
+    "category": "XRift / 実画面",
+    "description": "2026年10月7日に撮影した操作・公開画面",
+    "tags": [
+      "実画面",
+      "操作",
+      "公開",
+      "海",
+      "screenshot",
+      "tutorial",
+      "seaside"
+    ],
+    "source": "assets/xrift-studio/live/models-detail.png",
+    "provenance": "resources/technical-book/live-capture-provenance.json",
+    "assets": [
+      {
+        "source": "assets/xrift-studio/live/models-detail.png",
+        "path": ":/library/assets/xrift-studio/live/models-detail.png"
+      }
+    ]
+  },
+  {
+    "id": "live-placement-wide-detail",
+    "kind": "image",
+    "name": "placement-wide-detail",
+    "category": "XRift / 実画面",
+    "description": "2026年10月7日に撮影した操作・公開画面",
+    "tags": [
+      "実画面",
+      "操作",
+      "公開",
+      "海",
+      "screenshot",
+      "tutorial",
+      "seaside"
+    ],
+    "source": "assets/xrift-studio/live/placement-wide-detail.png",
+    "provenance": "resources/technical-book/live-capture-provenance.json",
+    "assets": [
+      {
+        "source": "assets/xrift-studio/live/placement-wide-detail.png",
+        "path": ":/library/assets/xrift-studio/live/placement-wide-detail.png"
+      }
+    ]
+  },
+  {
+    "id": "live-play-detail",
+    "kind": "image",
+    "name": "play-detail",
+    "category": "XRift / 実画面",
+    "description": "2026年10月7日に撮影した操作・公開画面",
+    "tags": [
+      "実画面",
+      "操作",
+      "公開",
+      "海",
+      "screenshot",
+      "tutorial",
+      "seaside"
+    ],
+    "source": "assets/xrift-studio/live/play-detail.png",
+    "provenance": "resources/technical-book/live-capture-provenance.json",
+    "assets": [
+      {
+        "source": "assets/xrift-studio/live/play-detail.png",
+        "path": ":/library/assets/xrift-studio/live/play-detail.png"
+      }
+    ]
+  },
+  {
+    "id": "live-project-name",
+    "kind": "image",
+    "name": "project-name",
+    "category": "XRift / 実画面",
+    "description": "2026年10月7日に撮影した操作・公開画面",
+    "tags": [
+      "実画面",
+      "操作",
+      "公開",
+      "海",
+      "screenshot",
+      "tutorial",
+      "seaside"
+    ],
+    "source": "assets/xrift-studio/live/project-name.png",
+    "provenance": "resources/technical-book/live-capture-provenance.json",
+    "assets": [
+      {
+        "source": "assets/xrift-studio/live/project-name.png",
+        "path": ":/library/assets/xrift-studio/live/project-name.png"
+      }
+    ]
+  },
+  {
+    "id": "live-publish-detail",
+    "kind": "image",
+    "name": "publish-detail",
+    "category": "XRift / 実画面",
+    "description": "2026年10月7日に撮影した操作・公開画面",
+    "tags": [
+      "実画面",
+      "操作",
+      "公開",
+      "海",
+      "screenshot",
+      "tutorial",
+      "seaside"
+    ],
+    "source": "assets/xrift-studio/live/publish-detail.png",
+    "provenance": "resources/technical-book/live-capture-provenance.json",
+    "assets": [
+      {
+        "source": "assets/xrift-studio/live/publish-detail.png",
+        "path": ":/library/assets/xrift-studio/live/publish-detail.png"
+      }
+    ]
+  },
+  {
+    "id": "live-skybox-picker-detail",
+    "kind": "image",
+    "name": "skybox-picker-detail",
+    "category": "XRift / 実画面",
+    "description": "2026年10月7日に撮影した操作・公開画面",
+    "tags": [
+      "実画面",
+      "操作",
+      "公開",
+      "海",
+      "screenshot",
+      "tutorial",
+      "seaside"
+    ],
+    "source": "assets/xrift-studio/live/skybox-picker-detail.png",
+    "provenance": "resources/technical-book/live-capture-provenance.json",
+    "assets": [
+      {
+        "source": "assets/xrift-studio/live/skybox-picker-detail.png",
+        "path": ":/library/assets/xrift-studio/live/skybox-picker-detail.png"
+      }
+    ]
+  },
+  {
+    "id": "live-spawn-detail",
+    "kind": "image",
+    "name": "spawn-detail",
+    "category": "XRift / 実画面",
+    "description": "2026年10月7日に撮影した操作・公開画面",
+    "tags": [
+      "実画面",
+      "操作",
+      "公開",
+      "海",
+      "screenshot",
+      "tutorial",
+      "seaside"
+    ],
+    "source": "assets/xrift-studio/live/spawn-detail.png",
+    "provenance": "resources/technical-book/live-capture-provenance.json",
+    "assets": [
+      {
+        "source": "assets/xrift-studio/live/spawn-detail.png",
+        "path": ":/library/assets/xrift-studio/live/spawn-detail.png"
+      }
+    ]
+  },
+  {
+    "id": "live-sphere-detail",
+    "kind": "image",
+    "name": "sphere-detail",
+    "category": "XRift / 実画面",
+    "description": "2026年10月7日に撮影した操作・公開画面",
+    "tags": [
+      "実画面",
+      "操作",
+      "公開",
+      "海",
+      "screenshot",
+      "tutorial",
+      "seaside"
+    ],
+    "source": "assets/xrift-studio/live/sphere-detail.png",
+    "provenance": "resources/technical-book/live-capture-provenance.json",
+    "assets": [
+      {
+        "source": "assets/xrift-studio/live/sphere-detail.png",
+        "path": ":/library/assets/xrift-studio/live/sphere-detail.png"
+      }
+    ]
+  },
+  {
+    "id": "live-studio-site",
+    "kind": "image",
+    "name": "studio-site",
+    "category": "XRift / 実画面",
+    "description": "2026年10月7日に撮影した操作・公開画面",
+    "tags": [
+      "実画面",
+      "操作",
+      "公開",
+      "海",
+      "screenshot",
+      "tutorial",
+      "seaside"
+    ],
+    "source": "assets/xrift-studio/live/studio-site.jpg",
+    "provenance": "resources/technical-book/live-capture-provenance.json",
+    "assets": [
+      {
+        "source": "assets/xrift-studio/live/studio-site.jpg",
+        "path": ":/library/assets/xrift-studio/live/studio-site.jpg"
+      }
+    ]
+  },
+  {
+    "id": "live-terrain-picker-detail",
+    "kind": "image",
+    "name": "terrain-picker-detail",
+    "category": "XRift / 実画面",
+    "description": "2026年10月7日に撮影した操作・公開画面",
+    "tags": [
+      "実画面",
+      "操作",
+      "公開",
+      "海",
+      "screenshot",
+      "tutorial",
+      "seaside"
+    ],
+    "source": "assets/xrift-studio/live/terrain-picker-detail.png",
+    "provenance": "resources/technical-book/live-capture-provenance.json",
+    "assets": [
+      {
+        "source": "assets/xrift-studio/live/terrain-picker-detail.png",
+        "path": ":/library/assets/xrift-studio/live/terrain-picker-detail.png"
+      }
+    ]
+  },
+  {
+    "id": "live-transform-detail",
+    "kind": "image",
+    "name": "transform-detail",
+    "category": "XRift / 実画面",
+    "description": "2026年10月7日に撮影した操作・公開画面",
+    "tags": [
+      "実画面",
+      "操作",
+      "公開",
+      "海",
+      "screenshot",
+      "tutorial",
+      "seaside"
+    ],
+    "source": "assets/xrift-studio/live/transform-detail.png",
+    "provenance": "resources/technical-book/live-capture-provenance.json",
+    "assets": [
+      {
+        "source": "assets/xrift-studio/live/transform-detail.png",
+        "path": ":/library/assets/xrift-studio/live/transform-detail.png"
+      }
+    ]
+  },
+  {
+    "id": "live-water-picker-detail",
+    "kind": "image",
+    "name": "water-picker-detail",
+    "category": "XRift / 実画面",
+    "description": "2026年10月7日に撮影した操作・公開画面",
+    "tags": [
+      "実画面",
+      "操作",
+      "公開",
+      "海",
+      "screenshot",
+      "tutorial",
+      "seaside"
+    ],
+    "source": "assets/xrift-studio/live/water-picker-detail.png",
+    "provenance": "resources/technical-book/live-capture-provenance.json",
+    "assets": [
+      {
+        "source": "assets/xrift-studio/live/water-picker-detail.png",
+        "path": ":/library/assets/xrift-studio/live/water-picker-detail.png"
+      }
+    ]
+  },
+  {
+    "id": "live-xrift-intro",
+    "kind": "image",
+    "name": "xrift-intro",
+    "category": "XRift / 実画面",
+    "description": "2026年10月7日に撮影した操作・公開画面",
+    "tags": [
+      "実画面",
+      "操作",
+      "公開",
+      "海",
+      "screenshot",
+      "tutorial",
+      "seaside"
+    ],
+    "source": "assets/xrift-studio/live/xrift-intro.jpg",
+    "provenance": "resources/technical-book/live-capture-provenance.json",
+    "assets": [
+      {
+        "source": "assets/xrift-studio/live/xrift-intro.jpg",
+        "path": ":/library/assets/xrift-studio/live/xrift-intro.jpg"
+      }
+    ]
+  },
+  {
+    "id": "live-xrift-review-detail",
+    "kind": "image",
+    "name": "xrift-review-detail",
+    "category": "XRift / 実画面",
+    "description": "2026年10月7日に撮影した操作・公開画面",
+    "tags": [
+      "実画面",
+      "操作",
+      "公開",
+      "海",
+      "screenshot",
+      "tutorial",
+      "seaside"
+    ],
+    "source": "assets/xrift-studio/live/xrift-review-detail.jpg",
+    "provenance": "resources/technical-book/live-capture-provenance.json",
+    "assets": [
+      {
+        "source": "assets/xrift-studio/live/xrift-review-detail.jpg",
+        "path": ":/library/assets/xrift-studio/live/xrift-review-detail.jpg"
+      }
+    ]
+  },
+  {
+    "id": "live-xrift-settings-detail",
+    "kind": "image",
+    "name": "xrift-settings-detail",
+    "category": "XRift / 実画面",
+    "description": "2026年10月7日に撮影した操作・公開画面",
+    "tags": [
+      "実画面",
+      "操作",
+      "公開",
+      "海",
+      "screenshot",
+      "tutorial",
+      "seaside"
+    ],
+    "source": "assets/xrift-studio/live/xrift-settings-detail.jpg",
+    "provenance": "resources/technical-book/live-capture-provenance.json",
+    "assets": [
+      {
+        "source": "assets/xrift-studio/live/xrift-settings-detail.jpg",
+        "path": ":/library/assets/xrift-studio/live/xrift-settings-detail.jpg"
+      }
+    ]
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "id": "book-tech",
+  "name": "はじめてのXRift Studio",
+  "category": "本一冊",
+  "description": "操作を4手順ずつ進める、空・地形・海・モデルの配置・公開・招待までの15ページ",
+  "pageSize": "A4",
+  "thumbnail": "auto",
+  "templateVersion": 2,
+  "tags": [
+    "はじめてのXRift Studio",
+    "日本語",
+    "入門書",
+    "learning",
+    "navigation"
+  ],
+  "documentSource": ":/book/book.hon.json"
+}

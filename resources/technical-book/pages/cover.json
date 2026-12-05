@@ -1,0 +1,79 @@
+{
+  "id": "cover",
+  "key": "cover",
+  "title": "はじめてのXRift Studio",
+  "frames": [
+    {
+      "id": "learn-00331",
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "width": 210,
+      "height": 297,
+      "text": "",
+      "fontFamily": "Noto Sans JP",
+      "fontSize": 4,
+      "lineHeight": 1.65,
+      "color": "#171c24",
+      "bold": false,
+      "background": "#fffdf8"
+    },
+    {
+      "id": "learn-00332",
+      "type": "image",
+      "source": "assets/seaside-cover-art-v2.png",
+      "x": 0,
+      "y": 0,
+      "width": 210,
+      "height": 297,
+      "fit": "contain"
+    },
+    {
+      "id": "learn-00333",
+      "type": "vector",
+      "asset": "xrift-official-logo",
+      "x": 158,
+      "y": 10,
+      "width": 34,
+      "height": 34
+    },
+    {
+      "id": "learn-00334",
+      "type": "image",
+      "source": "assets/xrift-studio-official-icon.png",
+      "x": 18,
+      "y": 22,
+      "width": 13,
+      "height": 13,
+      "fit": "contain"
+    },
+    {
+      "id": "learn-00335",
+      "type": "text",
+      "x": 18,
+      "y": 48,
+      "width": 174,
+      "height": 23,
+      "text": "はじめての",
+      "fontFamily": "Noto Sans JP",
+      "fontSize": 30,
+      "lineHeight": 1.2,
+      "color": "#ffffff",
+      "bold": true
+    },
+    {
+      "id": "learn-00336",
+      "type": "text",
+      "x": 18,
+      "y": 79,
+      "width": 174,
+      "height": 25,
+      "text": "XRift Studio",
+      "fontFamily": "Noto Sans JP",
+      "fontSize": 38,
+      "lineHeight": 1.2,
+      "color": "#ffffff",
+      "bold": true
+    }
+  ]
+}

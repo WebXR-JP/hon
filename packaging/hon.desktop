@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=hon
+Comment=Technical book and tutorial layout editor
+Comment[ja]=技術書・チュートリアルの組版エディター
+Exec=hon %f
+Terminal=false
+Categories=Office;Publishing;
+StartupWMClass=hon

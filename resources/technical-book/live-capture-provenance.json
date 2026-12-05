@@ -1,0 +1,476 @@
+{
+  "capturedOn": "2026-10-07",
+  "method": "Native app and browser screenshots via cua_repl; exact documentary crops preserve original pixels. Scene-only completed-world capture via XRift Studio MCP.",
+  "projects": [
+    "hon-seaside-rest-20261007",
+    "hon-basic-shoot-20261007"
+  ],
+  "publicReviewExample": {
+    "title": "XRift Studio Tutorial",
+    "url": "https://app.xrift.net/world/e945aa6c-5ab1-4d7c-963c-ec6f0bac1299",
+    "differentFromSeasideExample": true
+  },
+  "studioUrl": "https://webxr-jp.github.io/xrift-studio/",
+  "worldUrl": "https://example.com/",
+  "publishedSeaside": false,
+  "playScreenshotCaptured": true,
+  "walkingVerified": false,
+  "multiplayerVerified": false,
+  "assets": [
+    {
+      "source": "assets/live/add-sphere-menu.png",
+      "origin": "XRift Studio native UI screenshot",
+      "sha256": "24b085ae23b5fdec55eb2113594d5a6e1e9c84cd4466bb270beaa12796b2ef32",
+      "cropFrom": null,
+      "cropPixels": null
+    },
+    {
+      "source": "assets/live/basic-box-detail.png",
+      "origin": "XRift Studio native UI screenshot",
+      "sha256": "4372e305c42cf554306875cb1fdf291e3b673c40d6d1be3a7f16f24579673381",
+      "cropFrom": "basic-box.png",
+      "cropPixels": [
+        0,
+        176,
+        2540,
+        838
+      ]
+    },
+    {
+      "source": "assets/live/basic-box.png",
+      "origin": "XRift Studio native UI screenshot",
+      "sha256": "ab1b81cb583ccb7fe3a099fa47f51f82c8173e3b95957656705da0358a624a61",
+      "cropFrom": null,
+      "cropPixels": null
+    },
+    {
+      "source": "assets/live/color-detail.png",
+      "origin": "XRift Studio native UI screenshot",
+      "sha256": "3e98deefaf4f888c86ff0f38296182d6e6c909b2f4e5f48d68b524bc1cfb3a29",
+      "cropFrom": "color.png",
+      "cropPixels": [
+        540,
+        176,
+        2540,
+        1000
+      ]
+    },
+    {
+      "source": "assets/live/color.png",
+      "origin": "XRift Studio native UI screenshot",
+      "sha256": "7d6101976dba8e49f14d8d50159e725bd3551ea0aca6bfd057d7e885986861df",
+      "cropFrom": null,
+      "cropPixels": null
+    },
+    {
+      "source": "assets/live/duplicate-detail.png",
+      "origin": "XRift Studio native UI screenshot",
+      "sha256": "c39762db8c25e10062b1794086ea2250ffd9e44c9467cfed1d2d9c33f668e1a6",
+      "cropFrom": "duplicate.png",
+      "cropPixels": [
+        0,
+        176,
+        2540,
+        838
+      ]
+    },
+    {
+      "source": "assets/live/duplicate.png",
+      "origin": "XRift Studio native UI screenshot",
+      "sha256": "db3efe3e30600d782ab95f932f7a0688bd02e10c60e0b74f07f6360eb6455dbc",
+      "cropFrom": null,
+      "cropPixels": null
+    },
+    {
+      "source": "assets/live/editor.png",
+      "origin": "XRift Studio native UI screenshot",
+      "sha256": "c4ac2c26ae5f9e1db8d8329f5375e27c81a80d5f21ba22352ed5c2829b06fbd3",
+      "cropFrom": null,
+      "cropPixels": null
+    },
+    {
+      "source": "assets/live/finished.png",
+      "origin": "XRift Studio native UI screenshot",
+      "sha256": "6d0151f87b476eb429164327966516f1d4e6f607c21ddd5246fdaafb3052cc1f",
+      "cropFrom": null,
+      "cropPixels": null
+    },
+    {
+      "source": "assets/live/light-detail.png",
+      "origin": "XRift Studio native UI screenshot",
+      "sha256": "cd1b8b1235237d41b759ba366b017aecde24b3be3690016668c2cb75dc817871",
+      "cropFrom": "light.png",
+      "cropPixels": [
+        1640,
+        252,
+        2540,
+        1110
+      ]
+    },
+    {
+      "source": "assets/live/light.png",
+      "origin": "XRift Studio native UI screenshot",
+      "sha256": "12afa1930eb527c1aff3ab80e2d0eebe60995ea3e3dfcc4e1f3f33f7e7c70613",
+      "cropFrom": null,
+      "cropPixels": null
+    },
+    {
+      "source": "assets/live/models-detail.png",
+      "origin": "Exact documentary crop of native screenshot",
+      "sha256": "3eea8cbb8394824431f0c158bf47bb5a4381834f55d0ca8983d4d52fac8783ce",
+      "cropFrom": "models.png",
+      "cropPixels": [
+        540,
+        176,
+        1640,
+        1515
+      ]
+    },
+    {
+      "source": "assets/live/models.png",
+      "origin": "XRift Studio native UI screenshot",
+      "sha256": "9f370dcb1d8058862daadd85738a7a896953824f3589a245af3c8e51ef574328",
+      "cropFrom": null,
+      "cropPixels": null
+    },
+    {
+      "source": "assets/live/new-project-detail.png",
+      "origin": "XRift Studio native UI screenshot",
+      "sha256": "689b328e837cd28dd3d3531008a5be186a197426ecd86ec4da9000417e16c33b",
+      "cropFrom": "new-project.png",
+      "cropPixels": [
+        550,
+        400,
+        2020,
+        1150
+      ]
+    },
+    {
+      "source": "assets/live/placement-detail.png",
+      "origin": "XRift Studio native UI screenshot",
+      "sha256": "6da20ec29f8344dcc23aecc54f812dcc4fd4dced51e948b21688b5496f0daa7a",
+      "cropFrom": "placement.png",
+      "cropPixels": [
+        1640,
+        252,
+        2540,
+        770
+      ]
+    },
+    {
+      "source": "assets/live/placement.png",
+      "origin": "XRift Studio native UI screenshot",
+      "sha256": "acc617f292a0628b2c68256526d78f9be9e03d49a237da2b1f35a522b884e69b",
+      "cropFrom": null,
+      "cropPixels": null
+    },
+    {
+      "source": "assets/live/play-detail.png",
+      "origin": "XRift Studio native UI screenshot",
+      "sha256": "13524354e2ac241cccec4bac6805f959924e88402f4e5b5e396d868e0f0f3172",
+      "cropFrom": "play.png",
+      "cropPixels": [
+        560,
+        176,
+        1640,
+        840
+      ]
+    },
+    {
+      "source": "assets/live/play.png",
+      "origin": "XRift Studio native UI screenshot",
+      "sha256": "a2a50a9711a7ce8452f31d1d24c9112b8b373076448f6f6f36407db2767ae83e",
+      "cropFrom": null,
+      "cropPixels": null
+    },
+    {
+      "source": "assets/live/project-template-detail.png",
+      "origin": "XRift Studio native UI screenshot",
+      "sha256": "9110011f205e942a4ac4d64cac2c131f786738a29c7e62b714d0ee990079e113",
+      "cropFrom": "project-template.png",
+      "cropPixels": [
+        570,
+        170,
+        2010,
+        1430
+      ]
+    },
+    {
+      "source": "assets/live/publish-capacity.png",
+      "origin": "XRift Studio native UI screenshot",
+      "sha256": "248e7cb8e4fd3aa47ea5afd20dea00827a5980c0aeeee5efa92855db3a147bda",
+      "cropFrom": null,
+      "cropPixels": null
+    },
+    {
+      "source": "assets/live/publish-detail.png",
+      "origin": "Exact documentary crop of native screenshot",
+      "sha256": "e656917a81c1e1b7cc24014bc4ca785f1398f9e27eaa6a23120bbd2554113e8c",
+      "cropFrom": "publish.png",
+      "cropPixels": [
+        705,
+        400,
+        1820,
+        850
+      ]
+    },
+    {
+      "source": "assets/live/publish.png",
+      "origin": "XRift Studio native UI screenshot",
+      "sha256": "02aa2e795581cafd81076157fd18d1d8d4b3aef28b2ebbccc0299596ee53ab3d",
+      "cropFrom": null,
+      "cropPixels": null
+    },
+    {
+      "source": "assets/live/skybox-picker-detail.png",
+      "origin": "XRift Studio native UI screenshot",
+      "sha256": "bc17ad4d73f66b77d407977a98e29faea8ea19b04eed79072b21ad8fb1ee9fa8",
+      "cropFrom": "skybox-picker.png",
+      "cropPixels": [
+        180,
+        175,
+        2380,
+        1500
+      ]
+    },
+    {
+      "source": "assets/live/skybox-picker.png",
+      "origin": "XRift Studio native UI screenshot",
+      "sha256": "f696f41ba353853141439a035980b4099f72bab88a731df7bd5060336f700f4c",
+      "cropFrom": null,
+      "cropPixels": null
+    },
+    {
+      "source": "assets/live/spawn-detail.png",
+      "origin": "XRift Studio native UI screenshot",
+      "sha256": "a3ed0945a2a05ba7272e13c820ffbbf9ae49ec465ac65a0428ced9d226735351",
+      "cropFrom": "spawn.png",
+      "cropPixels": [
+        1640,
+        252,
+        2540,
+        940
+      ]
+    },
+    {
+      "source": "assets/live/spawn.png",
+      "origin": "XRift Studio native UI screenshot",
+      "sha256": "e48afea026990323fb3434c1326cf3086187b0bb3a49a81e05943e7a2ea3c635",
+      "cropFrom": null,
+      "cropPixels": null
+    },
+    {
+      "source": "assets/live/sphere-detail.png",
+      "origin": "XRift Studio native UI screenshot",
+      "sha256": "522ddd5822c1b2038d542bd0a7aa35a01833ec13fb1df37e197622e17dc240ce",
+      "cropFrom": "sphere.png",
+      "cropPixels": [
+        0,
+        176,
+        2540,
+        838
+      ]
+    },
+    {
+      "source": "assets/live/sphere.png",
+      "origin": "XRift Studio native UI screenshot",
+      "sha256": "44640600d7e1659b444a2d492d8340fba68d54f2b31419f7ddf0e6043920acae",
+      "cropFrom": null,
+      "cropPixels": null
+    },
+    {
+      "source": "assets/live/studio-site.jpg",
+      "origin": "Browser screenshot of official XRift or XRift Studio",
+      "sha256": "c7fb0cac749c9fe38cfe28879ee741d87aa2745a8d66c644096000b825f506af",
+      "cropFrom": null,
+      "cropPixels": null
+    },
+    {
+      "source": "assets/live/terrain-detail.png",
+      "origin": "XRift Studio native UI screenshot",
+      "sha256": "3d82bd4fa77cbc0d8cdfe7c81a83afff1d16c289fcab4507d786950c68058601",
+      "cropFrom": "terrain.png",
+      "cropPixels": [
+        1640,
+        645,
+        2540,
+        1480
+      ]
+    },
+    {
+      "source": "assets/live/terrain-picker-detail.png",
+      "origin": "XRift Studio native UI screenshot",
+      "sha256": "28c409bfdd17774dcac2de0698883537670679f5dc75b9f1102681995c64a1c4",
+      "cropFrom": "terrain-picker.png",
+      "cropPixels": [
+        180,
+        175,
+        2380,
+        1500
+      ]
+    },
+    {
+      "source": "assets/live/terrain-picker.png",
+      "origin": "XRift Studio native UI screenshot",
+      "sha256": "e7306bb889b08e88d28b834503f9bc0d5911500044828e6e189463e14b3bdbd8",
+      "cropFrom": null,
+      "cropPixels": null
+    },
+    {
+      "source": "assets/live/terrain.png",
+      "origin": "XRift Studio native UI screenshot",
+      "sha256": "d139a30c588ec49b858030a784367d611c9273abe466643d45e7bcb2b2d49820",
+      "cropFrom": null,
+      "cropPixels": null
+    },
+    {
+      "source": "assets/live/water-assignment-detail.png",
+      "origin": "XRift Studio native UI screenshot",
+      "sha256": "559541905e419aa1162b9e80b9b809147105c7c0ed0c2bfab7f388c1cb7d5e00",
+      "cropFrom": "water-assignment.png",
+      "cropPixels": [
+        1640,
+        252,
+        2540,
+        1180
+      ]
+    },
+    {
+      "source": "assets/live/water-assignment.png",
+      "origin": "XRift Studio native UI screenshot",
+      "sha256": "2278e0509075da1087f39c40918642ff0ad10824617440860bbdbb575780f504",
+      "cropFrom": null,
+      "cropPixels": null
+    },
+    {
+      "source": "assets/live/water-picker-detail.png",
+      "origin": "XRift Studio native UI screenshot",
+      "sha256": "9923adc0664c0b2579e658db796c1ee117394aa9c9737824a757e6a150aab2ce",
+      "cropFrom": "water-picker.png",
+      "cropPixels": [
+        180,
+        175,
+        2380,
+        1500
+      ]
+    },
+    {
+      "source": "assets/live/water-picker.png",
+      "origin": "XRift Studio native UI screenshot",
+      "sha256": "eac47608afddf5e17e0a48f71672981511c6c83a09b6f7047b6955cb03283d85",
+      "cropFrom": null,
+      "cropPixels": null
+    },
+    {
+      "source": "assets/live/xrift-review-detail.jpg",
+      "origin": "Browser screenshot of official XRift or XRift Studio",
+      "sha256": "d68f5f359f43ac72906e0aeb96bb019be81a41388e4649618caef37b259f1784",
+      "cropFrom": null,
+      "cropPixels": null
+    },
+    {
+      "source": "assets/live/xrift-settings-detail.jpg",
+      "origin": "Browser screenshot of official XRift or XRift Studio",
+      "sha256": "494712f5f467283f34356ff368d0507c6ef53cd5cdf0ce050d660f945d0e0dfe",
+      "cropFrom": null,
+      "cropPixels": null
+    },
+    {
+      "source": "assets/live/blank-card.png",
+      "origin": "Exact documentary crop of native app or browser screenshot",
+      "sha256": "4d1d036c0924d5dc0afcd8e320813a0aaf00a094aae3295bf5c212fe9311b2f1"
+    },
+    {
+      "source": "assets/live/project-name.png",
+      "origin": "Exact documentary crop of native app or browser screenshot",
+      "sha256": "cdaa0b9a07a2cc3c50bc4a236f8df147f25b0bca6e7ae5b0086dd9e78ccc8641"
+    },
+    {
+      "source": "assets/live/xrift-intro.jpg",
+      "origin": "Exact documentary crop of native app or browser screenshot",
+      "sha256": "333f448f4b6bc922e7b3bcb594dddd6c9767786571e40bb23e0f0c3b275a5b14"
+    },
+    {
+      "source": "assets/live/create-button.png",
+      "origin": "Exact documentary crop of native app or browser screenshot",
+      "sha256": "ed2ec300fb6a59dae0c4d7fea374f2bc0eecadf7b21177a95a1753d6747bdea9"
+    },
+    {
+      "source": "assets/live/transform-detail.png",
+      "origin": "Exact documentary crop of native app or browser screenshot",
+      "sha256": "25b50de1851ee2ddac49bad2d0eef5e3295d45a6454e54c8f4a7e85697c9302c"
+    },
+    {
+      "source": "assets/live/placement-wide-detail.png",
+      "origin": "Exact documentary crop of native screenshot",
+      "cropFrom": "editor.png",
+      "cropPixels": [
+        0,
+        176,
+        2540,
+        838
+      ],
+      "sha256": "5cc64b293f0cc672a87188318e311afab28e9e88a98cf7679d5cecc3060db192"
+    },
+    {
+      "source": "assets/live/box-blue.png",
+      "origin": "XRift Studio native scene capture",
+      "sha256": "a9699e9015071d671b12ca1872103ebb082c978f0907f04f38774fe541390bab"
+    },
+    {
+      "source": "assets/live/box-pink.png",
+      "origin": "XRift Studio native scene capture",
+      "sha256": "52c85a3d4b56c9cafef65649231ba0f113c8f04219de61594b33a64b6262a551"
+    },
+    {
+      "source": "assets/live/box-rabbit.png",
+      "origin": "XRift Studio native scene capture",
+      "sha256": "d1f596515deec097babaf10d2fc7956d174ef71e812ec737fb41e6d678ba615b"
+    },
+    {
+      "source": "assets/live/box-material-settings.png",
+      "origin": "XRift Studio native UI screenshot",
+      "sha256": "c8bf395c102ec8a4f99fc2f27881ddbb2f416244fca2e656b7e7c87d8b22bc03"
+    },
+    {
+      "source": "assets/live/box-texture-settings.png",
+      "origin": "XRift Studio native UI screenshot",
+      "sha256": "9908202154e8e5b36f0f5b2794fd4b51f517e4ae4efbe4116addcf454cec69a8"
+    },
+    {
+      "source": "assets/live/box-color-field.png",
+      "origin": "XRift Studio native UI screenshot",
+      "sha256": "dc7cb1a9fe7b3080108bbfdf3b882d743339605b5d61ef17e9375b2a8dd4fc51",
+      "cropFrom": "box-material-settings.png",
+      "cropPixels": [
+        1670,
+        425,
+        2500,
+        495
+      ]
+    },
+    {
+      "source": "assets/live/box-texture-field.png",
+      "origin": "XRift Studio native UI screenshot",
+      "sha256": "dae2e5e7562bd7a2cbb9ade08fb42f2216a253f686dda3203291fb89feff0ccf",
+      "cropFrom": "box-texture-settings.png",
+      "cropPixels": [
+        1670,
+        430,
+        2500,
+        695
+      ]
+    }
+  ],
+  "basicBoxExperiment": {
+    "materialAssetId": "starter-material-box",
+    "beforeColor": "#60a5fa",
+    "afterColor": "#e8a1b5",
+    "texture": "rabbit-texture.png",
+    "textureBaseColor": "#ffffff",
+    "textureFlipY": true,
+    "shapeUnchanged": true,
+    "method": "Native scene captures; reloaded the project after texture import settings to verify the displayed orientation."
+  },
+  "removedBeforePublication": "2026-12-05: captures showing account names, local paths, project lists or other creators' worlds were removed from the repository. Crops listed here that name such a capture in cropFrom keep their pixels; the full capture is not included."
+}

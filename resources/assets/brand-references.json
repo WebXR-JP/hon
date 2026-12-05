@@ -1,0 +1,272 @@
+[
+  {
+    "id": "brand-blender",
+    "name": "Blender",
+    "category": "技術ロゴ",
+    "description": "出典を開いて利用条件を確認し、手元の素材を読み込む",
+    "tags": [
+      "Blender",
+      "blender",
+      "logo",
+      "ロゴ"
+    ],
+    "kind": "external",
+    "url": "https://www.blender.org/about/logo/",
+    "license": "外部参照。ロゴ画像は同梱しない。利用条件は各出典で確認。"
+  },
+  {
+    "id": "brand-unity",
+    "name": "Unity",
+    "category": "技術ロゴ",
+    "description": "出典を開いて利用条件を確認し、手元の素材を読み込む",
+    "tags": [
+      "Unity",
+      "unity",
+      "logo",
+      "ロゴ"
+    ],
+    "kind": "external",
+    "url": "https://unity.com/legal/branding-trademarks",
+    "license": "外部参照。ロゴ画像は同梱しない。利用条件は各出典で確認。"
+  },
+  {
+    "id": "brand-github",
+    "name": "GitHub",
+    "category": "技術ロゴ",
+    "description": "出典を開いて利用条件を確認し、手元の素材を読み込む",
+    "tags": [
+      "GitHub",
+      "github",
+      "logo",
+      "ロゴ"
+    ],
+    "kind": "external",
+    "url": "https://github.com/logos",
+    "license": "外部参照。ロゴ画像は同梱しない。利用条件は各出典で確認。"
+  },
+  {
+    "id": "brand-git",
+    "name": "Git",
+    "category": "技術ロゴ",
+    "description": "出典を開いて利用条件を確認し、手元の素材を読み込む",
+    "tags": [
+      "Git",
+      "git",
+      "logo",
+      "ロゴ"
+    ],
+    "kind": "external",
+    "url": "https://git-scm.com/downloads/logos",
+    "license": "外部参照。ロゴ画像は同梱しない。利用条件は各出典で確認。"
+  },
+  {
+    "id": "brand-vscode",
+    "name": "Visual Studio Code",
+    "category": "技術ロゴ",
+    "description": "出典を開いて利用条件を確認し、手元の素材を読み込む",
+    "tags": [
+      "Visual Studio Code",
+      "vscode",
+      "logo",
+      "ロゴ"
+    ],
+    "kind": "external",
+    "url": "https://code.visualstudio.com/brand",
+    "license": "外部参照。ロゴ画像は同梱しない。利用条件は各出典で確認。"
+  },
+  {
+    "id": "brand-html",
+    "name": "HTML",
+    "category": "技術ロゴ",
+    "description": "出典を開いて利用条件を確認し、手元の素材を読み込む",
+    "tags": [
+      "HTML",
+      "html",
+      "logo",
+      "ロゴ"
+    ],
+    "kind": "external",
+    "url": "https://www.w3.org/html/logo/",
+    "license": "外部参照。ロゴ画像は同梱しない。利用条件は各出典で確認。"
+  },
+  {
+    "id": "brand-css",
+    "name": "CSS",
+    "category": "技術ロゴ",
+    "description": "出典を開いて利用条件を確認し、手元の素材を読み込む",
+    "tags": [
+      "CSS",
+      "css",
+      "logo",
+      "ロゴ"
+    ],
+    "kind": "external",
+    "url": "https://github.com/CSS-Next/logo.css",
+    "license": "外部参照。ロゴ画像は同梱しない。利用条件は各出典で確認。"
+  },
+  {
+    "id": "brand-javascript",
+    "name": "JavaScript",
+    "category": "技術ロゴ",
+    "description": "出典を開いて利用条件を確認し、手元の素材を読み込む",
+    "tags": [
+      "JavaScript",
+      "javascript",
+      "logo",
+      "ロゴ"
+    ],
+    "kind": "external",
+    "url": "https://github.com/voodootikigod/logo.js",
+    "license": "外部参照。ロゴ画像は同梱しない。利用条件は各出典で確認。"
+  },
+  {
+    "id": "brand-typescript",
+    "name": "TypeScript",
+    "category": "技術ロゴ",
+    "description": "出典を開いて利用条件を確認し、手元の素材を読み込む",
+    "tags": [
+      "TypeScript",
+      "typescript",
+      "logo",
+      "ロゴ"
+    ],
+    "kind": "external",
+    "url": "https://www.typescriptlang.org/branding",
+    "license": "外部参照。ロゴ画像は同梱しない。利用条件は各出典で確認。"
+  },
+  {
+    "id": "brand-python",
+    "name": "Python",
+    "category": "技術ロゴ",
+    "description": "出典を開いて利用条件を確認し、手元の素材を読み込む",
+    "tags": [
+      "Python",
+      "python",
+      "logo",
+      "ロゴ"
+    ],
+    "kind": "external",
+    "url": "https://www.python.org/community/logos/",
+    "license": "外部参照。ロゴ画像は同梱しない。利用条件は各出典で確認。"
+  },
+  {
+    "id": "brand-rust",
+    "name": "Rust",
+    "category": "技術ロゴ",
+    "description": "出典を開いて利用条件を確認し、手元の素材を読み込む",
+    "tags": [
+      "Rust",
+      "rust",
+      "logo",
+      "ロゴ"
+    ],
+    "kind": "external",
+    "url": "https://rust-lang.org/policies/media-guide/",
+    "license": "外部参照。ロゴ画像は同梱しない。利用条件は各出典で確認。"
+  },
+  {
+    "id": "brand-cpp",
+    "name": "C++",
+    "category": "技術ロゴ",
+    "description": "出典を開いて利用条件を確認し、手元の素材を読み込む",
+    "tags": [
+      "C++",
+      "cpp",
+      "logo",
+      "ロゴ"
+    ],
+    "kind": "external",
+    "url": "https://isocpp.org/",
+    "license": "外部参照。ロゴ画像は同梱しない。利用条件は各出典で確認。"
+  },
+  {
+    "id": "brand-nodejs",
+    "name": "Node.js",
+    "category": "技術ロゴ",
+    "description": "出典を開いて利用条件を確認し、手元の素材を読み込む",
+    "tags": [
+      "Node.js",
+      "nodejs",
+      "logo",
+      "ロゴ"
+    ],
+    "kind": "external",
+    "url": "https://nodejs.org/en/about/branding",
+    "license": "外部参照。ロゴ画像は同梱しない。利用条件は各出典で確認。"
+  },
+  {
+    "id": "brand-npm",
+    "name": "npm",
+    "category": "技術ロゴ",
+    "description": "出典を開いて利用条件を確認し、手元の素材を読み込む",
+    "tags": [
+      "npm",
+      "npm",
+      "logo",
+      "ロゴ"
+    ],
+    "kind": "external",
+    "url": "https://github.com/npm/logos",
+    "license": "外部参照。ロゴ画像は同梱しない。利用条件は各出典で確認。"
+  },
+  {
+    "id": "brand-docker",
+    "name": "Docker",
+    "category": "技術ロゴ",
+    "description": "出典を開いて利用条件を確認し、手元の素材を読み込む",
+    "tags": [
+      "Docker",
+      "docker",
+      "logo",
+      "ロゴ"
+    ],
+    "kind": "external",
+    "url": "https://www.docker.com/company/newsroom/media-resources/",
+    "license": "外部参照。ロゴ画像は同梱しない。利用条件は各出典で確認。"
+  },
+  {
+    "id": "brand-webgl",
+    "name": "WebGL",
+    "category": "技術ロゴ",
+    "description": "出典を開いて利用条件を確認し、手元の素材を読み込む",
+    "tags": [
+      "WebGL",
+      "webgl",
+      "logo",
+      "ロゴ"
+    ],
+    "kind": "external",
+    "url": "https://www.khronos.org/legal/trademarks/",
+    "license": "外部参照。ロゴ画像は同梱しない。利用条件は各出典で確認。"
+  },
+  {
+    "id": "brand-webgpu",
+    "name": "WebGPU",
+    "category": "技術ロゴ",
+    "description": "出典を開いて利用条件を確認し、手元の素材を読み込む",
+    "tags": [
+      "WebGPU",
+      "webgpu",
+      "logo",
+      "ロゴ"
+    ],
+    "kind": "external",
+    "url": "https://gpuweb.github.io/gpuweb/",
+    "license": "外部参照。ロゴ画像は同梱しない。利用条件は各出典で確認。"
+  },
+  {
+    "id": "brand-gltf",
+    "name": "glTF",
+    "category": "技術ロゴ",
+    "description": "出典を開いて利用条件を確認し、手元の素材を読み込む",
+    "tags": [
+      "glTF",
+      "gltf",
+      "logo",
+      "ロゴ"
+    ],
+    "kind": "external",
+    "url": "https://www.khronos.org/legal/trademarks/",
+    "license": "外部参照。ロゴ画像は同梱しない。利用条件は各出典で確認。"
+  }
+]

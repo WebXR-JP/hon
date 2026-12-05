@@ -1,0 +1,86 @@
+{
+  "id": "transform-values",
+  "name": "位置の入力値メモ",
+  "category": "教材記号",
+  "description": "X・Y・Zの値を、実画面の横に添える",
+  "tags": [
+    "座標",
+    "入力値",
+    "transform",
+    "values"
+  ],
+  "frames": [
+    {
+      "id": "replace-at-load",
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "width": 118,
+      "height": 9,
+      "text": "開始位置に入力する値",
+      "fontFamily": "@sans",
+      "fontSize": 11,
+      "lineHeight": 1.55,
+      "color": "#11213a",
+      "bold": true
+    },
+    {
+      "id": "replace-at-load",
+      "type": "text",
+      "x": 0,
+      "y": 12,
+      "width": 36,
+      "height": 18,
+      "text": "X\n0",
+      "fontFamily": "@sans",
+      "fontSize": 11,
+      "lineHeight": 1.55,
+      "color": "#11213a",
+      "background": "#edf4ff",
+      "align": "center"
+    },
+    {
+      "id": "replace-at-load",
+      "type": "text",
+      "x": 41,
+      "y": 12,
+      "width": 36,
+      "height": 18,
+      "text": "Y\n0.05",
+      "fontFamily": "@sans",
+      "fontSize": 11,
+      "lineHeight": 1.55,
+      "color": "#11213a",
+      "background": "#edf4ff",
+      "align": "center"
+    },
+    {
+      "id": "replace-at-load",
+      "type": "text",
+      "x": 82,
+      "y": 12,
+      "width": 36,
+      "height": 18,
+      "text": "Z\n5",
+      "fontFamily": "@sans",
+      "fontSize": 11,
+      "lineHeight": 1.55,
+      "color": "#11213a",
+      "background": "#edf4ff",
+      "align": "center"
+    },
+    {
+      "id": "replace-at-load",
+      "type": "text",
+      "x": 0,
+      "y": 34,
+      "width": 118,
+      "height": 16,
+      "text": "道の手前に置き、Playで立つ場所を確認します。",
+      "fontFamily": "@sans",
+      "fontSize": 10,
+      "lineHeight": 1.55,
+      "color": "#11213a"
+    }
+  ]
+}

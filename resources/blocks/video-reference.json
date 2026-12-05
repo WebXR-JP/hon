@@ -1,0 +1,57 @@
+{
+  "id": "video-reference",
+  "name": "動画への案内",
+  "category": "参照",
+  "description": "公開URLが確認できた教材だけに使う、動画と本文の案内",
+  "tags": [
+    "動画",
+    "参照",
+    "video",
+    "lesson"
+  ],
+  "frames": [
+    {
+      "id": "learn-01237",
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "width": 174,
+      "height": 22,
+      "text": "",
+      "fontFamily": "Noto Sans JP",
+      "fontSize": 4,
+      "lineHeight": 1.65,
+      "color": "#171c24",
+      "bold": false,
+      "background": "#f3eef7"
+    },
+    {
+      "id": "learn-01238",
+      "type": "text",
+      "x": 4,
+      "y": 3,
+      "width": 166,
+      "height": 8,
+      "text": "動画  01-01  新しいプロジェクトを作る",
+      "fontFamily": "Noto Sans JP",
+      "fontSize": 10,
+      "lineHeight": 1.65,
+      "color": "#72519a",
+      "bold": true
+    },
+    {
+      "id": "learn-01239",
+      "type": "text",
+      "x": 4,
+      "y": 12,
+      "width": 166,
+      "height": 8,
+      "text": "公開教材を見て、同じ操作を試します。",
+      "fontFamily": "Noto Sans JP",
+      "fontSize": 9,
+      "lineHeight": 1.65,
+      "color": "#171c24",
+      "bold": false
+    }
+  ]
+}

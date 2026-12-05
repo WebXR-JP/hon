@@ -1,0 +1,97 @@
+{
+  "version": 5,
+  "title": "はじめてのXRift Studio",
+  "pageSize": "A4",
+  "header": [],
+  "footer": [],
+  "masterStartPage": 2,
+  "navigation": {
+    "schemaVersion": 1,
+    "tocPageKeys": [
+      "toc-1"
+    ],
+    "chapters": [
+      {
+        "id": "01",
+        "title": "XRiftと制作環境",
+        "description": "サービスと画面を知り、新しいワールドを開きます。",
+        "pageKeys": [
+          "studio-role",
+          "new-project",
+          "editor-layout"
+        ]
+      },
+      {
+        "id": "02",
+        "title": "基本の操作方法",
+        "description": "色・画像・形・配置を試します。",
+        "pageKeys": [
+          "material-color",
+          "add-sphere"
+        ]
+      },
+      {
+        "id": "03",
+        "title": "空・島・海の作成方法",
+        "description": "空と地形、海と光を設定します。",
+        "pageKeys": [
+          "park-light",
+          "park-plan"
+        ]
+      },
+      {
+        "id": "04",
+        "title": "好きなモデルの配置",
+        "description": "モデルを配置し、数値の目安を確認します。",
+        "pageKeys": [
+          "import-assets",
+          "park-placement"
+        ]
+      },
+      {
+        "id": "05",
+        "title": "動作確認と歩行",
+        "description": "床と開始位置を設定して、実際に歩きます。",
+        "pageKeys": [
+          "collider-spawn"
+        ]
+      },
+      {
+        "id": "06",
+        "title": "公開データの送信",
+        "description": "公開の直前にアカウントとAPIキーを用意し、作品を送信します。",
+        "pageKeys": [
+          "account-prepare",
+          "publish-prepare"
+        ]
+      },
+      {
+        "id": "07",
+        "title": "公開後の確認と招待",
+        "description": "公開状況を確認し、友達を招きます。",
+        "pageKeys": [
+          "publish-review"
+        ]
+      }
+    ],
+    "appendices": []
+  },
+  "templateFrameSequence": 1191,
+  "pages": [
+    "pages/cover.json",
+    "pages/toc-1.json",
+    "pages/studio-role.json",
+    "pages/new-project.json",
+    "pages/editor-layout.json",
+    "pages/material-color.json",
+    "pages/add-sphere.json",
+    "pages/park-light.json",
+    "pages/park-plan.json",
+    "pages/import-assets.json",
+    "pages/park-placement.json",
+    "pages/collider-spawn.json",
+    "pages/account-prepare.json",
+    "pages/publish-prepare.json",
+    "pages/publish-review.json"
+  ]
+}

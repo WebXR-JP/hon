@@ -1,0 +1,287 @@
+{
+  "project": "my-first-park",
+  "date": "2026-10-01",
+  "captureMethod": "XRift Studio実画面をSkyで撮影",
+  "captures": [
+    {
+      "name": "guide-projects",
+      "window": "XRift Studio",
+      "capturedAt": "2026-10-01T00:13:30.923Z"
+    },
+    {
+      "name": "guide-new-choice",
+      "window": "XRift Studio",
+      "capturedAt": "2026-10-01T00:13:44.462Z"
+    },
+    {
+      "name": "guide-create-name",
+      "window": "XRift Studio",
+      "capturedAt": "2026-10-01T00:14:44.747Z"
+    },
+    {
+      "name": "guide-empty-editor",
+      "window": "XRift Studio",
+      "capturedAt": "2026-10-01T00:15:19.308Z"
+    },
+    {
+      "name": "guide-floor-size",
+      "window": "XRift Studio",
+      "capturedAt": "2026-10-01T00:15:47.997Z"
+    },
+    {
+      "name": "guide-add-menu",
+      "window": "XRift Studio",
+      "capturedAt": "2026-10-01T00:15:56.763Z"
+    },
+    {
+      "name": "guide-create-entity",
+      "window": "XRift Studio",
+      "capturedAt": "2026-10-01T00:16:07.453Z"
+    },
+    {
+      "name": "guide-primitives",
+      "window": "XRift Studio",
+      "capturedAt": "2026-10-01T00:16:15.856Z"
+    },
+    {
+      "name": "guide-new-cube",
+      "window": "XRift Studio",
+      "capturedAt": "2026-10-01T00:16:27.906Z"
+    },
+    {
+      "name": "guide-path-transform",
+      "window": "XRift Studio",
+      "capturedAt": "2026-10-01T00:16:53.312Z"
+    },
+    {
+      "name": "guide-trunk-transform",
+      "window": "XRift Studio",
+      "capturedAt": "2026-10-01T00:17:34.521Z"
+    },
+    {
+      "name": "guide-leaves-transform",
+      "window": "XRift Studio",
+      "capturedAt": "2026-10-01T00:17:42.948Z"
+    },
+    {
+      "name": "guide-new-material-menu",
+      "window": "XRift Studio",
+      "capturedAt": "2026-10-01T00:17:54.344Z"
+    },
+    {
+      "name": "guide-material-color-field",
+      "window": "XRift Studio",
+      "capturedAt": "2026-10-01T00:18:11.885Z"
+    },
+    {
+      "name": "guide-color-picker",
+      "capturedAt": "2026-10-01T00:18:38.802Z",
+      "window": "Studio color picker"
+    },
+    {
+      "name": "guide-green-material",
+      "window": "XRift Studio",
+      "capturedAt": "2026-10-01T00:21:34.851Z"
+    },
+    {
+      "name": "guide-green-applied",
+      "window": "XRift Studio",
+      "capturedAt": "2026-10-01T00:21:58.511Z"
+    },
+    {
+      "name": "guide-material-assigned",
+      "window": "XRift Studio",
+      "capturedAt": "2026-10-01T00:22:07.590Z"
+    },
+    {
+      "name": "guide-material-dropdown",
+      "window": "XRift Studio",
+      "capturedAt": "2026-10-01T00:22:07.897Z"
+    },
+    {
+      "name": "guide-brown-material",
+      "window": "XRift Studio",
+      "capturedAt": "2026-10-01T00:22:30.799Z"
+    },
+    {
+      "name": "guide-floor-green",
+      "window": "XRift Studio",
+      "capturedAt": "2026-10-01T00:22:31.021Z"
+    },
+    {
+      "name": "guide-brown-material",
+      "window": "XRift Studio",
+      "capturedAt": "2026-10-01T00:22:45.694Z"
+    },
+    {
+      "name": "guide-grass-material",
+      "window": "XRift Studio",
+      "capturedAt": "2026-10-01T00:22:45.969Z"
+    },
+    {
+      "name": "guide-sand-material",
+      "window": "XRift Studio",
+      "capturedAt": "2026-10-01T00:22:46.282Z"
+    },
+    {
+      "name": "guide-scene-settings",
+      "window": "XRift Studio",
+      "capturedAt": "2026-10-01T00:22:57.870Z"
+    },
+    {
+      "name": "guide-scene-sky",
+      "window": "XRift Studio",
+      "capturedAt": "2026-10-01T00:23:05.061Z"
+    },
+    {
+      "name": "guide-sky-toggle",
+      "window": "XRift Studio",
+      "capturedAt": "2026-10-01T00:23:18.305Z"
+    },
+    {
+      "name": "guide-sky-enabled",
+      "window": "XRift Studio",
+      "capturedAt": "2026-10-01T00:23:29.736Z"
+    },
+    {
+      "name": "guide-sky-colors",
+      "window": "XRift Studio",
+      "capturedAt": "2026-10-01T00:23:39.508Z"
+    },
+    {
+      "name": "guide-ambient-toggle",
+      "window": "XRift Studio",
+      "capturedAt": "2026-10-01T00:23:46.460Z"
+    },
+    {
+      "name": "guide-ambient-enabled",
+      "window": "XRift Studio",
+      "capturedAt": "2026-10-01T00:23:46.753Z"
+    },
+    {
+      "name": "guide-bench-seat",
+      "window": "XRift Studio",
+      "capturedAt": "2026-10-01T00:25:25.832Z"
+    },
+    {
+      "name": "guide-bench-seat",
+      "window": "XRift Studio",
+      "capturedAt": "2026-10-01T00:25:46.848Z"
+    },
+    {
+      "name": "guide-bench-leg1",
+      "window": "XRift Studio",
+      "capturedAt": "2026-10-01T00:25:47.181Z"
+    },
+    {
+      "name": "guide-bench-leg2",
+      "window": "XRift Studio",
+      "capturedAt": "2026-10-01T00:26:03.220Z"
+    },
+    {
+      "name": "guide-spawn-select",
+      "window": "XRift Studio",
+      "capturedAt": "2026-10-01T00:26:03.465Z"
+    },
+    {
+      "name": "guide-spawn-position",
+      "window": "XRift Studio",
+      "capturedAt": "2026-10-01T00:26:03.715Z"
+    },
+    {
+      "name": "guide-floor-collider",
+      "window": "XRift Studio",
+      "capturedAt": "2026-10-01T00:26:14.484Z"
+    },
+    {
+      "name": "guide-play-start",
+      "window": "XRift Studio",
+      "capturedAt": "2026-10-01T00:26:21.601Z"
+    },
+    {
+      "name": "guide-play-ready",
+      "window": "XRift Studio",
+      "capturedAt": "2026-10-01T00:26:29.153Z"
+    },
+    {
+      "name": "guide-play-walking",
+      "window": "XRift Studio",
+      "capturedAt": "2026-10-01T00:26:29.414Z"
+    },
+    {
+      "name": "guide-play-move",
+      "window": "XRift Studio",
+      "capturedAt": "2026-10-01T00:26:44.103Z"
+    },
+    {
+      "name": "guide-play-release",
+      "window": "XRift Studio",
+      "capturedAt": "2026-10-01T00:26:44.281Z"
+    },
+    {
+      "name": "guide-play-stop",
+      "window": "XRift Studio",
+      "capturedAt": "2026-10-01T00:26:44.498Z"
+    },
+    {
+      "name": "guide-publish-open",
+      "window": "XRift Studio",
+      "capturedAt": "2026-10-01T00:26:52.198Z"
+    },
+    {
+      "name": "guide-publish-information",
+      "window": "XRift Studio",
+      "capturedAt": "2026-10-01T00:27:03.998Z"
+    },
+    {
+      "name": "guide-thumbnail-create",
+      "window": "XRift Studio",
+      "capturedAt": "2026-10-01T00:27:04.210Z"
+    },
+    {
+      "name": "guide-thumbnail-ready",
+      "window": "XRift Studio",
+      "capturedAt": "2026-10-01T00:27:15.263Z"
+    },
+    {
+      "name": "guide-publish-check",
+      "window": "XRift Studio",
+      "capturedAt": "2026-10-01T00:27:15.459Z"
+    },
+    {
+      "name": "guide-material-actions",
+      "window": "XRift Studio",
+      "capturedAt": "2026-10-01T00:27:39.940Z"
+    },
+    {
+      "name": "guide-material-rename",
+      "window": "XRift Studio",
+      "capturedAt": "2026-10-01T00:27:47.943Z"
+    },
+    {
+      "name": "guide-leaf-color",
+      "window": "XRift Studio",
+      "capturedAt": "2026-10-01T00:28:12.410Z"
+    },
+    {
+      "name": "guide-leaf-color",
+      "window": "XRift Studio",
+      "capturedAt": "2026-10-01T00:28:24.394Z"
+    },
+    {
+      "name": "guide-green-picker",
+      "capturedAt": "2026-10-01T00:28:27.648Z",
+      "window": "Studio color picker"
+    },
+    {
+      "name": "guide-trunk-brown",
+      "window": "XRift Studio",
+      "capturedAt": "2026-10-01T00:36:11.201Z"
+    },
+    {
+      "name": "guide-trunk-brown",
+      "window": "XRift Studio",
+      "capturedAt": "2026-10-01T00:36:28.009Z"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "category": "章・区切り",
+  "description": "公園のイラスト、明るい青の章番号、学習目標。文字は編集可能",
+  "id": "chapter-tech",
+  "name": "技術書の章扉",
+  "pageSize": "A4",
+  "thumbnail": "auto",
+  "masterStartPage": 1,
+  "tags": [
+    "技術書の章扉",
+    "章扉"
+  ],
+  "documentSource": ":/book/chapter-tech-sample.hon.json"
+}

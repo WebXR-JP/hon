@@ -1,0 +1,119 @@
+{
+  "id": "visual-detail",
+  "name": "画面の注目箇所",
+  "category": "説明",
+  "description": "画面の一部と編集可能な説明を並べ、確認する場所を伝える",
+  "tags": [
+    "画面",
+    "注目",
+    "入力",
+    "設定",
+    "detail",
+    "focus",
+    "screenshot"
+  ],
+  "frames": [
+    {
+      "id": "title",
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "width": 174,
+      "height": 10,
+      "text": "位置・回転・大きさを確認する",
+      "fontFamily": "@sans",
+      "fontSize": 13,
+      "lineHeight": 1.45,
+      "color": "#252132",
+      "bold": true
+    },
+    {
+      "id": "detail",
+      "type": "image",
+      "x": 0,
+      "y": 15,
+      "width": 87,
+      "height": 44,
+      "source": "assets/live/guide-box-transform.png",
+      "fit": "contain"
+    },
+    {
+      "id": "caption",
+      "type": "text",
+      "x": 0,
+      "y": 61,
+      "width": 87,
+      "height": 7,
+      "text": "Transformの入力欄",
+      "fontFamily": "@sans",
+      "fontSize": 8,
+      "lineHeight": 1.45,
+      "color": "#625d68",
+      "bold": false
+    },
+    {
+      "id": "heading",
+      "type": "text",
+      "x": 96,
+      "y": 15,
+      "width": 78,
+      "height": 9,
+      "text": "数値はX・Y・Zの順",
+      "fontFamily": "@sans",
+      "fontSize": 11,
+      "lineHeight": 1.45,
+      "color": "#7944c5",
+      "bold": true
+    },
+    {
+      "id": "body",
+      "type": "text",
+      "x": 96,
+      "y": 27,
+      "width": 78,
+      "height": 33,
+      "text": "位置は場所、回転は向き、大きさは寸法を変えます。数値を入力したらEnterで確定します。",
+      "fontFamily": "@sans",
+      "fontSize": 10,
+      "lineHeight": 1.45,
+      "color": "#252132",
+      "bold": false
+    },
+    {
+      "id": "note-bg",
+      "type": "text",
+      "x": 0,
+      "y": 72,
+      "width": 174,
+      "height": 19,
+      "text": "",
+      "fontFamily": "@sans",
+      "fontSize": 4,
+      "lineHeight": 1.45,
+      "color": "#252132",
+      "bold": false,
+      "background": "#f6f2fb",
+      "borderRadius": 3
+    },
+    {
+      "id": "note",
+      "type": "text",
+      "x": 4,
+      "y": 75,
+      "width": 166,
+      "height": 12,
+      "text": "大きさの鎖アイコンが有効なときは、各軸の比率を保って変更できます。",
+      "fontFamily": "@sans",
+      "fontSize": 9.5,
+      "lineHeight": 1.45,
+      "color": "#252132",
+      "bold": false
+    }
+  ],
+  "assets": [
+    {
+      "source": "assets/live/guide-box-transform.png",
+      "path": ":/book/assets/live/guide-box-transform.png"
+    }
+  ]
+}

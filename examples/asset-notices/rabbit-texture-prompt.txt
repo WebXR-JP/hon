@@ -1,0 +1,2 @@
+Mode: built-in image_gen / illustration-story
+Prompt: Create one square beginner tutorial texture image: a single cute white rabbit with long upright ears, small black eyes, pink inner ears, seated facing forward, centered and fully visible. Simple clean flat illustration with softly rounded shapes and a solid pale cream background, no text, no logo, no borders, no shadows outside rabbit. Large rabbit occupying about 70% of the square. This is a PNG image to place on the faces of a 3D Box in XRift Studio to teach textures. Crisp readable at small size. Opaque background.
