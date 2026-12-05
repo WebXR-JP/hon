@@ -33,7 +33,7 @@
 
 ## Windowsで使う
 
-[Releases](https://github.com/WebXR-JP/hon/releases)から `hon-windows-x64.zip` をダウンロードし、ZIPを展開して `hon.exe` を実行します。DLLや`qml`、`plugins`等は削除せず、展開したフォルダごと使ってください。Vulkan対応GPU・ドライバーが必要です。
+[Releases](https://github.com/WebXR-JP/hon/releases)から `hon-windows-x64.zip` をダウンロードし、ZIPを展開して `hon.exe` を実行します。DLLや`qml`、`plugins`等は削除せず、展開したフォルダごと使ってください。描画にはVulkanを使い、Vulkanが使えない環境（仮想マシン、リモートデスクトップ、古いドライバー）ではDirect3Dで起動します。
 
 1. 「新しい本」で見本を見ながらテンプレートを選びます。「本一冊」から始めると、表紙・目次・本文が揃います。
 2. 左側で書名を入力し、「保存」で `.hon.json` を作成します。
@@ -133,7 +133,7 @@ sudo apt-get install libgl1 libxkbcommon-x11-0 libxcb-cursor0 libvulkan1 mesa-vu
 ./hon-linux-x64/bin/hon
 ```
 
-Vulkanが標準です。GPU・ドライバーやリモートデスクトップとの相性がある場合は、明示的に`QSG_RHI_BACKEND=opengl ./hon-linux-x64/bin/hon`、または`QT_QUICK_BACKEND=software ./hon-linux-x64/bin/hon`を指定できます。ヘッドレスのPDF書き出しには`QT_QPA_PLATFORM=offscreen QT_QUICK_BACKEND=software`を指定します。
+Vulkanが標準で、使えない環境ではOpenGLで起動します。GPU・ドライバーやリモートデスクトップとの相性がある場合は、明示的に`QSG_RHI_BACKEND=opengl ./hon-linux-x64/bin/hon`、または`QT_QUICK_BACKEND=software ./hon-linux-x64/bin/hon`を指定できます。ヘッドレスのPDF書き出しには`QT_QPA_PLATFORM=offscreen QT_QUICK_BACKEND=software`を指定します。
 
 ### Linuxで開発する
 
@@ -233,7 +233,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\build.ps1
 | CMakeがVisual Studioを見つけられない | Build Toolsの「C++によるデスクトップ開発」を追加する |
 | 起動中なのでビルドできない | 本を保存し、同じDebug／Releaseのアプリを閉じる |
 | QMLを保存しても画面が変わらない | `npm run dev` で起動しているか確認。IME変換を確定する。ステータス欄に読み込みエラーがあればQMLを修正する |
-| Vulkanの初期化に失敗する | Vulkanに対応するGPU・ドライバーを使う |
+| 画面が描画されない | グラフィックドライバーを更新する。直らなければ`QT_QUICK_BACKEND=software`を指定して起動する |
 
 ### CMakeを直接使う場合
 
@@ -292,7 +292,7 @@ C++の変更には再ビルドとアプリの再起動が必要です。普段�
 
 ## 画面描画と組版の現在地
 
-ウィンドウの描画は **Qt QuickのQRhi経由で、Windows/LinuxではVulkan、macOSではMetal** を標準に選択します。`QSG_RHI_BACKEND` や `QT_QUICK_BACKEND` で明示したバックエンドも使えます。テキストのシェーピングと紙面描画はCPU上のQTextDocument / QPainterで行い、その画像をGPUで合成します。PDFは同じ紙面描画処理から文字をベクター出力し、ウィンドウのスクリーンショットをPDFに貼る方式ではありません。
+ウィンドウの描画は **Qt QuickのQRhi経由で、Windows/LinuxではVulkan、macOSではMetal** を標準に選択します。Windows/LinuxでVulkanが使えないときは、Qtの既定（Direct3D・OpenGL）で起動します。`QSG_RHI_BACKEND` や `QT_QUICK_BACKEND` で明示したバックエンドも使えます。テキストのシェーピングと紙面描画はCPU上のQTextDocument / QPainterで行い、その画像をGPUで合成します。PDFは同じ紙面描画処理から文字をベクター出力し、ウィンドウのスクリーンショットをPDFに貼る方式ではありません。
 
 W3Cの日本語組版処理の要件（JLReq）を開発上の参照先としていますが、**W3C完全準拠は未達・未検証**です。現在の改行・フォント処理はQtに依存します。ルビ、OpenTypeの縦書き字形への完全な対応、厳密な禁則・約物調整、ページをまたぐ自動流し込み、段落単位のスタイル、見開き、印刷所向けCMYK・塗り足しは未実装です。縦書きは文字を上から下、行を右から左へ配置し、句読点の位置・括弧と長音の回転・英数字の横倒し・1〜2桁の数字の縦中横・基本的な行頭行末禁則を扱います。縦書きの両端揃え・画像の回り込みには未対応です。ページや文章枠は手動で追加します。画像の周囲の任意形状への回り込みはなく、文章枠の先頭に1枚だけ左右に配置できます。文字装飾は選択範囲と枠全体の両方に対応しています。
 
