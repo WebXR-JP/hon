@@ -2587,5 +2587,6 @@
   ],
   "publicUploadPerformed": false,
   "apiKeyIncluded": false,
-  "originalsNotInRepository": "2026-12-05: the authenticated XRift captures xrift-review.jpg, xrift-settings.jpg, xrift-instance.jpg and xrift-world-detail.jpg were removed before publication because they show an account name. The crops made from them remain."
+  "originalsNotInRepository": "2026-12-05: the authenticated XRift captures xrift-review.jpg, xrift-settings.jpg, xrift-instance.jpg and xrift-world-detail.jpg were removed before publication because they show an account name. The crops made from them remain.",
+  "supersededBy": "studio-captures-2026-12-05.json (Studio 1.0.22 recapture; hashes and crop rectangles of the Studio screens in this file describe the 1.0.16 pictures)"
 }

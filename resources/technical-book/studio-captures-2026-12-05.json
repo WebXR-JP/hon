@@ -1,0 +1,2136 @@
+{
+  "studioVersion": "1.0.22",
+  "studioVersionHow": "The editor UI shows no version number. Determined from (1) the release snapshot baked into the landing-page bundle that is deployed together with the editor (tag_name v1.0.22 in https://webxr-jp.github.io/xrift-studio/assets/preview-DyHn6bFh.js), (2) editor.html Last-Modified Fri, 04 Dec 2026 13:11:41 GMT, one hour after the GitHub release v1.0.22 was published (2026-12-04T12:05:04Z), and (3) the local checkout: package.json 1.0.22, git describe v1.0.22-2-gf039ab3b.",
+  "studioUrl": "https://webxr-jp.github.io/xrift-studio/editor.html",
+  "capturedOn": "2026-12-05",
+  "capturedAt": "2026-12-05T07:58:55.628Z",
+  "method": "Playwright 1.63 Chromium (headless, 153.0.8010.12, WebGL through ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)) on macOS, fresh browser context, live browser editor, driven by hon/scripts/capture-studio-screens.mjs in one run. Real application state only: no mocked data, no DOM edits, no injected CSS; assets from the in-app asset store; no sign-in, no API key typed, no upload/publish button pressed. Viewport 1600x1100 @1.5 (transparent-textures group 1440x1000 @1.5; the two store pictures are element screenshots of the store dialog, 1980x1140). Crops are exact pixel crops of the originals (PyMuPDF).",
+  "environment": {
+    "platform": "MacIntel",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36",
+    "cssFontFamily": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans JP\", sans-serif",
+    "note": "Neither Inter nor Segoe UI is installed on this Mac, so the UI falls back to the macOS system fonts (SF / Hiragino). The old captures look like Windows (Segoe UI / Yu Gothic UI glyphs, Ctrl+ shortcut labels). This is the cause of the wider buttons, wrapped labels and Cmd+ labels noted below, not a Studio change."
+  },
+  "observations": {
+    "startingEntities": [
+      "Plane",
+      "Box",
+      "Light",
+      "SpawnPoint"
+    ],
+    "sphereDefaultMaterial": "バイオレット",
+    "boxScaleLockInitiallyLocked": false,
+    "entitiesAfterPractice": [
+      "Plane",
+      "Light",
+      "SpawnPoint"
+    ],
+    "skyCheckboxCheckedByDefault": true,
+    "storeOpenAfterSky": true,
+    "storeOpenAfterTerrain": false,
+    "terrainTransform": {
+      "position": [
+        "0",
+        "0",
+        "0"
+      ],
+      "rotation": [
+        "0",
+        "0",
+        "0"
+      ],
+      "scale": [
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    "storeOpenAfterWater": true,
+    "waterMaterialName": "Water · 南国の浅い入り江",
+    "waterVertexDisplacement": "0",
+    "lightType": "Directional Light",
+    "lightRotationBeforeEdit": [
+      "-37.24",
+      "31.51",
+      "0"
+    ],
+    "lightDefaults": {
+      "intensity": "2.4",
+      "color": "#fff7ed"
+    },
+    "benchSearchResultCount": "2 / 91 種類",
+    "storeOpenAfterBench": false,
+    "treeSearchResultCount": "22 / 91 種類",
+    "storeOpenAfterTree": false,
+    "hierarchyAfterModels": [
+      "Plane",
+      "Light",
+      "SpawnPoint",
+      "島",
+      "ベンチ",
+      "ベンチ本体",
+      "木（左）",
+      "本体",
+      "木（右）",
+      "本体"
+    ],
+    "terrainCollision": "Mesh Collider",
+    "playPointerLocked": false,
+    "playHint": "マウス未固定 · ドラッグで視点を動かせます。クリックするとマウスを固定します",
+    "publicationDefaults": {
+      "title": "my-first-seaside",
+      "description": "Plane、Box、Light、SpawnPointを配置した最小シーンです。"
+    },
+    "sceneSettingsHeadings": [
+      "Inspector",
+      "取り込むテクスチャのサイズと圧縮",
+      "公開情報",
+      "サムネイル",
+      "Skybox\n背景",
+      "Fog\n霧",
+      "Ambient Light\n環境光",
+      "Shadow Map\n影の種類",
+      "Post Processing\n画面効果",
+      "風（グローバル）",
+      "プレイヤーの物理",
+      "カメラ",
+      "ギズモとグリッド"
+    ],
+    "publishTarget": "公開する作品\n\n海辺の小さな休憩所\n\n空と海を眺めながら、木とベンチのそばで休める小さな島です。\n\n新しいワールドとして送信",
+    "publishDialogButtons": [
+      "シーンから撮影",
+      "",
+      "",
+      "閉じる",
+      "ワールドをアップロード"
+    ]
+  },
+  "script": "scripts/capture-studio-screens.mjs",
+  "supersedes": [
+    "operation-callouts-2026-10-25.json",
+    "rabbit-store-capture-2026-10-25.json",
+    "beginner-review-2026-10-26.json"
+  ],
+  "notInScope": "XRift web pages (account-login/register, xrift-*.jpg crops on p13 and p15) were not recaptured; their records stay in the superseded files.",
+  "images": [
+    {
+      "source": "assets/live/guide-new-open.png",
+      "original": "resources/assets/xrift-studio/operation-guide/project-library.png",
+      "originalSha256": "738f4b3cf7f86fad2d8e8ebd99ab852c0fc2e1608999ee13bd0a8552bd234772",
+      "sha256": "474381ed41f4d598ec235de2a4adc88d7d4cdbb7ad691f38bfe42f0125d0c828",
+      "viewport": [
+        1600,
+        1100
+      ],
+      "deviceScaleFactor": 1.5,
+      "cropPixels": [
+        375,
+        194,
+        795,
+        314
+      ],
+      "previousCropPixels": [
+        375,
+        194,
+        795,
+        314
+      ],
+      "status": "unchanged-layout",
+      "targetsInCrop": {
+        "create": [
+          15,
+          -0.5,
+          1224,
+          120
+        ]
+      },
+      "notes": "Same rectangle, same labels. Text is rendered with macOS system fonts (the old capture looks like Windows: Segoe UI / Yu Gothic UI); glyphs are wider and lighter."
+    },
+    {
+      "source": "assets/live/guide-new-world.png",
+      "original": "resources/assets/xrift-studio/operation-guide/create-choice.png",
+      "originalSha256": "f3ca17ebff37cbb720e148d2de4b6e79ee3f4f3bb24aef4c0b0629df49f71ae6",
+      "sha256": "3ab13f03e9239e9114a62982409ea485ca5aea569352b11eecd7806578defcfe",
+      "viewport": [
+        1600,
+        1100
+      ],
+      "deviceScaleFactor": 1.5,
+      "cropPixels": [
+        832,
+        687,
+        1568,
+        849
+      ],
+      "previousCropPixels": [
+        832,
+        687,
+        1568,
+        849
+      ],
+      "status": "ui-changed",
+      "targetsInCrop": {
+        "world": [
+          15.5,
+          42.75,
+          705,
+          104.25
+        ]
+      },
+      "notes": "Dialog subtitle changed from 「作るものを選びます。」 to 「作るものを選んでください。」 (changed in Studio v1.0.21). The 「ワールドを作る」 card is at the same place."
+    },
+    {
+      "source": "assets/live/guide-new-name.png",
+      "original": "resources/assets/xrift-studio/operation-guide/create-name.png",
+      "originalSha256": "17b6a9885e80b17634498371661147f28032878a256dac7fbb89042c65088375",
+      "sha256": "b5179abddcf1f6edc1b117749a1b2193f6b8e0ff1716364e54ab38b506b27dea",
+      "viewport": [
+        1600,
+        1100
+      ],
+      "deviceScaleFactor": 1.5,
+      "cropPixels": [
+        832,
+        732,
+        1568,
+        864
+      ],
+      "previousCropPixels": [
+        832,
+        732,
+        1568,
+        864
+      ],
+      "status": "unchanged-layout",
+      "targetsInCrop": {
+        "name": [
+          15.5,
+          48.38,
+          705,
+          66
+        ]
+      },
+      "notes": "Same rectangle, same labels. Text is rendered with macOS system fonts (the old capture looks like Windows: Segoe UI / Yu Gothic UI); glyphs are wider and lighter."
+    },
+    {
+      "source": "assets/live/guide-new-create.png",
+      "original": "resources/assets/xrift-studio/operation-guide/create-name.png",
+      "originalSha256": "17b6a9885e80b17634498371661147f28032878a256dac7fbb89042c65088375",
+      "sha256": "1fa939e504dc8045bb115900e02e40bdab21baff8f5e22aae5871cd8ec1804f5",
+      "viewport": [
+        1600,
+        1100
+      ],
+      "deviceScaleFactor": 1.5,
+      "cropPixels": [
+        1380,
+        927,
+        1560,
+        1018
+      ],
+      "previousCropPixels": [
+        1388,
+        927,
+        1568,
+        1018
+      ],
+      "status": "shifted",
+      "targetsInCrop": {
+        "create": [
+          15.12,
+          16.13,
+          157.38,
+          60
+        ]
+      },
+      "notes": "The 「作成して開く」 button is 157 px wide (was 142, font); its right edge is unchanged. Crop moved 8 px left to keep the button centred; button now at x=15.1 in the crop (was 22.5)."
+    },
+    {
+      "source": "assets/live/guide-new-saved.png",
+      "original": "resources/assets/xrift-studio/operation-guide/bench-view-current.png",
+      "originalSha256": "1e49f73a2ca9a8e2f17286e8abc86dcc58f721fd818aa89d58c53ed03fb593a0",
+      "sha256": "dbf66c17362e23d9a93a65b38af3ac4c5ef19112046e2a9066f149d431345721",
+      "viewport": [
+        1600,
+        1100
+      ],
+      "deviceScaleFactor": 1.5,
+      "cropPixels": [
+        1300,
+        4,
+        1522,
+        77
+      ],
+      "previousCropPixels": [
+        1402,
+        3,
+        1624,
+        76
+      ],
+      "status": "shifted",
+      "targetsInCrop": {
+        "ブラウザに保存済み": [
+          17.82,
+          25.25,
+          189.42,
+          24
+        ]
+      },
+      "notes": "The toolbar is narrower with the macOS font, so 「ブラウザに保存済み」 sits about 100 px further left. Crop centred on the status text; the text box is 189x24 at (17.8, 25.2) in the crop (old padded target 202.5x45 at (11, 15))."
+    },
+    {
+      "source": "assets/live/guide-editor-regions.png",
+      "original": "resources/assets/xrift-studio/operation-guide/editor-baseline.png",
+      "originalSha256": "424a8c76a7fb1f1932a66325b83b3ab94357db732c77ac7912bb5494f0578caf",
+      "sha256": "85cf6f908b596f0391e677b6b4fe6dab8e624511d018393f1220592ea1f5ba02",
+      "viewport": [
+        1600,
+        1100
+      ],
+      "deviceScaleFactor": 1.5,
+      "cropPixels": [
+        0,
+        0,
+        2400,
+        1650
+      ],
+      "previousCropPixels": [
+        0,
+        0,
+        2400,
+        1650
+      ],
+      "status": "ui-changed",
+      "targetsInCrop": {
+        "1 ヒエラルキー": [
+          0,
+          84,
+          277.5,
+          1504.5
+        ],
+        "2 シーン": [
+          277.5,
+          84,
+          1642.5,
+          1174.5
+        ],
+        "3 インスペクター": [
+          1920,
+          84,
+          480,
+          1504.5
+        ],
+        "4 アセット": [
+          277.5,
+          1258.5,
+          1642.5,
+          330
+        ],
+        "Play": [
+          755.88,
+          89.25,
+          120,
+          42
+        ]
+      },
+      "notes": "Full screen. The four regions are where they were (Hierarchy is 277.5 px wide, was 276). Visible differences: a new light-bake button (lightbulb) sits left of the gear in the bottom-left corner (since v1.0.20); the Collision hint text changed (v1.0.21); Collision buttons and the 「大きさ」 label wrap with the macOS font, so Inspector rows below Transform sit up to ~45 px lower; project name is my-first-seaside and the save status reads 「ブラウザに保存済み」 (old: hon-seaside-callout-guide / 保存待ち). The floor grid is drawn on top of the Plane in this capture (ANGLE Metal on Apple M1); the old capture shows no grid lines on the floor. The grid code is identical in v1.0.16 and v1.0.22."
+    },
+    {
+      "source": "assets/live/guide-sphere-menu.png",
+      "original": "resources/assets/xrift-studio/operation-guide/sphere-menu.png",
+      "originalSha256": "1e19033dbcf8e6a385cafcdb7bc14b2a585c0b48565e3efdf3dd3c75bc9b6c47",
+      "sha256": "6f1a1a6b54e2bee5ede03f6a0483e2587610a7734567bf76670d8a75ccbbdc1f",
+      "viewport": [
+        1600,
+        1100
+      ],
+      "deviceScaleFactor": 1.5,
+      "cropPixels": [
+        1581,
+        150,
+        1967,
+        370
+      ],
+      "previousCropPixels": [
+        1670,
+        150,
+        2056,
+        370
+      ],
+      "status": "shifted",
+      "targetsInCrop": {
+        "sphere": [
+          13.24,
+          144.75,
+          360,
+          42
+        ],
+        "menu": [
+          -48.26,
+          -75.75,
+          432,
+          790.5
+        ]
+      },
+      "notes": "The 「素材を追加」 menu opens 89 px further left because the toolbar buttons are narrower with the macOS font. Same menu items; Sphere row at the same place in the crop."
+    },
+    {
+      "source": "assets/live/guide-sphere-position.png",
+      "original": "resources/assets/xrift-studio/operation-guide/sphere-position.png",
+      "originalSha256": "6ea5057359b34fbfb0c5fffe9c9683a66ec76b8448b5bbdfdb2cac087a998deb",
+      "sha256": "e99654b623529be8da2c612447647b3287673da2ff2cf95388325f3b2e3e93db",
+      "viewport": [
+        1600,
+        1100
+      ],
+      "deviceScaleFactor": 1.5,
+      "cropPixels": [
+        1942,
+        261,
+        2378,
+        372
+      ],
+      "previousCropPixels": [
+        1942,
+        261,
+        2378,
+        372
+      ],
+      "status": "unchanged-layout",
+      "targetsInCrop": {
+        "x": [
+          104,
+          52.5,
+          100.5,
+          42
+        ],
+        "y": [
+          213.5,
+          52.5,
+          100.5,
+          42
+        ],
+        "z": [
+          323,
+          52.5,
+          100.5,
+          42
+        ]
+      },
+      "notes": "Same rectangle; values 2 / 1 / 0. Text is rendered with macOS system fonts (the old capture looks like Windows: Segoe UI / Yu Gothic UI); glyphs are wider and lighter."
+    },
+    {
+      "source": "assets/live/guide-box-transform.png",
+      "original": "resources/assets/xrift-studio/operation-guide/box-transform.png",
+      "originalSha256": "f6c7819141fd3e61794eacd523a108d999e0f171907f6f519f54311d21ea6a8a",
+      "sha256": "f39788292e7c34da181bfb4e63c92fe60346da27089d43be2d85b9491f45a584",
+      "viewport": [
+        1600,
+        1100
+      ],
+      "deviceScaleFactor": 1.5,
+      "cropPixels": [
+        1942,
+        246,
+        2378,
+        478
+      ],
+      "previousCropPixels": [
+        1942,
+        246,
+        2378,
+        478
+      ],
+      "status": "unchanged-layout",
+      "targetsInCrop": {
+        "位置": [
+          104,
+          67.5,
+          319.5,
+          42
+        ],
+        "回転": [
+          104,
+          121.5,
+          319.5,
+          42
+        ],
+        "大きさ": [
+          104,
+          178.5,
+          319.5,
+          42
+        ],
+        "scaleLock": [
+          65,
+          184.5,
+          30,
+          30
+        ]
+      },
+      "notes": "Same rectangle; values as in the book. The 「大きさ」 label wraps onto two lines with the macOS font, so the scale row sits 3 px lower than before. The old capture showed a focus ring on the scale-lock button; the new one does not (the lock is already released by default)."
+    },
+    {
+      "source": "assets/live/guide-duplicate-command.png",
+      "original": "resources/assets/xrift-studio/operation-guide/duplicate-menu.png",
+      "originalSha256": "10e7e731d7ec7f5ad4affcd1683f5b603621c188eb56715e2c341eb00ca8aa61",
+      "sha256": "f08f4b7d8452afbb5cdd8ae47c4183c525f579dc2f46ca111b66a4e9d3d2d5da",
+      "viewport": [
+        1600,
+        1100
+      ],
+      "deviceScaleFactor": 1.5,
+      "cropPixels": [
+        110,
+        402,
+        509,
+        576
+      ],
+      "previousCropPixels": [
+        123,
+        402,
+        522,
+        576
+      ],
+      "status": "shifted",
+      "targetsInCrop": {
+        "duplicate": [
+          14.5,
+          74.25,
+          369,
+          36
+        ],
+        "menu": [
+          7,
+          -91.5,
+          384,
+          416.25
+        ]
+      },
+      "notes": "The context menu opens 13 px further left (it follows the click position). Same items. Shortcut labels read Cmd+… instead of Ctrl+… because the capture ran on macOS (the app picks the label from navigator.platform)."
+    },
+    {
+      "source": "assets/live/guide-duplicate-hierarchy.png",
+      "original": "resources/assets/xrift-studio/operation-guide/duplicate-result.png",
+      "originalSha256": "eb7b2904d7deb7e3c395e7bcb7e75c0b79bc5c3285d16ef7ff61d4e7ba45f509",
+      "sha256": "32315e3d8e1468fb15066a98ec4321cd12e550caab2d9692b83d405494ea4726",
+      "viewport": [
+        1600,
+        1100
+      ],
+      "deviceScaleFactor": 1.5,
+      "cropPixels": [
+        2,
+        248,
+        274,
+        474
+      ],
+      "previousCropPixels": [
+        2,
+        248,
+        274,
+        474
+      ],
+      "status": "unchanged-layout",
+      "targetsInCrop": {
+        "複製したBox": [
+          29.5,
+          188.5,
+          172.5,
+          36
+        ],
+        "hierarchy": [
+          -2,
+          -0.5,
+          276,
+          1341
+        ]
+      },
+      "notes": "Same rectangle, same rows. The old capture had a hover highlight on the original Box row; the new one has none."
+    },
+    {
+      "source": "assets/live/guide-sky-choice.png",
+      "original": "resources/assets/xrift-studio/operation-guide/sky-selected.png",
+      "originalSha256": "2bf9ff8bf6e8928b7072f885f770fcef3ff56dfba2d4597051ea106298d91c10",
+      "sha256": "66612392b3de35c3e1bad03d52302851bf5ebee70e1c298b3cd2774e19c04289",
+      "viewport": [
+        1600,
+        1100
+      ],
+      "deviceScaleFactor": 1.5,
+      "cropPixels": [
+        532,
+        756,
+        908,
+        861
+      ],
+      "previousCropPixels": [
+        532,
+        756,
+        908,
+        861
+      ],
+      "status": "unchanged-layout",
+      "targetsInCrop": {
+        "card": [
+          9.5,
+          -205.5,
+          357.49,
+          308.88
+        ]
+      },
+      "notes": "Same rectangle (bottom part of the High Cirrus card). Same texts."
+    },
+    {
+      "source": "assets/live/guide-sky-check.png",
+      "original": "resources/assets/xrift-studio/operation-guide/sky-apply.png",
+      "originalSha256": "59e8ade0147d5eb2e46d0a0f22535ae197e18da50b5ff55577a0e77972a1ae87",
+      "sha256": "25a1b66126a193f042126089c42de55d129ae9fb1fee374ae3e3fb29a6a3f314",
+      "viewport": [
+        1600,
+        1100
+      ],
+      "deviceScaleFactor": 1.5,
+      "cropPixels": [
+        1688,
+        1071,
+        2164,
+        1136
+      ],
+      "previousCropPixels": [
+        1688,
+        1071,
+        2164,
+        1136
+      ],
+      "status": "unchanged-layout",
+      "targetsInCrop": {
+        "check": [
+          14.5,
+          19.88,
+          19.5,
+          19.5
+        ]
+      },
+      "notes": "Same rectangle. The checkbox is already ticked when the card is selected."
+    },
+    {
+      "source": "assets/live/guide-sky-apply.png",
+      "original": "resources/assets/xrift-studio/operation-guide/sky-apply.png",
+      "originalSha256": "59e8ade0147d5eb2e46d0a0f22535ae197e18da50b5ff55577a0e77972a1ae87",
+      "sha256": "84c7320a0af951d22a0c8768742279c4fa94d8a3203742a4d775915dc7127279",
+      "viewport": [
+        1600,
+        1100
+      ],
+      "deviceScaleFactor": 1.5,
+      "cropPixels": [
+        1680,
+        1302,
+        2174,
+        1372
+      ],
+      "previousCropPixels": [
+        1680,
+        1302,
+        2174,
+        1372
+      ],
+      "status": "unchanged-layout",
+      "targetsInCrop": {
+        "add": [
+          7.5,
+          6.84,
+          477,
+          60
+        ]
+      },
+      "notes": "Same rectangle, same label."
+    },
+    {
+      "source": "assets/live/guide-terrain-surface.png",
+      "original": "resources/assets/xrift-studio/operation-guide/terrain-surface.png",
+      "originalSha256": "2ffa2fba95fb58abe5af0a9404096a9045d9745a91f30feeb0f182603c63ecac",
+      "sha256": "37906629cfaa7db1bcbb15b55a5ec51eb5a821740d2307b4b2582a6b40e057a0",
+      "viewport": [
+        1600,
+        1100
+      ],
+      "deviceScaleFactor": 1.5,
+      "cropPixels": [
+        1941,
+        824,
+        2378,
+        1030
+      ],
+      "previousCropPixels": [
+        1941,
+        708,
+        2378,
+        914
+      ],
+      "status": "shifted",
+      "targetsInCrop": {
+        "preset": [
+          15,
+          147.25,
+          236.32,
+          48
+        ],
+        "apply": [
+          263.32,
+          150.25,
+          161.18,
+          42
+        ],
+        "表面": [
+          264.28,
+          9.25,
+          77.11,
+          66
+        ]
+      },
+      "notes": "The Inspector content above is taller (wrapped Collision buttons and labels, macOS font) and the sentence 「高さと傾斜に合わせて、マテリアルを自動で塗り分けます。」 wraps onto two lines, so the preset row is 13 px lower relative to the tabs. Crop moved down 116 px and framed tighter at the top: tabs start 9 px from the top (was 18), preset select at y=147 (was 134), 「この地形へ適用」 at (263, 150) 161x42 (was (275, 137) 149x42)."
+    },
+    {
+      "source": "assets/live/guide-island-choice.png",
+      "original": "resources/assets/xrift-studio/operation-guide/terrain-add.png",
+      "originalSha256": "0601b36c4d8f2f4320e5a5b18045ccae98a0cf2a0b6c7e4f2b6f662e22caa2f5",
+      "sha256": "7a5477fb6ca6b3a2089f901764492f0f619f86f37197ed0368cfa1fa419d09a9",
+      "viewport": [
+        1600,
+        1100
+      ],
+      "deviceScaleFactor": 1.5,
+      "cropPixels": [
+        902,
+        812,
+        1284,
+        1144
+      ],
+      "previousCropPixels": [
+        902,
+        812,
+        1284,
+        1144
+      ],
+      "status": "unchanged-layout",
+      "targetsInCrop": {
+        "card": [
+          11.99,
+          11.05,
+          357.49,
+          307.05
+        ]
+      },
+      "notes": "Same rectangle, same card."
+    },
+    {
+      "source": "assets/live/guide-island-add.png",
+      "original": "resources/assets/xrift-studio/operation-guide/terrain-add.png",
+      "originalSha256": "0601b36c4d8f2f4320e5a5b18045ccae98a0cf2a0b6c7e4f2b6f662e22caa2f5",
+      "sha256": "d0b4871860daf292ad2b10a76f000e050a15273188100d8598c81a877806247b",
+      "viewport": [
+        1600,
+        1100
+      ],
+      "deviceScaleFactor": 1.5,
+      "cropPixels": [
+        1680,
+        1208,
+        2174,
+        1282
+      ],
+      "previousCropPixels": [
+        1680,
+        1148,
+        2174,
+        1222
+      ],
+      "status": "shifted",
+      "targetsInCrop": {
+        "add": [
+          7.5,
+          6.63,
+          477,
+          60
+        ]
+      },
+      "notes": "The detail panel text wraps onto more lines with the macOS font, so the button is 60 px lower. Same label."
+    },
+    {
+      "source": "assets/live/guide-water-transform.png",
+      "original": "resources/assets/xrift-studio/operation-guide/water-plane-transform.png",
+      "originalSha256": "3ab977826bd9706e51f1e80d3835aee6c35ec81552e0b0003630553d878f6b36",
+      "sha256": "c7d21fa4a890b7d8d4234232fdfc1f83aa58e38712ecdef2097197740a753d04",
+      "viewport": [
+        1600,
+        1100
+      ],
+      "deviceScaleFactor": 1.5,
+      "cropPixels": [
+        1942,
+        90,
+        2378,
+        300
+      ],
+      "previousCropPixels": [
+        1942,
+        99,
+        2378,
+        309
+      ],
+      "status": "shifted",
+      "targetsInCrop": {
+        "x": [
+          104,
+          43.5,
+          100.5,
+          42
+        ],
+        "y": [
+          213.5,
+          43.5,
+          100.5,
+          42
+        ],
+        "z": [
+          323,
+          43.5,
+          100.5,
+          42
+        ],
+        "rotation": [
+          104,
+          97.5,
+          100.5,
+          42
+        ],
+        "scale": [
+          104,
+          154.5,
+          100.5,
+          42
+        ]
+      },
+      "notes": "Transform block starts 9 px higher. Values as in the book. The 「大きさ」 label wraps onto two lines with the macOS font, so the scale row sits 3 px lower than before."
+    },
+    {
+      "source": "assets/live/guide-water-choice.png",
+      "original": "resources/assets/xrift-studio/operation-guide/water-selected.png",
+      "originalSha256": "0fccd6511b04be383644a7ada6ffe59e134855fc49d9e3312cd10ee8e9c773cf",
+      "sha256": "237d16e6d85127e3670f732cfd7a8e1b755de4865a445c49c4995c067c8b4b61",
+      "viewport": [
+        1600,
+        1100
+      ],
+      "deviceScaleFactor": 1.5,
+      "cropPixels": [
+        1276,
+        820,
+        1653,
+        1156
+      ],
+      "previousCropPixels": [
+        1276,
+        820,
+        1653,
+        1156
+      ],
+      "status": "unchanged-layout",
+      "targetsInCrop": {
+        "card": [
+          10.48,
+          10.88,
+          357.49,
+          314.88
+        ]
+      },
+      "notes": "Same rectangle, same card texts."
+    },
+    {
+      "source": "assets/live/guide-water-material.png",
+      "original": "resources/assets/xrift-studio/operation-guide/water-assigned.png",
+      "originalSha256": "35335d3227f72738cd897dac926756e637cd5618c980fa1d3ade4fbf3345898e",
+      "sha256": "e10c1f4879aa81799860b657c151a40456a39ce3a8dd5b2d1c5ba6be1129c02a",
+      "viewport": [
+        1600,
+        1100
+      ],
+      "deviceScaleFactor": 1.5,
+      "cropPixels": [
+        1946,
+        770,
+        2368,
+        871
+      ],
+      "previousCropPixels": [
+        1946,
+        730,
+        2368,
+        831
+      ],
+      "status": "shifted",
+      "targetsInCrop": {
+        "material": [
+          61,
+          45.25,
+          307.5,
+          42
+        ]
+      },
+      "notes": "Material row is 40 px lower because the Collision buttons above wrap onto two rows (macOS font). Same label."
+    },
+    {
+      "source": "assets/live/guide-water-collision.png",
+      "original": "resources/assets/xrift-studio/operation-guide/water-assigned.png",
+      "originalSha256": "35335d3227f72738cd897dac926756e637cd5618c980fa1d3ade4fbf3345898e",
+      "sha256": "7b930f318c1cf21e6c7cbf4c9c624487b5d450155111f4c470e31a55bad48296",
+      "viewport": [
+        1600,
+        1100
+      ],
+      "deviceScaleFactor": 1.5,
+      "cropPixels": [
+        1946,
+        399,
+        2368,
+        498
+      ],
+      "previousCropPixels": [
+        1946,
+        402,
+        2368,
+        501
+      ],
+      "status": "shifted",
+      "targetsInCrop": {
+        "remove": [
+          247.21,
+          45,
+          62.77,
+          39
+        ],
+        "collision": [
+          10,
+          9,
+          73.01,
+          24
+        ]
+      },
+      "notes": "Crop moved 3 px up. 「外す」 is at x=247 in the crop (was 229) because the first button is wider with the macOS font. With the macOS font the third Collision button 「これだけにする」 wraps onto a second row; only its top edge is visible at the bottom of the crop."
+    },
+    {
+      "source": "assets/live/guide-light-rotation.png",
+      "original": "resources/assets/xrift-studio/operation-guide/light-rotation.png",
+      "originalSha256": "ddc89608faf7d65f5887d26c8b3c8c039225a2466a359d4ba70c0904fd507e4e",
+      "sha256": "4ef3d2f559914a4577c39a8cdba57f7aa4ab6bf6e6a524a709db4d07d057235b",
+      "viewport": [
+        1600,
+        1100
+      ],
+      "deviceScaleFactor": 1.5,
+      "cropPixels": [
+        1942,
+        141,
+        2378,
+        245
+      ],
+      "previousCropPixels": [
+        1942,
+        150,
+        2378,
+        254
+      ],
+      "status": "shifted",
+      "targetsInCrop": {
+        "x": [
+          104,
+          46.5,
+          100.5,
+          42
+        ],
+        "y": [
+          213.5,
+          46.5,
+          100.5,
+          42
+        ],
+        "z": [
+          323,
+          46.5,
+          100.5,
+          42
+        ]
+      },
+      "notes": "Transform block starts 9 px higher. Same values."
+    },
+    {
+      "source": "assets/live/guide-light-color.png",
+      "original": "resources/assets/xrift-studio/operation-guide/light-color.png",
+      "originalSha256": "5ce606700c88658eb6c0171df6c115e829d52f0bdca5058820be30df564852c5",
+      "sha256": "9f2b57a6d34d96843078ce719f0715ed28ee668298852972723f4b384a714740",
+      "viewport": [
+        1600,
+        1100
+      ],
+      "deviceScaleFactor": 1.5,
+      "cropPixels": [
+        1942,
+        594,
+        2378,
+        761
+      ],
+      "previousCropPixels": [
+        1942,
+        598,
+        2378,
+        765
+      ],
+      "status": "shifted",
+      "targetsInCrop": {
+        "color": [
+          243.5,
+          42,
+          180,
+          48
+        ],
+        "intensity": [
+          285.5,
+          102,
+          138,
+          48
+        ]
+      },
+      "notes": "Crop moved 4 px up. With the macOS font the label 「Light Type（ライトの種類）」 above wraps onto two lines (visible at the top edge)."
+    },
+    {
+      "source": "assets/live/guide-terrain-collider.png",
+      "original": "resources/assets/xrift-studio/operation-guide/terrain-collision.png",
+      "originalSha256": "f172eef654b54407c33ff5e4343a46c8194503b07959c6dba6f3f6d5315fc117",
+      "sha256": "df9b17ff07cb615ec8be7721a1854645caa35c40629b5c54370f8a3018672f19",
+      "viewport": [
+        1600,
+        1100
+      ],
+      "deviceScaleFactor": 1.5,
+      "cropPixels": [
+        1942,
+        549,
+        2378,
+        675
+      ],
+      "previousCropPixels": [
+        1942,
+        543,
+        2378,
+        669
+      ],
+      "status": "shifted",
+      "targetsInCrop": {
+        "collision": [
+          308.68,
+          39,
+          114.82,
+          24
+        ],
+        "label": [
+          14,
+          39,
+          73.01,
+          24
+        ]
+      },
+      "notes": "Crop moved 6 px down. 「Mesh Collider」 value at the same place. With the macOS font the third Collision button 「これだけにする」 wraps onto a second row; only its top edge is visible at the bottom of the crop."
+    },
+    {
+      "source": "assets/live/guide-play-button.png",
+      "original": "resources/assets/xrift-studio/operation-guide/editor-baseline.png",
+      "originalSha256": "424a8c76a7fb1f1932a66325b83b3ab94357db732c77ac7912bb5494f0578caf",
+      "sha256": "4ba56fb73a108d55df0db886c6c7b80f5f8048eae0e237b23abc3cfe74b64f2e",
+      "viewport": [
+        1600,
+        1100
+      ],
+      "deviceScaleFactor": 1.5,
+      "cropPixels": [
+        735,
+        84,
+        891,
+        142
+      ],
+      "previousCropPixels": [
+        765,
+        84,
+        921,
+        142
+      ],
+      "status": "shifted",
+      "targetsInCrop": {
+        "2 シーン": [
+          -457.5,
+          0,
+          1642.5,
+          1174.5
+        ],
+        "Play": [
+          20.88,
+          5.25,
+          120,
+          42
+        ]
+      },
+      "notes": "The scene toolbar buttons start 30 px further left (narrower labels with the macOS font). Same button."
+    },
+    {
+      "source": "assets/live/guide-walk-view.png",
+      "original": "resources/assets/xrift-studio/operation-guide/play-current.png",
+      "originalSha256": "b553a541e300ca534155f9f21cb1acd8a182f4f65b394dfe95bef828f6b47c97",
+      "sha256": "f764672078ed5ea8689fe9c3e5166e5e21dd85f6f7f44e5fd2ce5b686f0f4c4b",
+      "viewport": [
+        1600,
+        1100
+      ],
+      "deviceScaleFactor": 1.5,
+      "cropPixels": [
+        285,
+        352,
+        1905,
+        1250
+      ],
+      "previousCropPixels": [
+        285,
+        352,
+        1905,
+        1250
+      ],
+      "status": "unchanged-layout",
+      "targetsInCrop": {
+        "ベンチまで歩いて確認": [
+          -7.5,
+          -214,
+          1642.5,
+          1120.5
+        ]
+      },
+      "notes": "Same rectangle, but the picture inside is a different scene: the old capture came from an older project (spawn at Z=24, bench at the water edge). The new one follows the manuscript (spawn 0 / 4.1 / 18, then W towards the bench at Z=25): the bench stands on grass and sits higher in the frame, roughly x 290–1330, y 380–898 in the crop (old callout box: x 255–1335, y 515–884). The Play view was not clicked because headless Chromium refuses the mouse capture."
+    },
+    {
+      "source": "assets/live/guide-stop-button.png",
+      "original": "resources/assets/xrift-studio/operation-guide/play-current.png",
+      "originalSha256": "b553a541e300ca534155f9f21cb1acd8a182f4f65b394dfe95bef828f6b47c97",
+      "sha256": "5f2cf513862b5b01bcca06bfe841e6a2259364c518c5d4637ba8c54c61a64496",
+      "viewport": [
+        1600,
+        1100
+      ],
+      "deviceScaleFactor": 1.5,
+      "cropPixels": [
+        742,
+        81,
+        892,
+        146
+      ],
+      "previousCropPixels": [
+        772,
+        81,
+        922,
+        146
+      ],
+      "status": "shifted",
+      "targetsInCrop": {
+        "stop": [
+          13.88,
+          8.25,
+          120,
+          42
+        ],
+        "ベンチまで歩いて確認": [
+          -464.5,
+          57,
+          1642.5,
+          1120.5
+        ]
+      },
+      "notes": "The scene toolbar starts 30 px further left. Same button."
+    },
+    {
+      "source": "assets/live/guide-scene-settings-button.png",
+      "original": "resources/assets/xrift-studio/operation-guide/publication-metadata.png",
+      "originalSha256": "d4df05610accb3c0c8b70f11322b4294a1a734547bf3ec42d84bd2d1fa350907",
+      "sha256": "9d9aa5a64ef09edcd453c7435becd02ff309104644eb8796df3d817949fb122b",
+      "viewport": [
+        1600,
+        1100
+      ],
+      "deviceScaleFactor": 1.5,
+      "cropPixels": [
+        51,
+        1581,
+        129,
+        1650
+      ],
+      "previousCropPixels": [
+        0,
+        1581,
+        78,
+        1650
+      ],
+      "status": "ui-changed",
+      "targetsInCrop": {
+        "settings": [
+          12,
+          15,
+          48,
+          48
+        ]
+      },
+      "notes": "A new light-bake button (lightbulb, 「ライトベイクを開く」, since v1.0.20) now comes first in the bottom-left corner; the gear moved 51 px to the right. Crop moved with it, so the gear is at the same place in the crop and the lightbulb is cut off at the left edge."
+    },
+    {
+      "source": "assets/live/guide-publication-fields.png",
+      "original": "resources/assets/xrift-studio/operation-guide/publication-metadata.png",
+      "originalSha256": "d4df05610accb3c0c8b70f11322b4294a1a734547bf3ec42d84bd2d1fa350907",
+      "sha256": "5bd89138fcfcecc010ea3464ec4fb2cf0d025c26cbc3c1e0a9559f433977d3f0",
+      "viewport": [
+        1600,
+        1100
+      ],
+      "deviceScaleFactor": 1.5,
+      "cropPixels": [
+        1941,
+        158,
+        2378,
+        484
+      ],
+      "previousCropPixels": [
+        1941,
+        158,
+        2378,
+        484
+      ],
+      "status": "unchanged-layout",
+      "targetsInCrop": {
+        "title": [
+          18,
+          68.5,
+          403.5,
+          51
+        ],
+        "description": [
+          18,
+          164.5,
+          403.5,
+          147
+        ]
+      },
+      "notes": "Same rectangle; the Inspector was scrolled with the wheel so 「ワールド名」 sits right under the breadcrumb, as before. The breadcrumb reads 「ベンチへ戻る」 (entity name from the manuscript; old project: 「海辺のベンチへ戻る」). The description wraps after 「…そばで休」 with the macOS font."
+    },
+    {
+      "source": "assets/live/guide-publish-open.png",
+      "original": "resources/assets/xrift-studio/operation-guide/bench-view-current.png",
+      "originalSha256": "1e49f73a2ca9a8e2f17286e8abc86dcc58f721fd818aa89d58c53ed03fb593a0",
+      "sha256": "8213c0e6d25aef13136d1c2c32aeee86d30b82a10f706211091ffffd7d12602f",
+      "viewport": [
+        1600,
+        1100
+      ],
+      "deviceScaleFactor": 1.5,
+      "cropPixels": [
+        2216,
+        6,
+        2396,
+        75
+      ],
+      "previousCropPixels": [
+        2220,
+        6,
+        2400,
+        75
+      ],
+      "status": "shifted",
+      "targetsInCrop": {
+        "XRiftへ公開": [
+          4.19,
+          11.25,
+          161.81,
+          48
+        ]
+      },
+      "notes": "Button is 162 px wide (was 154, font). Crop moved 4 px left to keep it centred; button at x=4.2 in the crop (was 7.6)."
+    },
+    {
+      "source": "assets/live/guide-publish-capture.png",
+      "original": "resources/assets/xrift-studio/operation-guide/publish-browser-overview.png",
+      "originalSha256": "578a60e77419c3ad0116dcdd0e52b521da1f5ab87aa77fb3b52809ba79d2a513",
+      "sha256": "ebc3b9b1a5e853642bd27686e46beb22630dcfb0e1aaa511bb431797bbd25f82",
+      "viewport": [
+        1600,
+        1100
+      ],
+      "deviceScaleFactor": 1.5,
+      "cropPixels": [
+        837,
+        885,
+        1191,
+        970
+      ],
+      "previousCropPixels": [
+        837,
+        885,
+        1191,
+        970
+      ],
+      "status": "unchanged-layout",
+      "targetsInCrop": {
+        "capture": [
+          10.5,
+          12.75,
+          175.1,
+          60
+        ],
+        "dialog": [
+          -21,
+          -592.5,
+          768,
+          1065
+        ]
+      },
+      "notes": "Same rectangle; 「シーンから撮影」 and 「画像を変更」 (after the thumbnail was taken). Buttons are wider with the macOS font (capture button 175 px, was 155)."
+    },
+    {
+      "source": "assets/live/guide-publish-key.png",
+      "original": "resources/assets/xrift-studio/operation-guide/publish-browser-controls.png",
+      "originalSha256": "578a60e77419c3ad0116dcdd0e52b521da1f5ab87aa77fb3b52809ba79d2a513",
+      "sha256": "b9f9c1711193b98a619a364ced833091c7f68d6114458f46d967581d4552b202",
+      "viewport": [
+        1600,
+        1100
+      ],
+      "deviceScaleFactor": 1.5,
+      "cropPixels": [
+        832,
+        966,
+        1568,
+        1191
+      ],
+      "previousCropPixels": [
+        832,
+        966,
+        1568,
+        1191
+      ],
+      "status": "ui-changed",
+      "targetsInCrop": {
+        "settings": [
+          571.32,
+          41.25,
+          149.18,
+          24
+        ],
+        "key": [
+          15.5,
+          77.25,
+          627,
+          66
+        ],
+        "dialog": [
+          -16,
+          -673.5,
+          768,
+          1065
+        ]
+      },
+      "notes": "The help text under the key field changed (v1.0.21): now 「XRiftの設定画面でwrite:worlds権限を付けて発行してください。キーはプロジェクトデータやブラウザのローカル領域には保存されません。」 (was 「…XRift StudioはキーをプロジェクトやWeb Storageに保存しません。」). Field, 「設定画面で取得」 link and eye button are at the same places. The key field is empty."
+    },
+    {
+      "source": "assets/live/guide-publish-send.png",
+      "original": "resources/assets/xrift-studio/operation-guide/publish-browser-controls.png",
+      "originalSha256": "578a60e77419c3ad0116dcdd0e52b521da1f5ab87aa77fb3b52809ba79d2a513",
+      "sha256": "17f035e4cd7e8ad80d2c70224ddf4369ba025efecba1316b374f88fba63672c3",
+      "viewport": [
+        1600,
+        1100
+      ],
+      "deviceScaleFactor": 1.5,
+      "cropPixels": [
+        1251,
+        1244,
+        1569,
+        1366
+      ],
+      "previousCropPixels": [
+        1302,
+        1254,
+        1569,
+        1356
+      ],
+      "status": "shifted",
+      "targetsInCrop": {
+        "upload": [
+          19.85,
+          34,
+          281.65,
+          60
+        ],
+        "dialog": [
+          -435,
+          -961.5,
+          768,
+          1065
+        ]
+      },
+      "notes": "SIZE CHANGED: 318x102 (was 267x102). 「ワールドをアップロード」 is 282 px wide with the macOS font (was 230) and no longer fits in a 267 px crop. Crop widened to the left; the button is at (19.8, 24) 281.6x60 in the crop (was (20.1, 24) 230.4x60). The button was not pressed. Re-cropped 10 px taller on each side so the picture keeps the old 267:102 proportion of its frame."
+    },
+    {
+      "source": "assets/live/beginner-set-category.png",
+      "original": "resources/assets/xrift-studio/beginner-review/fresh-bench-store.png",
+      "originalSha256": "a37af6522347fcd7989af2959bb0776d2ed1087a4f4f9b8f58df935c57b1452a",
+      "sha256": "5e09057fbadfb93514faf9fa71e645459ca3bdd95e8b416863312c269ae97eda",
+      "viewport": [
+        1600,
+        1100
+      ],
+      "deviceScaleFactor": 1.5,
+      "cropPixels": [
+        214,
+        846,
+        519,
+        977
+      ],
+      "previousCropPixels": [
+        214,
+        846,
+        519,
+        977
+      ],
+      "status": "unchanged-layout",
+      "targetsInCrop": {
+        "category": [
+          9.5,
+          9,
+          286.5,
+          113.25
+        ]
+      },
+      "notes": "Same rectangle, same texts (the description wraps one character later)."
+    },
+    {
+      "source": "assets/live/beginner-bench-store.png",
+      "original": "resources/assets/xrift-studio/beginner-review/fresh-bench-store.png",
+      "originalSha256": "a37af6522347fcd7989af2959bb0776d2ed1087a4f4f9b8f58df935c57b1452a",
+      "sha256": "7124490f18f67b7676bf90442d189064cf90ce182d12420e592fc37cdf8c52de",
+      "viewport": [
+        1600,
+        1100
+      ],
+      "deviceScaleFactor": 1.5,
+      "cropPixels": [
+        534,
+        438,
+        879,
+        507
+      ],
+      "previousCropPixels": [
+        534,
+        438,
+        879,
+        507
+      ],
+      "status": "unchanged-layout",
+      "targetsInCrop": {
+        "ベンチを検索": [
+          7.5,
+          7.5,
+          685.5,
+          54
+        ]
+      },
+      "notes": "Same rectangle; search box with 「ベンチ」."
+    },
+    {
+      "source": "assets/live/beginner-bench-add.png",
+      "original": "resources/assets/xrift-studio/beginner-review/fresh-bench-store.png",
+      "originalSha256": "a37af6522347fcd7989af2959bb0776d2ed1087a4f4f9b8f58df935c57b1452a",
+      "sha256": "d216cf8a5ab272d411aa87278541225cb5cb4058f8cfe24f83635958e1ee5fb1",
+      "viewport": [
+        1600,
+        1100
+      ],
+      "deviceScaleFactor": 1.5,
+      "cropPixels": [
+        1538,
+        1238,
+        2180,
+        1316
+      ],
+      "previousCropPixels": [
+        1538,
+        1178,
+        2180,
+        1256
+      ],
+      "status": "shifted",
+      "targetsInCrop": {
+        "add": [
+          14.5,
+          14.5,
+          612,
+          48
+        ]
+      },
+      "notes": "Button is 60 px lower because the detail text wraps onto more lines with the macOS font. Same label."
+    },
+    {
+      "source": "assets/live/beginner-tree-choice.png",
+      "original": "resources/assets/xrift-studio/beginner-review/fresh-tree-store.png",
+      "originalSha256": "e5557a607698d3ba968f57a6ab2a375dbcaa4168ca0e4fcda415f2d504913c03",
+      "sha256": "47fadf1c60a3ef75a5f4f233ffd7c71e4cb6b2462e91ac2a10b25d1fb8e43c2e",
+      "viewport": [
+        1600,
+        1100
+      ],
+      "deviceScaleFactor": 1.5,
+      "cropPixels": [
+        780,
+        711,
+        1024,
+        935
+      ],
+      "previousCropPixels": [
+        780,
+        711,
+        1024,
+        935
+      ],
+      "status": "unchanged-layout",
+      "targetsInCrop": {
+        "木のカード": [
+          7.88,
+          -138,
+          228.38,
+          354.61
+        ]
+      },
+      "notes": "Same rectangle (lower part of the 「木」 card). Description wraps differently: 「高さ約3mの木です。/ 根元から枝先に向か…」."
+    },
+    {
+      "source": "assets/live/beginner-tree-add.png",
+      "original": "resources/assets/xrift-studio/beginner-review/fresh-tree-store.png",
+      "originalSha256": "e5557a607698d3ba968f57a6ab2a375dbcaa4168ca0e4fcda415f2d504913c03",
+      "sha256": "0e18f194ec99b658e6996b53b710f2e9bb716558bc33c32da7bddc9c17234fcb",
+      "viewport": [
+        1600,
+        1100
+      ],
+      "deviceScaleFactor": 1.5,
+      "cropPixels": [
+        1538,
+        1238,
+        2180,
+        1316
+      ],
+      "previousCropPixels": [
+        1538,
+        1214,
+        2180,
+        1292
+      ],
+      "status": "shifted",
+      "targetsInCrop": {
+        "add": [
+          14.5,
+          14.5,
+          612,
+          48
+        ]
+      },
+      "notes": "Button is 24 px lower (text wrapping in the detail panel). Same label."
+    },
+    {
+      "source": "assets/live/beginner-tree-duplicate.png",
+      "original": "resources/assets/xrift-studio/beginner-review/fresh-tree-duplicate.png",
+      "originalSha256": "02974e101dd1474bc37049826de915f07e4c6044f311a312bbb98d740015f606",
+      "sha256": "aa69fe9e4f3f5aed0a024b5845002601fa7498f71ec57ea67102660feef36077",
+      "viewport": [
+        1600,
+        1100
+      ],
+      "deviceScaleFactor": 1.5,
+      "cropPixels": [
+        114,
+        646,
+        504,
+        703
+      ],
+      "previousCropPixels": [
+        128,
+        646,
+        518,
+        703
+      ],
+      "status": "shifted",
+      "targetsInCrop": {
+        "duplicate": [
+          10.5,
+          10.25,
+          369,
+          36
+        ],
+        "menu": [
+          3,
+          -155.5,
+          384,
+          416.25
+        ]
+      },
+      "notes": "The context menu opens 14 px further left. Shortcut labels read Cmd+… instead of Ctrl+… because the capture ran on macOS (the app picks the label from navigator.platform)."
+    },
+    {
+      "source": "assets/live/beginner-bench-transform.png",
+      "original": "resources/assets/xrift-studio/beginner-review/fresh-bench-transform.png",
+      "originalSha256": "73d9ebf340fee4c55ad1293a94f53d5fb62d980e1aa84e1de89425526e9f26cb",
+      "sha256": "507be7bbd3c98c098e034ad5c1a06bea8cfe600db75422417844e5843d5788a1",
+      "viewport": [
+        1600,
+        1100
+      ],
+      "deviceScaleFactor": 1.5,
+      "cropPixels": [
+        1935,
+        296,
+        2385,
+        534
+      ],
+      "previousCropPixels": [
+        1935,
+        296,
+        2385,
+        534
+      ],
+      "status": "unchanged-layout",
+      "targetsInCrop": {
+        "x": [
+          111,
+          17.5,
+          100.5,
+          42
+        ],
+        "y": [
+          220.5,
+          17.5,
+          100.5,
+          42
+        ],
+        "z": [
+          330,
+          17.5,
+          100.5,
+          42
+        ],
+        "rotation": [
+          220.5,
+          71.5,
+          100.5,
+          42
+        ],
+        "scale": [
+          111,
+          128.5,
+          100.5,
+          42
+        ]
+      },
+      "notes": "Same rectangle; values 0 / 4 / 25, 0 / 180 / 0, 1.4. The 「大きさ」 label wraps onto two lines with the macOS font, so the scale row sits 3 px lower than before. The old capture showed a focus ring on the rotation Z label; the new one has none."
+    },
+    {
+      "source": "assets/live/beginner-terrain-brush.png",
+      "original": "resources/assets/xrift-studio/beginner-review/fresh-terrain-brush.png",
+      "originalSha256": "4284b4fe361a5260d719c0aaadcfa45864f7ac26aebec184c34b3e867ec01ac9",
+      "sha256": "ef940015bea786c833f0621489c36f7f60d7366061a10834bf74c3187480fbc3",
+      "viewport": [
+        1600,
+        1100
+      ],
+      "deviceScaleFactor": 1.5,
+      "cropPixels": [
+        1935,
+        1030,
+        2385,
+        1274
+      ],
+      "previousCropPixels": [
+        1935,
+        892,
+        2385,
+        1136
+      ],
+      "status": "shifted",
+      "targetsInCrop": {
+        "radius": [
+          250.5,
+          23,
+          180,
+          48
+        ],
+        "strength": [
+          250.5,
+          83,
+          180,
+          48
+        ],
+        "height": [
+          250.5,
+          143,
+          180,
+          48
+        ],
+        "softness": [
+          250.5,
+          209,
+          180,
+          12
+        ]
+      },
+      "notes": "The Terrain block is 138 px lower in the Inspector (taller content above, macOS font). Same fields and values at the same places in the crop."
+    },
+    {
+      "source": "assets/live/beginner-terrain-apply.png",
+      "original": "resources/assets/xrift-studio/beginner-review/fresh-terrain-brush.png",
+      "originalSha256": "4284b4fe361a5260d719c0aaadcfa45864f7ac26aebec184c34b3e867ec01ac9",
+      "sha256": "949ffb4f735f29dccdc5ac347c1133b1c682f11ae16796f217ea6db39fc4806b",
+      "viewport": [
+        1600,
+        1100
+      ],
+      "deviceScaleFactor": 1.5,
+      "cropPixels": [
+        1958,
+        1301,
+        2364,
+        1493
+      ],
+      "previousCropPixels": [
+        1958,
+        1163,
+        2364,
+        1355
+      ],
+      "status": "shifted",
+      "targetsInCrop": {
+        "x": [
+          214,
+          12.25,
+          180,
+          48
+        ],
+        "z": [
+          214,
+          72.25,
+          180,
+          48
+        ],
+        "apply": [
+          11.5,
+          132.25,
+          382.5,
+          48
+        ]
+      },
+      "notes": "138 px lower, same fields at the same places in the crop. The picture was taken right after pressing 「この位置へ適用」, as before, but the button shows no focus ring (the old capture had one)."
+    },
+    {
+      "source": "assets/live/beginner-spawn.png",
+      "original": "resources/assets/xrift-studio/beginner-review/fresh-spawn.png",
+      "originalSha256": "97419233286951aef2b6b591ae1995651995399d50942cae14ea25ae8d352eb9",
+      "sha256": "427859cd9bf4be98ca87895cece66d628c3bd492f2f376d0c44c0260540e3123",
+      "viewport": [
+        1600,
+        1100
+      ],
+      "deviceScaleFactor": 1.5,
+      "cropPixels": [
+        1935,
+        296,
+        2385,
+        534
+      ],
+      "previousCropPixels": [
+        1935,
+        296,
+        2385,
+        534
+      ],
+      "status": "unchanged-layout",
+      "targetsInCrop": {
+        "x": [
+          111,
+          17.5,
+          100.5,
+          42
+        ],
+        "y": [
+          220.5,
+          17.5,
+          100.5,
+          42
+        ],
+        "z": [
+          330,
+          17.5,
+          100.5,
+          42
+        ],
+        "rotation": [
+          220.5,
+          71.5,
+          100.5,
+          42
+        ]
+      },
+      "notes": "Same rectangle; values 0 / 4.1 / 18 and 0 / 180 / 0. The 「大きさ」 label wraps onto two lines with the macOS font, so the scale row sits 3 px lower than before. The old capture showed a focus ring on the scale-lock button; the new one does not."
+    },
+    {
+      "source": "assets/live/beginner-walk-view.png",
+      "original": "resources/assets/xrift-studio/beginner-review/fresh-play-start.png",
+      "originalSha256": "ccbdec1061c329a346c812b200033fdc892b7e789625152d93f49e4959643dbe",
+      "sha256": "b894cfe4d595aa69fff85fc1061e0c98fd4862b0c007ab9341d639a07e511d09",
+      "viewport": [
+        1600,
+        1100
+      ],
+      "deviceScaleFactor": 1.5,
+      "cropPixels": [
+        285,
+        300,
+        1905,
+        1260
+      ],
+      "previousCropPixels": [
+        285,
+        300,
+        1905,
+        1260
+      ],
+      "status": "unchanged-layout",
+      "targetsInCrop": {
+        "scene": [
+          -7.5,
+          -162,
+          1642.5,
+          1120.5
+        ]
+      },
+      "notes": "Same rectangle; the Play view at the start position looks the same as the old capture (bench straight ahead on the flat ground)."
+    },
+    {
+      "source": "assets/live/beginner-reference.png",
+      "original": "resources/assets/xrift-studio/beginner-review/fresh-reference.png",
+      "originalSha256": "41477b79ffa035efadf442680e8ce5da27f872f3ca41bcfc284c6c995cc29d53",
+      "sha256": "60501b2899c5cbd30cb82338725817414b4481ecaba86cb8a840d03bfc5cb177",
+      "viewport": [
+        1600,
+        1100
+      ],
+      "deviceScaleFactor": 1.5,
+      "cropPixels": [
+        278,
+        285,
+        1912,
+        1178
+      ],
+      "previousCropPixels": [
+        278,
+        285,
+        1912,
+        1178
+      ],
+      "status": "unchanged-layout",
+      "targetsInCrop": {
+        "scene": [
+          -0.5,
+          -147,
+          1642.5,
+          1120.5
+        ]
+      },
+      "notes": "Same rectangle; bench between the two trees, taken in Play with the SpawnPoint temporarily at Z=11 as in the old capture. By eye the bench legs and tree roots are within a few pixels of the old picture (not measured)."
+    },
+    {
+      "source": "assets/live/rabbit-store-color-field.png",
+      "original": "resources/assets/xrift-studio/transparent-textures/box-pink-full.png",
+      "originalSha256": "0ee43ac1f8032dd84d2bb665a4fb9c4d1d7d6de319be5aef8256eeb096b4dcfa",
+      "sha256": "56c7cfeec27b19c66c892ea708dfc1e1785f7f549fb785c9df3ac9e7be818e1d",
+      "viewport": [
+        1440,
+        1000
+      ],
+      "deviceScaleFactor": 1.5,
+      "cropPixels": [
+        1700,
+        1085,
+        2140,
+        1128
+      ],
+      "previousCropPixels": [
+        1700,
+        1062,
+        2140,
+        1105
+      ],
+      "status": "shifted",
+      "targetsInCrop": {
+        "color": [
+          374.5,
+          1,
+          54,
+          42
+        ],
+        "colorRow": [
+          290.48,
+          1,
+          138.02,
+          42
+        ]
+      },
+      "notes": "The Base Color RGB row is 23 px lower in the material Inspector. Colour swatch at the same place in the crop; value #e8a1b5."
+    },
+    {
+      "source": "assets/live/rabbit-store-pink-box.png",
+      "original": "resources/assets/xrift-studio/transparent-textures/box-pink-full.png",
+      "originalSha256": "0ee43ac1f8032dd84d2bb665a4fb9c4d1d7d6de319be5aef8256eeb096b4dcfa",
+      "sha256": "db49ee25e6b873bbb38f975d39041e0062e784b5db4f9bbb1acdfbbdecc713fa",
+      "viewport": [
+        1440,
+        1000
+      ],
+      "deviceScaleFactor": 1.5,
+      "cropPixels": [
+        594,
+        320,
+        1349,
+        1050
+      ],
+      "previousCropPixels": [
+        610,
+        320,
+        1365,
+        1050
+      ],
+      "status": "shifted",
+      "targetsInCrop": {
+        "scene": [
+          -316.5,
+          -182,
+          1402.5,
+          970.5
+        ]
+      },
+      "notes": "Crop moved 16 px left so the 「フォーカス中: Box」 notice (wider with the macOS font) stays out of the corner; the box is 16 px further right in the crop. The floor grid is drawn on top of the Plane in this capture (ANGLE Metal on Apple M1); the old capture shows no grid lines on the floor. The grid code is identical in v1.0.16 and v1.0.22."
+    },
+    {
+      "source": "assets/live/rabbit-store-provider.png",
+      "original": "resources/assets/xrift-studio/transparent-textures/rabbit-store-full.png",
+      "originalSha256": "3d2fff065f6f35da441277953a8aeef212628a41749306f78ecbccb3c59f3c1d",
+      "sha256": "389d48ef79f9bdfb767da780bdcf58eecb0255571216f8e447862fce87759176",
+      "viewport": [
+        1440,
+        1000
+      ],
+      "deviceScaleFactor": 1.5,
+      "cropPixels": [
+        12,
+        574,
+        304,
+        717
+      ],
+      "previousCropPixels": [
+        12,
+        574,
+        304,
+        717
+      ],
+      "status": "unchanged-layout",
+      "targetsInCrop": {
+        "provider": [
+          1.5,
+          26,
+          286.5,
+          113.25
+        ]
+      },
+      "notes": "Same rectangle (taken from the store dialog picture). Same texts; the description wraps one word earlier."
+    },
+    {
+      "source": "assets/live/rabbit-store-card.png",
+      "original": "resources/assets/xrift-studio/transparent-textures/rabbit-store-full.png",
+      "originalSha256": "3d2fff065f6f35da441277953a8aeef212628a41749306f78ecbccb3c59f3c1d",
+      "sha256": "6dfbff00e9777fab8b0507a587c3d45b38ebff25e9ef9c41e4c643dde8341b37",
+      "viewport": [
+        1440,
+        1000
+      ],
+      "deviceScaleFactor": 1.5,
+      "cropPixels": [
+        332,
+        245,
+        547,
+        460
+      ],
+      "previousCropPixels": [
+        332,
+        245,
+        547,
+        460
+      ],
+      "status": "unchanged-layout",
+      "targetsInCrop": {
+        "card": [
+          -0.5,
+          -0.5,
+          214.5,
+          297
+        ]
+      },
+      "notes": "Same rectangle, same card."
+    },
+    {
+      "source": "assets/live/rabbit-store-add.png",
+      "original": "resources/assets/xrift-studio/transparent-textures/rabbit-store-add-full.png",
+      "originalSha256": "1ae6a84a7c792967caad8580aab901a8dfca978fb6beb8b5326166613d9f43f4",
+      "sha256": "c5a3c2ec78c030e9dc4b46fbc2da6eaffc6eaa8522f23e0c748b658e88d9aec4",
+      "viewport": [
+        1440,
+        1000
+      ],
+      "deviceScaleFactor": 1.5,
+      "cropPixels": [
+        1507,
+        1053,
+        1958,
+        1118
+      ],
+      "previousCropPixels": [
+        1507,
+        1053,
+        1958,
+        1118
+      ],
+      "status": "unchanged-layout",
+      "targetsInCrop": {
+        "add": [
+          0.5,
+          1.13,
+          447,
+          60
+        ]
+      },
+      "notes": "Same rectangle, same label."
+    },
+    {
+      "source": "assets/live/rabbit-store-transform.png",
+      "original": "resources/assets/xrift-studio/transparent-textures/rabbit-assigned-full.png",
+      "originalSha256": "cea4e0ae7a05273edb709a12e17dfc942dde9537462e6ec17a68bf4fa4c86ada",
+      "sha256": "e04b02668bbdf05fdaf89bb7f92579b75e7a8e43c662582fbd87f0a6b10a5b47",
+      "viewport": [
+        1440,
+        1000
+      ],
+      "deviceScaleFactor": 1.5,
+      "cropPixels": [
+        1698,
+        245,
+        2143,
+        487
+      ],
+      "previousCropPixels": [
+        1698,
+        245,
+        2143,
+        487
+      ],
+      "status": "unchanged-layout",
+      "targetsInCrop": {
+        "transform": [
+          108,
+          68.5,
+          319.5,
+          153
+        ],
+        "position": [
+          108,
+          68.5,
+          319.5,
+          42
+        ]
+      },
+      "notes": "Same rectangle; values 2 / 1.1 / 0, 0 / 0 / 0, 2 / 2 / 1. The 「大きさ」 label wraps onto two lines with the macOS font, so the scale row sits 3 px lower than before."
+    },
+    {
+      "source": "assets/live/rabbit-store-material.png",
+      "original": "resources/assets/xrift-studio/transparent-textures/rabbit-assigned-full.png",
+      "originalSha256": "cea4e0ae7a05273edb709a12e17dfc942dde9537462e6ec17a68bf4fa4c86ada",
+      "sha256": "6d994393cc8b507930d64a905ad77b111f7f70a2d6fd4528dd058dd3c3888547",
+      "viewport": [
+        1440,
+        1000
+      ],
+      "deviceScaleFactor": 1.5,
+      "cropPixels": [
+        1712,
+        948,
+        2130,
+        1038
+      ],
+      "previousCropPixels": [
+        1712,
+        900,
+        2130,
+        990
+      ],
+      "status": "shifted",
+      "targetsInCrop": {
+        "material": [
+          55,
+          47.25,
+          307.5,
+          42
+        ]
+      },
+      "notes": "Material row is 48 px lower (wrapped 「大きさ」 label and Collision buttons above, macOS font). Same label 「うさぎ」."
+    },
+    {
+      "source": "assets/live/rabbit-store-result.png",
+      "original": "resources/assets/xrift-studio/transparent-textures/rabbit-assigned-full.png",
+      "originalSha256": "cea4e0ae7a05273edb709a12e17dfc942dde9537462e6ec17a68bf4fa4c86ada",
+      "sha256": "8fa83aafb34e5358b763fc6f8c24caa33953d35be6bf48fb6f4c0111faf87315",
+      "viewport": [
+        1440,
+        1000
+      ],
+      "deviceScaleFactor": 1.5,
+      "cropPixels": [
+        400,
+        260,
+        1500,
+        990
+      ],
+      "previousCropPixels": [
+        400,
+        260,
+        1500,
+        990
+      ],
+      "status": "unchanged-layout",
+      "targetsInCrop": {
+        "scene": [
+          -122.5,
+          -122,
+          1402.5,
+          970.5
+        ]
+      },
+      "notes": "Same rectangle; sign with the transparent rabbit in front of the pink Box. The camera angle after F differs slightly (the Box appears larger and closer to the sign). The floor grid is drawn on top of the Plane in this capture (ANGLE Metal on Apple M1); the old capture shows no grid lines on the floor. The grid code is identical in v1.0.16 and v1.0.22."
+    }
+  ]
+}

@@ -783,5 +783,6 @@
     "publicUploadPerformed": false
   },
   "accountPreparationAfter": "collider-spawn",
-  "readingOrder": "Create and play first, then register an XRift account before issuing an API key and publishing."
+  "readingOrder": "Create and play first, then register an XRift account before issuing an API key and publishing.",
+  "supersededBy": "studio-captures-2026-12-05.json (Studio 1.0.22 recapture; hashes and crop rectangles of the Studio screens in this file describe the 1.0.16 pictures)"
 }
