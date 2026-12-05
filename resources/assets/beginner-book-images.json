@@ -2,282 +2,6 @@
   {
     "id": "beginner-image-1",
     "kind": "image",
-    "name": "guide-instance-create",
-    "category": "XRift",
-    "description": "XRift入門書の実画面と公式素材",
-    "tags": [
-      "XRift",
-      "入門",
-      "実画面",
-      "image",
-      "screenshot",
-      "tutorial"
-    ],
-    "source": "assets/live/guide-instance-create.png",
-    "provenance": "resources/technical-book/studio-captures.json",
-    "assets": [
-      {
-        "source": "assets/live/guide-instance-create.png",
-        "path": ":/book/assets/live/guide-instance-create.png"
-      }
-    ]
-  },
-  {
-    "id": "beginner-image-2",
-    "kind": "image",
-    "name": "guide-instance-entry",
-    "category": "XRift",
-    "description": "XRift入門書の実画面と公式素材",
-    "tags": [
-      "XRift",
-      "入門",
-      "実画面",
-      "image",
-      "screenshot",
-      "tutorial"
-    ],
-    "source": "assets/live/guide-instance-entry.png",
-    "provenance": "resources/technical-book/studio-captures.json",
-    "assets": [
-      {
-        "source": "assets/live/guide-instance-entry.png",
-        "path": ":/book/assets/live/guide-instance-entry.png"
-      }
-    ]
-  },
-  {
-    "id": "beginner-image-3",
-    "kind": "image",
-    "name": "guide-instance-tab",
-    "category": "XRift",
-    "description": "XRift入門書の実画面と公式素材",
-    "tags": [
-      "XRift",
-      "入門",
-      "実画面",
-      "image",
-      "screenshot",
-      "tutorial"
-    ],
-    "source": "assets/live/guide-instance-tab.png",
-    "provenance": "resources/technical-book/studio-captures.json",
-    "assets": [
-      {
-        "source": "assets/live/guide-instance-tab.png",
-        "path": ":/book/assets/live/guide-instance-tab.png"
-      }
-    ]
-  },
-  {
-    "id": "beginner-image-4",
-    "kind": "image",
-    "name": "guide-review-approved",
-    "category": "XRift",
-    "description": "XRift入門書の実画面と公式素材",
-    "tags": [
-      "XRift",
-      "入門",
-      "実画面",
-      "image",
-      "screenshot",
-      "tutorial"
-    ],
-    "source": "assets/live/guide-review-approved.png",
-    "provenance": "resources/technical-book/studio-captures.json",
-    "assets": [
-      {
-        "source": "assets/live/guide-review-approved.png",
-        "path": ":/book/assets/live/guide-review-approved.png"
-      }
-    ]
-  },
-  {
-    "id": "beginner-image-5",
-    "kind": "image",
-    "name": "guide-review-current",
-    "category": "XRift",
-    "description": "XRift入門書の実画面と公式素材",
-    "tags": [
-      "XRift",
-      "入門",
-      "実画面",
-      "image",
-      "screenshot",
-      "tutorial"
-    ],
-    "source": "assets/live/guide-review-current.png",
-    "provenance": "resources/technical-book/studio-captures.json",
-    "assets": [
-      {
-        "source": "assets/live/guide-review-current.png",
-        "path": ":/book/assets/live/guide-review-current.png"
-      }
-    ]
-  },
-  {
-    "id": "beginner-image-6",
-    "kind": "image",
-    "name": "guide-review-tab",
-    "category": "XRift",
-    "description": "XRift入門書の実画面と公式素材",
-    "tags": [
-      "XRift",
-      "入門",
-      "実画面",
-      "image",
-      "screenshot",
-      "tutorial"
-    ],
-    "source": "assets/live/guide-review-tab.png",
-    "provenance": "resources/technical-book/studio-captures.json",
-    "assets": [
-      {
-        "source": "assets/live/guide-review-tab.png",
-        "path": ":/book/assets/live/guide-review-tab.png"
-      }
-    ]
-  },
-  {
-    "id": "beginner-image-7",
-    "kind": "image",
-    "name": "guide-same-instance",
-    "category": "XRift",
-    "description": "XRift入門書の実画面と公式素材",
-    "tags": [
-      "XRift",
-      "入門",
-      "実画面",
-      "image",
-      "screenshot",
-      "tutorial"
-    ],
-    "source": "assets/live/guide-same-instance.png",
-    "provenance": "resources/technical-book/studio-captures.json",
-    "assets": [
-      {
-        "source": "assets/live/guide-same-instance.png",
-        "path": ":/book/assets/live/guide-same-instance.png"
-      }
-    ]
-  },
-  {
-    "id": "beginner-image-8",
-    "kind": "image",
-    "name": "guide-world-listing",
-    "category": "XRift",
-    "description": "XRift入門書の実画面と公式素材",
-    "tags": [
-      "XRift",
-      "入門",
-      "実画面",
-      "image",
-      "screenshot",
-      "tutorial"
-    ],
-    "source": "assets/live/guide-world-listing.png",
-    "provenance": "resources/technical-book/studio-captures.json",
-    "assets": [
-      {
-        "source": "assets/live/guide-world-listing.png",
-        "path": ":/book/assets/live/guide-world-listing.png"
-      }
-    ]
-  },
-  {
-    "id": "beginner-image-9",
-    "kind": "image",
-    "name": "guide-world-settings-tab",
-    "category": "XRift",
-    "description": "XRift入門書の実画面と公式素材",
-    "tags": [
-      "XRift",
-      "入門",
-      "実画面",
-      "image",
-      "screenshot",
-      "tutorial"
-    ],
-    "source": "assets/live/guide-world-settings-tab.png",
-    "provenance": "resources/technical-book/studio-captures.json",
-    "assets": [
-      {
-        "source": "assets/live/guide-world-settings-tab.png",
-        "path": ":/book/assets/live/guide-world-settings-tab.png"
-      }
-    ]
-  },
-  {
-    "id": "beginner-image-10",
-    "kind": "image",
-    "name": "p10-add",
-    "category": "XRift",
-    "description": "XRift入門書の実画面と公式素材",
-    "tags": [
-      "XRift",
-      "入門",
-      "実画面",
-      "image",
-      "screenshot",
-      "tutorial"
-    ],
-    "source": "assets/live/p10-add.png",
-    "provenance": "resources/technical-book/studio-captures.json",
-    "assets": [
-      {
-        "source": "assets/live/p10-add.png",
-        "path": ":/book/assets/live/p10-add.png"
-      }
-    ]
-  },
-  {
-    "id": "beginner-image-11",
-    "kind": "image",
-    "name": "p10-board",
-    "category": "XRift",
-    "description": "XRift入門書の実画面と公式素材",
-    "tags": [
-      "XRift",
-      "入門",
-      "実画面",
-      "image",
-      "screenshot",
-      "tutorial"
-    ],
-    "source": "assets/live/p10-board.png",
-    "provenance": "resources/technical-book/studio-captures.json",
-    "assets": [
-      {
-        "source": "assets/live/p10-board.png",
-        "path": ":/book/assets/live/p10-board.png"
-      }
-    ]
-  },
-  {
-    "id": "beginner-image-12",
-    "kind": "image",
-    "name": "p10-card",
-    "category": "XRift",
-    "description": "XRift入門書の実画面と公式素材",
-    "tags": [
-      "XRift",
-      "入門",
-      "実画面",
-      "image",
-      "screenshot",
-      "tutorial"
-    ],
-    "source": "assets/live/p10-card.png",
-    "provenance": "resources/technical-book/studio-captures.json",
-    "assets": [
-      {
-        "source": "assets/live/p10-card.png",
-        "path": ":/book/assets/live/p10-card.png"
-      }
-    ]
-  },
-  {
-    "id": "beginner-image-13",
-    "kind": "image",
     "name": "p10-category",
     "category": "XRift",
     "description": "XRift入門書の実画面と公式素材",
@@ -299,9 +23,9 @@
     ]
   },
   {
-    "id": "beginner-image-14",
+    "id": "beginner-image-2",
     "kind": "image",
-    "name": "p10-material",
+    "name": "p10-copy-position",
     "category": "XRift",
     "description": "XRift入門書の実画面と公式素材",
     "tags": [
@@ -312,19 +36,19 @@
       "screenshot",
       "tutorial"
     ],
-    "source": "assets/live/p10-material.png",
+    "source": "assets/live/p10-copy-position.png",
     "provenance": "resources/technical-book/studio-captures.json",
     "assets": [
       {
-        "source": "assets/live/p10-material.png",
-        "path": ":/book/assets/live/p10-material.png"
+        "source": "assets/live/p10-copy-position.png",
+        "path": ":/book/assets/live/p10-copy-position.png"
       }
     ]
   },
   {
-    "id": "beginner-image-15",
+    "id": "beginner-image-3",
     "kind": "image",
-    "name": "p10-name",
+    "name": "p10-duplicate",
     "category": "XRift",
     "description": "XRift入門書の実画面と公式素材",
     "tags": [
@@ -335,19 +59,19 @@
       "screenshot",
       "tutorial"
     ],
-    "source": "assets/live/p10-name.png",
+    "source": "assets/live/p10-duplicate.png",
     "provenance": "resources/technical-book/studio-captures.json",
     "assets": [
       {
-        "source": "assets/live/p10-name.png",
-        "path": ":/book/assets/live/p10-name.png"
+        "source": "assets/live/p10-duplicate.png",
+        "path": ":/book/assets/live/p10-duplicate.png"
       }
     ]
   },
   {
-    "id": "beginner-image-16",
+    "id": "beginner-image-4",
     "kind": "image",
-    "name": "p10-numbers",
+    "name": "p10-house-add",
     "category": "XRift",
     "description": "XRift入門書の実画面と公式素材",
     "tags": [
@@ -358,19 +82,19 @@
       "screenshot",
       "tutorial"
     ],
-    "source": "assets/live/p10-numbers.png",
+    "source": "assets/live/p10-house-add.png",
     "provenance": "resources/technical-book/studio-captures.json",
     "assets": [
       {
-        "source": "assets/live/p10-numbers.png",
-        "path": ":/book/assets/live/p10-numbers.png"
+        "source": "assets/live/p10-house-add.png",
+        "path": ":/book/assets/live/p10-house-add.png"
       }
     ]
   },
   {
-    "id": "beginner-image-17",
+    "id": "beginner-image-5",
     "kind": "image",
-    "name": "p10-plane-menu",
+    "name": "p10-house-card",
     "category": "XRift",
     "description": "XRift入門書の実画面と公式素材",
     "tags": [
@@ -381,17 +105,109 @@
       "screenshot",
       "tutorial"
     ],
-    "source": "assets/live/p10-plane-menu.png",
+    "source": "assets/live/p10-house-card.png",
     "provenance": "resources/technical-book/studio-captures.json",
     "assets": [
       {
-        "source": "assets/live/p10-plane-menu.png",
-        "path": ":/book/assets/live/p10-plane-menu.png"
+        "source": "assets/live/p10-house-card.png",
+        "path": ":/book/assets/live/p10-house-card.png"
       }
     ]
   },
   {
-    "id": "beginner-image-18",
+    "id": "beginner-image-6",
+    "kind": "image",
+    "name": "p10-house-position",
+    "category": "XRift",
+    "description": "XRift入門書の実画面と公式素材",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "image",
+      "screenshot",
+      "tutorial"
+    ],
+    "source": "assets/live/p10-house-position.png",
+    "provenance": "resources/technical-book/studio-captures.json",
+    "assets": [
+      {
+        "source": "assets/live/p10-house-position.png",
+        "path": ":/book/assets/live/p10-house-position.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-7",
+    "kind": "image",
+    "name": "p10-house-rows",
+    "category": "XRift",
+    "description": "XRift入門書の実画面と公式素材",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "image",
+      "screenshot",
+      "tutorial"
+    ],
+    "source": "assets/live/p10-house-rows.png",
+    "provenance": "resources/technical-book/studio-captures.json",
+    "assets": [
+      {
+        "source": "assets/live/p10-house-rows.png",
+        "path": ":/book/assets/live/p10-house-rows.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-8",
+    "kind": "image",
+    "name": "p10-house-search",
+    "category": "XRift",
+    "description": "XRift入門書の実画面と公式素材",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "image",
+      "screenshot",
+      "tutorial"
+    ],
+    "source": "assets/live/p10-house-search.png",
+    "provenance": "resources/technical-book/studio-captures.json",
+    "assets": [
+      {
+        "source": "assets/live/p10-house-search.png",
+        "path": ":/book/assets/live/p10-house-search.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-9",
+    "kind": "image",
+    "name": "p10-house",
+    "category": "XRift",
+    "description": "XRift入門書の実画面と公式素材",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "image",
+      "screenshot",
+      "tutorial"
+    ],
+    "source": "assets/live/p10-house.png",
+    "provenance": "resources/technical-book/studio-captures.json",
+    "assets": [
+      {
+        "source": "assets/live/p10-house.png",
+        "path": ":/book/assets/live/p10-house.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-10",
     "kind": "image",
     "name": "p10-result",
     "category": "XRift",
@@ -414,9 +230,9 @@
     ]
   },
   {
-    "id": "beginner-image-19",
+    "id": "beginner-image-11",
     "kind": "image",
-    "name": "p11-bench-add",
+    "name": "p10-tree-add",
     "category": "XRift",
     "description": "XRift入門書の実画面と公式素材",
     "tags": [
@@ -427,19 +243,203 @@
       "screenshot",
       "tutorial"
     ],
-    "source": "assets/live/p11-bench-add.png",
+    "source": "assets/live/p10-tree-add.png",
     "provenance": "resources/technical-book/studio-captures.json",
     "assets": [
       {
-        "source": "assets/live/p11-bench-add.png",
-        "path": ":/book/assets/live/p11-bench-add.png"
+        "source": "assets/live/p10-tree-add.png",
+        "path": ":/book/assets/live/p10-tree-add.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-12",
+    "kind": "image",
+    "name": "p10-tree-card",
+    "category": "XRift",
+    "description": "XRift入門書の実画面と公式素材",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "image",
+      "screenshot",
+      "tutorial"
+    ],
+    "source": "assets/live/p10-tree-card.png",
+    "provenance": "resources/technical-book/studio-captures.json",
+    "assets": [
+      {
+        "source": "assets/live/p10-tree-card.png",
+        "path": ":/book/assets/live/p10-tree-card.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-13",
+    "kind": "image",
+    "name": "p10-tree-position",
+    "category": "XRift",
+    "description": "XRift入門書の実画面と公式素材",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "image",
+      "screenshot",
+      "tutorial"
+    ],
+    "source": "assets/live/p10-tree-position.png",
+    "provenance": "resources/technical-book/studio-captures.json",
+    "assets": [
+      {
+        "source": "assets/live/p10-tree-position.png",
+        "path": ":/book/assets/live/p10-tree-position.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-14",
+    "kind": "image",
+    "name": "p10-tree-rows",
+    "category": "XRift",
+    "description": "XRift入門書の実画面と公式素材",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "image",
+      "screenshot",
+      "tutorial"
+    ],
+    "source": "assets/live/p10-tree-rows.png",
+    "provenance": "resources/technical-book/studio-captures.json",
+    "assets": [
+      {
+        "source": "assets/live/p10-tree-rows.png",
+        "path": ":/book/assets/live/p10-tree-rows.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-15",
+    "kind": "image",
+    "name": "p11-bed-card",
+    "category": "XRift",
+    "description": "XRift入門書の実画面と公式素材",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "image",
+      "screenshot",
+      "tutorial"
+    ],
+    "source": "assets/live/p11-bed-card.png",
+    "provenance": "resources/technical-book/studio-captures.json",
+    "assets": [
+      {
+        "source": "assets/live/p11-bed-card.png",
+        "path": ":/book/assets/live/p11-bed-card.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-16",
+    "kind": "image",
+    "name": "p11-bed-position",
+    "category": "XRift",
+    "description": "XRift入門書の実画面と公式素材",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "image",
+      "screenshot",
+      "tutorial"
+    ],
+    "source": "assets/live/p11-bed-position.png",
+    "provenance": "resources/technical-book/studio-captures.json",
+    "assets": [
+      {
+        "source": "assets/live/p11-bed-position.png",
+        "path": ":/book/assets/live/p11-bed-position.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-17",
+    "kind": "image",
+    "name": "p11-bed",
+    "category": "XRift",
+    "description": "XRift入門書の実画面と公式素材",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "image",
+      "screenshot",
+      "tutorial"
+    ],
+    "source": "assets/live/p11-bed.png",
+    "provenance": "resources/technical-book/studio-captures.json",
+    "assets": [
+      {
+        "source": "assets/live/p11-bed.png",
+        "path": ":/book/assets/live/p11-bed.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-18",
+    "kind": "image",
+    "name": "p11-fire-card",
+    "category": "XRift",
+    "description": "XRift入門書の実画面と公式素材",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "image",
+      "screenshot",
+      "tutorial"
+    ],
+    "source": "assets/live/p11-fire-card.png",
+    "provenance": "resources/technical-book/studio-captures.json",
+    "assets": [
+      {
+        "source": "assets/live/p11-fire-card.png",
+        "path": ":/book/assets/live/p11-fire-card.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-19",
+    "kind": "image",
+    "name": "p11-fire-position",
+    "category": "XRift",
+    "description": "XRift入門書の実画面と公式素材",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "image",
+      "screenshot",
+      "tutorial"
+    ],
+    "source": "assets/live/p11-fire-position.png",
+    "provenance": "resources/technical-book/studio-captures.json",
+    "assets": [
+      {
+        "source": "assets/live/p11-fire-position.png",
+        "path": ":/book/assets/live/p11-fire-position.png"
       }
     ]
   },
   {
     "id": "beginner-image-20",
     "kind": "image",
-    "name": "p11-bench-card",
+    "name": "p11-fire",
     "category": "XRift",
     "description": "XRift入門書の実画面と公式素材",
     "tags": [
@@ -450,19 +450,19 @@
       "screenshot",
       "tutorial"
     ],
-    "source": "assets/live/p11-bench-card.png",
+    "source": "assets/live/p11-fire.png",
     "provenance": "resources/technical-book/studio-captures.json",
     "assets": [
       {
-        "source": "assets/live/p11-bench-card.png",
-        "path": ":/book/assets/live/p11-bench-card.png"
+        "source": "assets/live/p11-fire.png",
+        "path": ":/book/assets/live/p11-fire.png"
       }
     ]
   },
   {
     "id": "beginner-image-21",
     "kind": "image",
-    "name": "p11-bench-search",
+    "name": "p11-lamp-card",
     "category": "XRift",
     "description": "XRift入門書の実画面と公式素材",
     "tags": [
@@ -473,19 +473,19 @@
       "screenshot",
       "tutorial"
     ],
-    "source": "assets/live/p11-bench-search.png",
+    "source": "assets/live/p11-lamp-card.png",
     "provenance": "resources/technical-book/studio-captures.json",
     "assets": [
       {
-        "source": "assets/live/p11-bench-search.png",
-        "path": ":/book/assets/live/p11-bench-search.png"
+        "source": "assets/live/p11-lamp-card.png",
+        "path": ":/book/assets/live/p11-lamp-card.png"
       }
     ]
   },
   {
     "id": "beginner-image-22",
     "kind": "image",
-    "name": "p11-category",
+    "name": "p11-lamp-position",
     "category": "XRift",
     "description": "XRift入門書の実画面と公式素材",
     "tags": [
@@ -496,19 +496,19 @@
       "screenshot",
       "tutorial"
     ],
-    "source": "assets/live/p11-category.png",
+    "source": "assets/live/p11-lamp-position.png",
     "provenance": "resources/technical-book/studio-captures.json",
     "assets": [
       {
-        "source": "assets/live/p11-category.png",
-        "path": ":/book/assets/live/p11-category.png"
+        "source": "assets/live/p11-lamp-position.png",
+        "path": ":/book/assets/live/p11-lamp-position.png"
       }
     ]
   },
   {
     "id": "beginner-image-23",
     "kind": "image",
-    "name": "p11-duplicate",
+    "name": "p11-lamp",
     "category": "XRift",
     "description": "XRift入門書の実画面と公式素材",
     "tags": [
@@ -519,19 +519,19 @@
       "screenshot",
       "tutorial"
     ],
-    "source": "assets/live/p11-duplicate.png",
+    "source": "assets/live/p11-lamp.png",
     "provenance": "resources/technical-book/studio-captures.json",
     "assets": [
       {
-        "source": "assets/live/p11-duplicate.png",
-        "path": ":/book/assets/live/p11-duplicate.png"
+        "source": "assets/live/p11-lamp.png",
+        "path": ":/book/assets/live/p11-lamp.png"
       }
     ]
   },
   {
     "id": "beginner-image-24",
     "kind": "image",
-    "name": "p11-placed",
+    "name": "p11-shelf-card",
     "category": "XRift",
     "description": "XRift入門書の実画面と公式素材",
     "tags": [
@@ -542,19 +542,19 @@
       "screenshot",
       "tutorial"
     ],
-    "source": "assets/live/p11-placed.png",
+    "source": "assets/live/p11-shelf-card.png",
     "provenance": "resources/technical-book/studio-captures.json",
     "assets": [
       {
-        "source": "assets/live/p11-placed.png",
-        "path": ":/book/assets/live/p11-placed.png"
+        "source": "assets/live/p11-shelf-card.png",
+        "path": ":/book/assets/live/p11-shelf-card.png"
       }
     ]
   },
   {
     "id": "beginner-image-25",
     "kind": "image",
-    "name": "p11-result",
+    "name": "p11-shelf-position",
     "category": "XRift",
     "description": "XRift入門書の実画面と公式素材",
     "tags": [
@@ -565,19 +565,19 @@
       "screenshot",
       "tutorial"
     ],
-    "source": "assets/live/p11-result.png",
+    "source": "assets/live/p11-shelf-position.png",
     "provenance": "resources/technical-book/studio-captures.json",
     "assets": [
       {
-        "source": "assets/live/p11-result.png",
-        "path": ":/book/assets/live/p11-result.png"
+        "source": "assets/live/p11-shelf-position.png",
+        "path": ":/book/assets/live/p11-shelf-position.png"
       }
     ]
   },
   {
     "id": "beginner-image-26",
     "kind": "image",
-    "name": "p11-rows",
+    "name": "p11-shelf",
     "category": "XRift",
     "description": "XRift入門書の実画面と公式素材",
     "tags": [
@@ -588,19 +588,19 @@
       "screenshot",
       "tutorial"
     ],
-    "source": "assets/live/p11-rows.png",
+    "source": "assets/live/p11-shelf.png",
     "provenance": "resources/technical-book/studio-captures.json",
     "assets": [
       {
-        "source": "assets/live/p11-rows.png",
-        "path": ":/book/assets/live/p11-rows.png"
+        "source": "assets/live/p11-shelf.png",
+        "path": ":/book/assets/live/p11-shelf.png"
       }
     ]
   },
   {
     "id": "beginner-image-27",
     "kind": "image",
-    "name": "p11-tree-add",
+    "name": "p12-door",
     "category": "XRift",
     "description": "XRift入門書の実画面と公式素材",
     "tags": [
@@ -611,63 +611,17 @@
       "screenshot",
       "tutorial"
     ],
-    "source": "assets/live/p11-tree-add.png",
+    "source": "assets/live/p12-door.png",
     "provenance": "resources/technical-book/studio-captures.json",
     "assets": [
       {
-        "source": "assets/live/p11-tree-add.png",
-        "path": ":/book/assets/live/p11-tree-add.png"
+        "source": "assets/live/p12-door.png",
+        "path": ":/book/assets/live/p12-door.png"
       }
     ]
   },
   {
     "id": "beginner-image-28",
-    "kind": "image",
-    "name": "p11-tree-card",
-    "category": "XRift",
-    "description": "XRift入門書の実画面と公式素材",
-    "tags": [
-      "XRift",
-      "入門",
-      "実画面",
-      "image",
-      "screenshot",
-      "tutorial"
-    ],
-    "source": "assets/live/p11-tree-card.png",
-    "provenance": "resources/technical-book/studio-captures.json",
-    "assets": [
-      {
-        "source": "assets/live/p11-tree-card.png",
-        "path": ":/book/assets/live/p11-tree-card.png"
-      }
-    ]
-  },
-  {
-    "id": "beginner-image-29",
-    "kind": "image",
-    "name": "p11-tree-position",
-    "category": "XRift",
-    "description": "XRift入門書の実画面と公式素材",
-    "tags": [
-      "XRift",
-      "入門",
-      "実画面",
-      "image",
-      "screenshot",
-      "tutorial"
-    ],
-    "source": "assets/live/p11-tree-position.png",
-    "provenance": "resources/technical-book/studio-captures.json",
-    "assets": [
-      {
-        "source": "assets/live/p11-tree-position.png",
-        "path": ":/book/assets/live/p11-tree-position.png"
-      }
-    ]
-  },
-  {
-    "id": "beginner-image-30",
     "kind": "image",
     "name": "p12-export-button",
     "category": "XRift",
@@ -690,7 +644,7 @@
     ]
   },
   {
-    "id": "beginner-image-31",
+    "id": "beginner-image-29",
     "kind": "image",
     "name": "p12-export",
     "category": "XRift",
@@ -713,9 +667,9 @@
     ]
   },
   {
-    "id": "beginner-image-32",
+    "id": "beginner-image-30",
     "kind": "image",
-    "name": "p12-look",
+    "name": "p12-inside",
     "category": "XRift",
     "description": "XRift入門書の実画面と公式素材",
     "tags": [
@@ -726,17 +680,17 @@
       "screenshot",
       "tutorial"
     ],
-    "source": "assets/live/p12-look.png",
+    "source": "assets/live/p12-inside.png",
     "provenance": "resources/technical-book/studio-captures.json",
     "assets": [
       {
-        "source": "assets/live/p12-look.png",
-        "path": ":/book/assets/live/p12-look.png"
+        "source": "assets/live/p12-inside.png",
+        "path": ":/book/assets/live/p12-inside.png"
       }
     ]
   },
   {
-    "id": "beginner-image-33",
+    "id": "beginner-image-31",
     "kind": "image",
     "name": "p12-play",
     "category": "XRift",
@@ -759,7 +713,7 @@
     ]
   },
   {
-    "id": "beginner-image-34",
+    "id": "beginner-image-32",
     "kind": "image",
     "name": "p12-saved",
     "category": "XRift",
@@ -782,7 +736,7 @@
     ]
   },
   {
-    "id": "beginner-image-35",
+    "id": "beginner-image-33",
     "kind": "image",
     "name": "p13-fields",
     "category": "XRift",
@@ -805,7 +759,7 @@
     ]
   },
   {
-    "id": "beginner-image-36",
+    "id": "beginner-image-34",
     "kind": "image",
     "name": "p13-login",
     "category": "XRift",
@@ -828,7 +782,7 @@
     ]
   },
   {
-    "id": "beginner-image-37",
+    "id": "beginner-image-35",
     "kind": "image",
     "name": "p13-submit",
     "category": "XRift",
@@ -851,7 +805,7 @@
     ]
   },
   {
-    "id": "beginner-image-38",
+    "id": "beginner-image-36",
     "kind": "image",
     "name": "p13-tab",
     "category": "XRift",
@@ -874,7 +828,7 @@
     ]
   },
   {
-    "id": "beginner-image-39",
+    "id": "beginner-image-37",
     "kind": "image",
     "name": "p14-button",
     "category": "XRift",
@@ -897,7 +851,7 @@
     ]
   },
   {
-    "id": "beginner-image-40",
+    "id": "beginner-image-38",
     "kind": "image",
     "name": "p14-fields",
     "category": "XRift",
@@ -920,7 +874,7 @@
     ]
   },
   {
-    "id": "beginner-image-41",
+    "id": "beginner-image-39",
     "kind": "image",
     "name": "p14-gear",
     "category": "XRift",
@@ -943,7 +897,7 @@
     ]
   },
   {
-    "id": "beginner-image-42",
+    "id": "beginner-image-40",
     "kind": "image",
     "name": "p14-key",
     "category": "XRift",
@@ -966,7 +920,7 @@
     ]
   },
   {
-    "id": "beginner-image-43",
+    "id": "beginner-image-41",
     "kind": "image",
     "name": "p14-new",
     "category": "XRift",
@@ -989,7 +943,7 @@
     ]
   },
   {
-    "id": "beginner-image-44",
+    "id": "beginner-image-42",
     "kind": "image",
     "name": "p14-send",
     "category": "XRift",
@@ -1012,7 +966,7 @@
     ]
   },
   {
-    "id": "beginner-image-45",
+    "id": "beginner-image-43",
     "kind": "image",
     "name": "p14-thumbnail",
     "category": "XRift",
@@ -1035,9 +989,9 @@
     ]
   },
   {
-    "id": "beginner-image-46",
+    "id": "beginner-image-44",
     "kind": "image",
-    "name": "p3-plaza",
+    "name": "p3-world",
     "category": "XRift",
     "description": "XRift入門書の実画面と公式素材",
     "tags": [
@@ -1048,17 +1002,17 @@
       "screenshot",
       "tutorial"
     ],
-    "source": "assets/live/p3-plaza.png",
+    "source": "assets/live/p3-world.png",
     "provenance": "resources/technical-book/studio-captures.json",
     "assets": [
       {
-        "source": "assets/live/p3-plaza.png",
-        "path": ":/book/assets/live/p3-plaza.png"
+        "source": "assets/live/p3-world.png",
+        "path": ":/book/assets/live/p3-world.png"
       }
     ]
   },
   {
-    "id": "beginner-image-47",
+    "id": "beginner-image-45",
     "kind": "image",
     "name": "p4-choice",
     "category": "XRift",
@@ -1081,7 +1035,7 @@
     ]
   },
   {
-    "id": "beginner-image-48",
+    "id": "beginner-image-46",
     "kind": "image",
     "name": "p4-entities",
     "category": "XRift",
@@ -1104,7 +1058,7 @@
     ]
   },
   {
-    "id": "beginner-image-49",
+    "id": "beginner-image-47",
     "kind": "image",
     "name": "p4-library",
     "category": "XRift",
@@ -1127,7 +1081,7 @@
     ]
   },
   {
-    "id": "beginner-image-50",
+    "id": "beginner-image-48",
     "kind": "image",
     "name": "p4-name",
     "category": "XRift",
@@ -1150,7 +1104,7 @@
     ]
   },
   {
-    "id": "beginner-image-51",
+    "id": "beginner-image-49",
     "kind": "image",
     "name": "p4-saved",
     "category": "XRift",
@@ -1173,7 +1127,7 @@
     ]
   },
   {
-    "id": "beginner-image-52",
+    "id": "beginner-image-50",
     "kind": "image",
     "name": "p5-regions",
     "category": "XRift",
@@ -1196,7 +1150,7 @@
     ]
   },
   {
-    "id": "beginner-image-53",
+    "id": "beginner-image-51",
     "kind": "image",
     "name": "p6-box-row",
     "category": "XRift",
@@ -1219,7 +1173,7 @@
     ]
   },
   {
-    "id": "beginner-image-54",
+    "id": "beginner-image-52",
     "kind": "image",
     "name": "p6-dragged",
     "category": "XRift",
@@ -1242,7 +1196,7 @@
     ]
   },
   {
-    "id": "beginner-image-55",
+    "id": "beginner-image-53",
     "kind": "image",
     "name": "p6-floor-scene",
     "category": "XRift",
@@ -1265,7 +1219,7 @@
     ]
   },
   {
-    "id": "beginner-image-56",
+    "id": "beginner-image-54",
     "kind": "image",
     "name": "p6-floor",
     "category": "XRift",
@@ -1288,7 +1242,7 @@
     ]
   },
   {
-    "id": "beginner-image-57",
+    "id": "beginner-image-55",
     "kind": "image",
     "name": "p6-gizmo",
     "category": "XRift",
@@ -1311,7 +1265,7 @@
     ]
   },
   {
-    "id": "beginner-image-58",
+    "id": "beginner-image-56",
     "kind": "image",
     "name": "p6-numbers-scene",
     "category": "XRift",
@@ -1334,7 +1288,7 @@
     ]
   },
   {
-    "id": "beginner-image-59",
+    "id": "beginner-image-57",
     "kind": "image",
     "name": "p6-numbers",
     "category": "XRift",
@@ -1357,7 +1311,7 @@
     ]
   },
   {
-    "id": "beginner-image-60",
+    "id": "beginner-image-58",
     "kind": "image",
     "name": "p6-plane-row",
     "category": "XRift",
@@ -1380,7 +1334,7 @@
     ]
   },
   {
-    "id": "beginner-image-61",
+    "id": "beginner-image-59",
     "kind": "image",
     "name": "p6-rotate-scene",
     "category": "XRift",
@@ -1403,7 +1357,7 @@
     ]
   },
   {
-    "id": "beginner-image-62",
+    "id": "beginner-image-60",
     "kind": "image",
     "name": "p6-rotate",
     "category": "XRift",
@@ -1426,7 +1380,7 @@
     ]
   },
   {
-    "id": "beginner-image-63",
+    "id": "beginner-image-61",
     "kind": "image",
     "name": "p6-undo",
     "category": "XRift",
@@ -1449,30 +1403,7 @@
     ]
   },
   {
-    "id": "beginner-image-64",
-    "kind": "image",
-    "name": "p7-add-menu",
-    "category": "XRift",
-    "description": "XRift入門書の実画面と公式素材",
-    "tags": [
-      "XRift",
-      "入門",
-      "実画面",
-      "image",
-      "screenshot",
-      "tutorial"
-    ],
-    "source": "assets/live/p7-add-menu.png",
-    "provenance": "resources/technical-book/studio-captures.json",
-    "assets": [
-      {
-        "source": "assets/live/p7-add-menu.png",
-        "path": ":/book/assets/live/p7-add-menu.png"
-      }
-    ]
-  },
-  {
-    "id": "beginner-image-65",
+    "id": "beginner-image-62",
     "kind": "image",
     "name": "p7-category",
     "category": "XRift",
@@ -1495,7 +1426,7 @@
     ]
   },
   {
-    "id": "beginner-image-66",
+    "id": "beginner-image-63",
     "kind": "image",
     "name": "p7-close",
     "category": "XRift",
@@ -1518,7 +1449,7 @@
     ]
   },
   {
-    "id": "beginner-image-67",
+    "id": "beginner-image-64",
     "kind": "image",
     "name": "p7-light-after",
     "category": "XRift",
@@ -1541,7 +1472,7 @@
     ]
   },
   {
-    "id": "beginner-image-68",
+    "id": "beginner-image-65",
     "kind": "image",
     "name": "p7-light-before",
     "category": "XRift",
@@ -1564,7 +1495,7 @@
     ]
   },
   {
-    "id": "beginner-image-69",
+    "id": "beginner-image-66",
     "kind": "image",
     "name": "p7-light-rotation",
     "category": "XRift",
@@ -1587,7 +1518,7 @@
     ]
   },
   {
-    "id": "beginner-image-70",
+    "id": "beginner-image-67",
     "kind": "image",
     "name": "p7-light-row",
     "category": "XRift",
@@ -1610,7 +1541,7 @@
     ]
   },
   {
-    "id": "beginner-image-71",
+    "id": "beginner-image-68",
     "kind": "image",
     "name": "p7-sky-apply",
     "category": "XRift",
@@ -1633,7 +1564,7 @@
     ]
   },
   {
-    "id": "beginner-image-72",
+    "id": "beginner-image-69",
     "kind": "image",
     "name": "p7-sky-list",
     "category": "XRift",
@@ -1656,7 +1587,30 @@
     ]
   },
   {
-    "id": "beginner-image-73",
+    "id": "beginner-image-70",
+    "kind": "image",
+    "name": "p7-sky-pack",
+    "category": "XRift",
+    "description": "XRift入門書の実画面と公式素材",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "image",
+      "screenshot",
+      "tutorial"
+    ],
+    "source": "assets/live/p7-sky-pack.png",
+    "provenance": "resources/technical-book/studio-captures.json",
+    "assets": [
+      {
+        "source": "assets/live/p7-sky-pack.png",
+        "path": ":/book/assets/live/p7-sky-pack.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-71",
     "kind": "image",
     "name": "p7-sky-result",
     "category": "XRift",
@@ -1679,7 +1633,30 @@
     ]
   },
   {
-    "id": "beginner-image-74",
+    "id": "beginner-image-72",
+    "kind": "image",
+    "name": "p7-store-button",
+    "category": "XRift",
+    "description": "XRift入門書の実画面と公式素材",
+    "tags": [
+      "XRift",
+      "入門",
+      "実画面",
+      "image",
+      "screenshot",
+      "tutorial"
+    ],
+    "source": "assets/live/p7-store-button.png",
+    "provenance": "resources/technical-book/studio-captures.json",
+    "assets": [
+      {
+        "source": "assets/live/p7-store-button.png",
+        "path": ":/book/assets/live/p7-store-button.png"
+      }
+    ]
+  },
+  {
+    "id": "beginner-image-73",
     "kind": "image",
     "name": "p8-collision",
     "category": "XRift",
@@ -1702,7 +1679,7 @@
     ]
   },
   {
-    "id": "beginner-image-75",
+    "id": "beginner-image-74",
     "kind": "image",
     "name": "p8-play-button",
     "category": "XRift",
@@ -1725,7 +1702,7 @@
     ]
   },
   {
-    "id": "beginner-image-76",
+    "id": "beginner-image-75",
     "kind": "image",
     "name": "p8-play",
     "category": "XRift",
@@ -1748,7 +1725,7 @@
     ]
   },
   {
-    "id": "beginner-image-77",
+    "id": "beginner-image-76",
     "kind": "image",
     "name": "p8-spawn-row",
     "category": "XRift",
@@ -1771,7 +1748,7 @@
     ]
   },
   {
-    "id": "beginner-image-78",
+    "id": "beginner-image-77",
     "kind": "image",
     "name": "p8-spawn",
     "category": "XRift",
@@ -1794,7 +1771,7 @@
     ]
   },
   {
-    "id": "beginner-image-79",
+    "id": "beginner-image-78",
     "kind": "image",
     "name": "p8-stop-button",
     "category": "XRift",
@@ -1817,7 +1794,7 @@
     ]
   },
   {
-    "id": "beginner-image-80",
+    "id": "beginner-image-79",
     "kind": "image",
     "name": "p8-walk",
     "category": "XRift",
@@ -1840,7 +1817,7 @@
     ]
   },
   {
-    "id": "beginner-image-81",
+    "id": "beginner-image-80",
     "kind": "image",
     "name": "p9-box-color",
     "category": "XRift",
@@ -1863,7 +1840,7 @@
     ]
   },
   {
-    "id": "beginner-image-82",
+    "id": "beginner-image-81",
     "kind": "image",
     "name": "p9-box-row",
     "category": "XRift",
@@ -1886,7 +1863,7 @@
     ]
   },
   {
-    "id": "beginner-image-83",
+    "id": "beginner-image-82",
     "kind": "image",
     "name": "p9-box-scene",
     "category": "XRift",
@@ -1909,7 +1886,7 @@
     ]
   },
   {
-    "id": "beginner-image-84",
+    "id": "beginner-image-83",
     "kind": "image",
     "name": "p9-floor-color",
     "category": "XRift",
@@ -1932,7 +1909,7 @@
     ]
   },
   {
-    "id": "beginner-image-85",
+    "id": "beginner-image-84",
     "kind": "image",
     "name": "p9-open",
     "category": "XRift",
@@ -1955,7 +1932,7 @@
     ]
   },
   {
-    "id": "beginner-image-86",
+    "id": "beginner-image-85",
     "kind": "image",
     "name": "p9-plane-row",
     "category": "XRift",
@@ -1978,7 +1955,7 @@
     ]
   },
   {
-    "id": "beginner-image-87",
+    "id": "beginner-image-86",
     "kind": "image",
     "name": "p9-result",
     "category": "XRift",
@@ -2001,7 +1978,7 @@
     ]
   },
   {
-    "id": "beginner-image-88",
+    "id": "beginner-image-87",
     "kind": "image",
     "name": "xrift-intro",
     "category": "XRift",
@@ -2024,9 +2001,9 @@
     ]
   },
   {
-    "id": "beginner-image-89",
+    "id": "beginner-image-88",
     "kind": "image",
-    "name": "plaza-cover",
+    "name": "world-cover",
     "category": "XRift",
     "description": "XRift入門書の実画面と公式素材",
     "tags": [
@@ -2037,17 +2014,17 @@
       "screenshot",
       "tutorial"
     ],
-    "source": "assets/plaza-cover.png",
+    "source": "assets/world-cover.png",
     "provenance": "resources/technical-book/studio-captures.json",
     "assets": [
       {
-        "source": "assets/plaza-cover.png",
-        "path": ":/book/assets/plaza-cover.png"
+        "source": "assets/world-cover.png",
+        "path": ":/book/assets/world-cover.png"
       }
     ]
   },
   {
-    "id": "beginner-image-90",
+    "id": "beginner-image-89",
     "kind": "image",
     "name": "xrift-studio-official-icon",
     "category": "XRift",

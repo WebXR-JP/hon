@@ -5,24 +5,39 @@
   "notices": [],
   "storeEntries": [
     {
-      "name": "昼の青空",
+      "name": "茜の夕空",
       "category": "Skybox Shader",
       "pageKey": "sky-light"
     },
     {
-      "name": "うさぎ",
-      "category": "透過画像",
-      "pageKey": "sign"
-    },
-    {
-      "name": "ベンチ",
+      "name": "小屋（家の骨組み）",
       "category": "3Dセット",
       "pageKey": "import-assets"
     },
     {
-      "name": "木",
+      "name": "庭木（風にそよぐ・軽量版）",
       "category": "3Dセット",
       "pageKey": "import-assets"
+    },
+    {
+      "name": "焚き火",
+      "category": "3Dセット",
+      "pageKey": "furnish"
+    },
+    {
+      "name": "天井の灯り",
+      "category": "3Dセット",
+      "pageKey": "furnish"
+    },
+    {
+      "name": "ベッド（羽毛布団とひざ掛け）",
+      "category": "3Dセット",
+      "pageKey": "furnish"
+    },
+    {
+      "name": "本棚（本と小物つき）",
+      "category": "3Dセット",
+      "pageKey": "furnish"
     }
   ]
 }

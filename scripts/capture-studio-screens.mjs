@@ -2,14 +2,17 @@
 // Capture the XRift Studio screens used by the beginner book
 // "はじめてのXRift Studio" from the live browser editor.
 //
-// The book builds one small world, 「空の下の小さな広場」: the floor and the box a
-// new world starts with are kept and grown into a plaza under a blue sky, with a
-// rabbit sign, a bench and two trees. Nothing is created and deleted.
+// The book builds one small world, 「夕暮れの小さな家」: the floor and the box a
+// new world starts with are kept and grown into a yard under a sunset sky. The
+// box becomes the wooden deck in front of the door; a small house, two garden
+// trees, a campfire, a bed, a bookshelf and a ceiling lamp come from the store.
+// Nothing is created and deleted.
 //
 // The script starts from a fresh browser profile, follows the book step by
 // step (A new-project, B editor-layout, C transform-basics, G sky-light,
-// D collider-spawn, E material-color, F sign, H import-assets, I finish-check,
-// J publish, K beauty) and saves one full-window PNG per documented state as
+// D collider-spawn, E material-color, H import-assets, F furnish,
+// I finish-check, J publish, K beauty) and saves one full-window PNG per
+// documented state as
 // <out>/<group>/<name>.png. It also writes <out>/capture-manifest.json with the
 // Studio version, the browser, and for every picture the step it belongs to
 // and the device-pixel rectangle [x, y, width, height] of every element that
@@ -29,13 +32,15 @@
 //   --headed            show the browser window
 //   --chromium-args "…" replace the default Chromium flags
 //   CAPTURE_WALK_BURSTS / CAPTURE_WALK_MS  how many times and how long W is
-//                       pressed in the first Play (default 2 × 150 ms)
+//                       pressed in the first Play (default 2 × 300 ms)
 //   CAPTURE_PLAY_CLICK=1  click the Play view before walking (needs --headed,
 //                       headless Chromium refuses the mouse capture)
 //
 // Rules this script keeps:
 // - Real application state only: no mocked data, no DOM edits, no injected CSS.
-// - Assets come from the in-app asset store, as the book describes.
+// - Assets come from the in-app asset store, opened with the 「アセットストア」
+//   button of the Assets panel, as the book describes. The 「素材を追加」 menu
+//   of the top bar is never opened.
 // - It never signs in, never types an API key and never presses an upload or
 //   publish button. The publish dialog is photographed with the key field empty,
 //   and the export dialog is photographed without pressing 「ダウンロード」.
@@ -84,25 +89,33 @@ const { chromium } = requireFromStudio("@playwright/test");
 // manuscript change is a one-line change here.
 const BOOK = {
   projectName: "my-first-world",
-  // C: the starting Box becomes the base of the sign, the floor gets wide.
-  box: { position: [-2.5, 0.5, -3], scale: [1.4, 1, 0.6], rotationTrialY: 45, color: "#c9a27a" },
-  floor: { scale: [20, 20, 1], color: "#8fb573" },
-  // G: a daytime sky, and the Light turned so that it shines from above and
-  // from the starting side. Its colour and strength stay as they are.
-  sky: { pack: "一日の空・7つの時間帯", name: "昼の青空" },
-  light: { rotation: [-10, 20, 0] },
-  // D: the player starts here and looks towards -Z (rotation 0). From Z 4 the
-  // whole plaza fits in the Play view.
-  spawn: { position: [0, 0.1, 4], rotation: [0, 0, 0] },
-  // F: a Plane with a rabbit picture, standing on the Box. It stays at the top
-  // level of the Hierarchy.
-  sign: { name: "看板", image: "うさぎ", position: [-2.5, 1.7, -3], rotation: [0, 0, 0], scale: [1.4, 1.4, 1] },
-  // H
-  bench: { search: "ベンチ", card: "ベンチ", position: [0, 0, -7] },
-  tree: { search: "木", card: "木", left: "木（左）", right: "木（右）", leftPosition: [-2.5, 0, -9], rightPosition: [2.5, 0, -9] },
+  // C: the starting Box becomes the wooden deck in front of the door, the floor gets wide.
+  box: { position: [0.5, 0.05, 2.5], scale: [2, 0.1, 1.5], rotationTrialY: 45, color: "#b08a5a" },
+  floor: { scale: [30, 30, 1], color: "#a8d88a" },
+  // G: a sunset sky, and the Light turned so that it shines low from the
+  // starting side. Its colour and strength stay as they are.
+  sky: { pack: "一日の空・7つの時間帯", name: "茜の夕空" },
+  light: { rotation: [10, 30, 0] },
+  // D: the player starts here and looks towards -Z (rotation 0), straight at
+  // the door: the door opening is at X 0.5, not on the centre line of the house.
+  spawn: { position: [0.5, 0.1, 10], rotation: [0, 0, 0] },
+  // H: the house and the two garden trees.
+  house: { search: "小屋", card: "小屋（家の骨組み）", position: [0, 0, 0] },
+  tree: { search: "庭木", card: "庭木（風にそよぐ・軽量版）", right: "庭木（右）", left: "庭木（左）", rightPosition: [5, 0, -1], leftPosition: [-7, 0, 1] },
+  // F: the campfire outside, then the things inside. The room has no light of
+  // its own, so the ceiling lamp goes in first; the bed and the bookshelf are
+  // then placed in a lit room. The lamp's Y is the height of its lowest point:
+  // 1.9 hangs it just under the ceiling. `model` is the row that carries the
+  // 3D model when it is not named like the set.
+  furnish: [
+    { key: "fire", name: "焚き火", search: "焚き火", card: "焚き火", model: "石の炉と薪", position: [-2, 0, 5], indoors: false },
+    { key: "lamp", name: "天井の灯り", search: "天井の灯り", card: "天井の灯り", position: [0, 1.9, 0], indoors: true },
+    { key: "bed", name: "ベッド", search: "ベッド", card: "ベッド（羽毛布団とひざ掛け）", position: [-1.2, 0, -0.4], indoors: true },
+    { key: "shelf", name: "本棚", search: "本棚", card: "本棚（本と小物つき）", position: [0, 0, -1.3], indoors: true },
+  ],
   // J
-  worldTitle: "空の下の小さな広場",
-  worldDescription: "空の下で、看板とベンチと木のある小さな広場です。",
+  worldTitle: "夕暮れの小さな家",
+  worldDescription: "夕焼けの下に、小さな家と焚き火と庭木があります。家の中にも入れます。",
 };
 
 const DEVICE_SCALE_FACTOR = 1.5;
@@ -196,7 +209,8 @@ const hierarchy = () => page.getByRole("tree", { name: "シーンのEntity階層
 const inspector = () => page.getByRole("complementary", { name: "Inspector" });
 const assetsPanel = () => page.getByRole("region", { name: "Assets" });
 // The scene region is renamed "Play Window" while Play is running.
-const sceneView = () => page.getByRole("region", { name: /^(シーン|Play Window)$/ });
+// The 「録画」 panel has a section with the same name as the recording view, so take the first.
+const sceneView = () => page.getByRole("region", { name: /^(シーン|Play Window|録画ビュー)$/ }).first();
 const sceneCanvas = () => sceneView().locator("canvas").first();
 const statusBarText = async () =>
   (await page.getByRole("contentinfo").getByRole("status").innerText().catch(() => "")).trim();
@@ -265,26 +279,26 @@ async function openHierarchyMenu(name, nth = 0) {
   return menu;
 }
 
-/** 「素材を追加」 in the top bar. */
-async function openAddMenu() {
-  await banner().getByRole("button", { name: "素材を追加", exact: true }).click();
-  const menu = page.getByRole("menu", { name: "素材を追加", exact: true });
-  await menu.waitFor();
-  return menu;
-}
-
 const store = () => page.getByRole("dialog", { name: "アセットストア" });
 const storeCategory = (category) =>
   store()
     .getByRole("navigation", { name: "素材と機能" })
     .getByRole("button", { name: new RegExp(`^${escapeRegExp(category)}`) });
 
-/** 「素材を追加」→「アセットストア」, then a category in the left column. */
+/** The 「アセットストア」 button in the header of the Assets panel. */
+const storeButton = () => assetsPanel().getByRole("button", { name: "アセットストア", exact: true });
+
+/** Assets panel → 「アセットストア」, then a category in the left column. */
+const storeOpenings = [];
 async function openStore(category) {
   if (!(await store().count())) {
-    const menu = await openAddMenu();
-    await menu.getByRole("menuitem", { name: "アセットストア" }).click();
+    await storeButton().click();
     await store().waitFor();
+    await settle(800);
+    // Which category the store shows when it opens (the pressed one in the left column).
+    const pressed = await store().getByRole("navigation", { name: "素材と機能" }).locator('button[aria-pressed="true"]').allInnerTexts();
+    storeOpenings.push({ opensOn: pressed.map((text) => text.split("\n")[0]), thenChosen: category });
+    observe("storeOpenings", storeOpenings);
   }
   await storeCategory(category).click();
   await settle(1200);
@@ -313,8 +327,6 @@ const listTitles = (region) =>
 async function waitForThumbnail(card) {
   await card.getByText("表示待ち").waitFor({ state: "detached", timeout: 30_000 }).catch(() => {});
 }
-
-/** An asset card in the Assets panel. The card's name is in its title attribute. */
 
 async function openSceneSettings() {
   if ((await gear().getAttribute("aria-pressed")) !== "true") await gear().click();
@@ -417,20 +429,37 @@ async function canvasShot() {
   return { b64: buffer.toString("base64"), box };
 }
 
+const eyeButton = (name, nth = 0) =>
+  hierarchy().getByRole("button", { name: new RegExp(`^${escapeRegExp(name)}を(有効|無効)にする$`) }).nth(nth);
+
 /**
  * Where an Entity is drawn in the 3D view, as a CSS-pixel page rectangle.
  * The Entity is hidden with its eye button in the Hierarchy, the two pictures
  * are compared, and the eye is switched on again. The rectangle includes the
  * shadow and the selection outline. Returns null when nothing changes.
+ *
+ * `nth` picks a row when several share the name (a set and its model). Things
+ * that move by themselves (leaves in the wind, the fire) would be taken for a
+ * difference, so the Entities named in `quiet` are hidden while measuring.
  */
-async function entitySceneRect(name) {
-  const eye = hierarchy().getByRole("button", { name: new RegExp(`^${escapeRegExp(name)}を(有効|無効)にする$`) }).first();
+async function entitySceneRect(name, { nth = 0, quiet = [] } = {}) {
+  const eye = eyeButton(name, nth);
+  const others = [];
+  for (const other of quiet) {
+    const button = eyeButton(other);
+    if ((await button.count()) && /無効にする$/.test((await button.getAttribute("aria-label")) ?? "")) others.push(button);
+  }
+  for (const button of others) await button.click();
+  if (others.length) await settle(500);
   const shown = await canvasShot();
   await eye.click();
   await settle(700);
   const hidden = await canvasShot();
   await eye.click();
   await settle(700);
+  for (const button of others) await button.click();
+  if (others.length) await settle(500);
+  await restPointer(); // no hover highlight on the row in the next picture
   const difference = await analyse("diff", { a: shown.b64, b: hidden.b64 });
   if (!difference.box) return null;
   return { rect: [difference.box[0] + shown.box.x, difference.box[1] + shown.box.y, difference.box[2], difference.box[3]] };
@@ -497,35 +526,136 @@ async function zoomOut(steps) {
   await settle(900);
 }
 
-/** Camera position as the 「診断」 panel shows it. */
+/** Park the pointer over the status bar, where nothing reacts to it. */
+async function restPointer({ click = false } = {}) {
+  const { width, height } = page.viewportSize();
+  if (click) await page.mouse.click(width / 2, height - 12); // also takes the keyboard focus off the last button
+  else await page.mouse.move(width / 2, height - 12);
+}
+
+/**
+ * Camera position as the 「診断」 panel shows it. The panel is refreshed twice a
+ * second and first shows the reading it had when it was last open, so wait for
+ * a fresh one that no longer changes.
+ */
 async function readCamera() {
   const button = sceneView().getByRole("button", { name: "シーン診断表示" });
   const wasOpen = (await button.getAttribute("aria-pressed")) === "true";
   if (!wasOpen) await button.click();
+  await settle(1300);
   let text = null;
-  for (let attempt = 0; attempt < 10 && !text; attempt += 1) {
-    await settle(400);
+  let previous = null;
+  for (let attempt = 0; attempt < 8; attempt += 1) {
     text = (await sceneView().innerText()).match(/Camera ([^\n·]*)/)?.[1]?.trim() ?? null;
+    if (text && text === previous) break;
+    previous = text;
+    await settle(450);
   }
   if (!wasOpen) await button.click();
+  await restPointer({ click: true });
   await settle(300);
   return text;
 }
 
+// Named views of the editing camera. `target` is the point on the ground the
+// camera looks at (X, Z), `azimuth` is how far the camera stands towards +X
+// from the +Z side (0 = straight in front of the house), `elevation` is its
+// angle above the ground, `lift` raises the point it looks at (metres above
+// the 0.7 m a new project starts with) and `zoom` is the number of wheel steps
+// from the starting distance of 11 m (about 5% each, negative = closer).
+const VIEW = {
+  // The deck, the starting point and the wide floor: used until the house is added.
+  yard: { target: [0.5, 4], elevation: 12, azimuth: 30, zoom: 2 },
+  // A close, low look at the thin deck: the Light pair and the deck's colour.
+  deck: { target: [0.5, 2.5], elevation: 14, azimuth: 25, zoom: -22 },
+  // The house with both trees and the fire, three-quarter view (with the panels).
+  house: { target: [0, 1], elevation: 12, azimuth: 30, zoom: 5 },
+  // Inside the room, from the corner next to the door. The room is too small
+  // for one picture of everything: one view looks up at the lamp under the
+  // ceiling, the other looks down at the bed and the bookshelf on the floor.
+  insideLamp: { target: [-0.5, -0.6], elevation: 4, azimuth: 46, lift: 0.9, zoom: -27 },
+  inside: { target: [-0.6, -0.6], elevation: 5, azimuth: 50, lift: 0.42, zoom: -26 },
+  // Beauty shots (the view is enlarged, so it is wider): three-quarter, front, and portrait for the cover.
+  wide: { target: [0, 1], elevation: 12, azimuth: 30, zoom: 0 },
+  front: { target: [0, 1], elevation: 10, azimuth: 6, zoom: 0 },
+  cover: { target: [0, 1], elevation: 7, azimuth: 30, lift: 1, zoom: 8 },
+  // The same, further back: a 9:16 frame is narrower, and the fire must stay in it.
+  coverTall: { target: [0, 1], elevation: 7, azimuth: 30, lift: 1, zoom: 15 },
+};
+
+const cameraState = { top: false, target: [0, 0], azimuth: 0, elevation: 90, zoom: 0, lift: 0 };
+
 /**
- * The wide view used from step C4 on: from the starting camera (7, 5, 7 looking at
- * the origin) the target is moved 5 m towards -Z, the camera is lowered to
- * about 8° and turned 20° to the right, then pulled back a little.
+ * Select the Light, whose gizmo sits 8 m up, outside every view used here.
+ * A right-drag opens the scene's context menu, and that menu first selects
+ * whatever is under the pointer; the gizmo of that Entity could then be right
+ * where the next left-drag starts, and the drag would move the Entity instead
+ * of the camera. So the selection is parked on the Light before each turn.
  */
-async function plazaCamera() {
+async function parkSelection() {
+  await entityRow("Light").click();
+  await settle(300);
+}
+
+/**
+ * Move the editing camera to a view. The first call starts from the camera a
+ * new project opens with (7, 5, 7 looking at the origin); later calls undo the
+ * previous view first. Everything is done with the mouse, as a reader would:
+ * left-drag turns, right-drag slides, the wheel changes the distance. The
+ * panels must be visible (the Light is selected in the Hierarchy on the way),
+ * and the Light is left selected.
+ */
+async function lookAt(view, label) {
   const { height } = await sceneCanvas().boundingBox();
-  await orbit(45, 0); // onto the +Z axis
-  await orbit(0, 72); // straight down (stops at the top)
-  await sceneDrag(0, (407 * height) / 747, "right"); // target to Z = -5
-  await orbit(0, -82);
-  await orbit(-20, 0);
-  await zoomOut(1);
-  observe("plazaCamera", await readCamera());
+  const perMetre = (407 / 747 / 5) * height; // right-drag pixels per metre at the starting distance
+  await parkSelection();
+  const sameTarget = cameraState.top && view.target[0] === cameraState.target[0] && view.target[1] === cameraState.target[1];
+  if (sameTarget && !cameraState.lift && !view.lift) {
+    // Same point on the ground: turn and change the distance, nothing else.
+    await orbit(cameraState.azimuth - view.azimuth, 0);
+    await orbit(0, view.elevation - cameraState.elevation);
+    await zoomOut((view.zoom ?? 0) - cameraState.zoom);
+    return rememberView(view, label);
+  }
+  if (!cameraState.top) {
+    await orbit(45, 0); // onto the +Z axis
+    await orbit(0, 72); // straight down (stops at the top)
+    cameraState.top = true;
+  } else {
+    await zoomOut(-cameraState.zoom);
+    if (cameraState.lift) {
+      await sceneDrag(0, -cameraState.lift * perMetre, "right");
+      await parkSelection();
+    }
+    await orbit(cameraState.azimuth, 0);
+    await orbit(0, 90);
+  }
+  let dx = -(view.target[0] - cameraState.target[0]) * perMetre;
+  let dy = -(view.target[1] - cameraState.target[1]) * perMetre;
+  while (Math.abs(dx) > 1 || Math.abs(dy) > 1) {
+    const stepX = Math.max(-420, Math.min(420, dx));
+    const stepY = Math.max(-100, Math.min(500, dy)); // the drag starts near the top of the view
+    await sceneDrag(stepX, stepY, "right");
+    dx -= stepX;
+    dy -= stepY;
+  }
+  await parkSelection();
+  await orbit(0, -(90 - view.elevation));
+  await orbit(-view.azimuth, 0);
+  if (view.lift) {
+    await sceneDrag(0, view.lift * perMetre, "right");
+    await parkSelection();
+  }
+  await zoomOut(view.zoom ?? 0);
+  return rememberView(view, label);
+}
+
+async function rememberView(view, label) {
+  Object.assign(cameraState, { target: view.target, azimuth: view.azimuth, elevation: view.elevation, zoom: view.zoom ?? 0, lift: view.lift ?? 0 });
+  await settle(800); // the reading follows the camera with a short delay
+  const camera = await readCamera();
+  if (label) observe(`camera:${label}`, { view, camera });
+  return camera;
 }
 
 // ---------------------------------------------------------------------------
@@ -567,6 +697,9 @@ const toPixels = (box) =>
  */
 async function capture(group, name, step, shows, targets = {}, { wait = 700 } = {}) {
   await settle(wait);
+  // 「保存待ち」 is narrower than 「ブラウザに保存済み」, so the buttons left of it
+  // move when the save finishes: wait for it, or the picture and the targets disagree.
+  await banner().getByRole("status").filter({ hasText: "保存済み" }).first().waitFor({ timeout: 6000 }).catch(() => {});
   const file = path.join(options.out, group, `${name}.png`);
   mkdirSync(path.dirname(file), { recursive: true });
   await page.screenshot({ path: file });
@@ -595,7 +728,12 @@ async function capture(group, name, step, shows, targets = {}, { wait = 700 } = 
 
 const playButton = () => sceneView().getByRole("button", { name: /^Play/ });
 const stopButton = () => sceneView().getByRole("button", { name: /^Stop/ });
-const playHint = () => sceneView().getByRole("status").first();
+/**
+ * The violet panel at the top left of the Play view (its last line is the live
+ * status). A wide Play Window has a second status in its header, so the panel
+ * is found by its first line.
+ */
+const playHint = () => sceneView().getByText("編集データと分けた動作確認用のコピー", { exact: true }).locator("xpath=..");
 
 async function startPlay() {
   await playButton().click();
@@ -794,7 +932,7 @@ async function pageTransformBasics() {
   if ((await scaleLock.getAttribute("aria-pressed")) === "true") await scaleLock.click();
   await setVector("位置", BOOK.box.position);
   await setVector("大きさ", BOOK.box.scale);
-  await capture("transform-basics", "box-transform", "C2", "Boxの位置 -2.5 / 0.5 / -3、大きさ 1.4 / 1 / 0.6", {
+  await capture("transform-basics", "box-transform", "C2", `Boxの位置 ${BOOK.box.position.join(" / ")}、大きさ ${BOOK.box.scale.join(" / ")}（家の玄関の前に置く、薄い木のデッキ）`, {
     Transform: transformRows(),
     位置: vectorRow("位置"),
     大きさ: vectorRow("大きさ"),
@@ -845,10 +983,9 @@ async function pageTransformBasics() {
   await selectEntity("Plane");
   await setVector("大きさ", BOOK.floor.scale);
   observe("floorColliderSize", (await inspector().innerText()).match(/Scale適用後のサイズ[^\n]*/)?.[0] ?? null);
-  await selectEntity("Light"); // its gizmo is far above the view while the camera moves
-  await plazaCamera();
+  await lookAt(VIEW.yard, "yard");
   await selectEntity("Plane");
-  await capture("transform-basics", "floor-wide", "C4", "Planeの大きさを 20 / 20 / 1 にした広い床とBox（引いた視点）", {
+  await capture("transform-basics", "floor-wide", "C4", `Planeの大きさを ${BOOK.floor.scale.join(" / ")} にした広い床とBox（引いた視点）`, {
     Planeの行: entityLine("Plane"),
     大きさ: vectorRow("大きさ"),
     回転: vectorRow("回転"),
@@ -861,24 +998,28 @@ const skyList = () => store().getByRole("region", { name: "Skybox Shader一覧" 
 const skyCard = (name) => skyList().locator("[data-catalog-card]").filter({ hasText: name });
 const skyDetail = () => store().getByLabel("選択したSkybox Shaderの詳細");
 
-/** G 「空と光」: a daytime sky from the store, then the Light turned towards the plaza. */
+/** G 「空と光」: a sunset sky from the store, then the Light turned low, towards the front of the house-to-be. */
 async function pageSkyLight() {
   console.log("G sky-light");
 
-  // G1: 素材を追加 → アセットストア → 空と自然 → Skybox Shader → 「昼の青空」 → Skyboxに設定.
-  const addMenu = await openAddMenu();
-  observe("addMenu", (await addMenu.innerText()).split("\n").filter(Boolean));
-  await capture("sky-light", "add-menu", "G1", "上部の「素材を追加」メニュー。「アセットストア」を選ぶ", {
-    素材を追加: banner().getByRole("button", { name: "素材を追加", exact: true }),
-    アセットストア: addMenu.getByRole("menuitem", { name: "アセットストア" }),
-    メニュー: addMenu,
+  // G1: Assets panel → アセットストア → 空と自然 → Skybox Shader → 「茜の夕空」 → Skyboxに設定.
+  observe("storeButton", {
+    text: await storeButton().innerText(),
+    ariaLabel: await storeButton().getAttribute("aria-label"),
+    tooltip: await storeButton().getAttribute("title"),
+    // The controls of the Assets header, left to right.
+    assetsHeader: await storeButton().locator("xpath=..").locator("button, input").evaluateAll((list) =>
+      list.map((el) => (el.tagName === "INPUT" ? `[${el.getAttribute("placeholder") ?? el.getAttribute("aria-label")}]` : el.innerText.trim() || `(${el.getAttribute("aria-label")})`)),
+    ),
   });
-  await addMenu.getByRole("menuitem", { name: "アセットストア" }).click();
-  await store().waitFor();
+  await capture("sky-light", "store-button", "G1", "下のAssetsパネルの見出しにある「アセットストア」ボタン。ここからストアを開く", {
+    アセットストア: storeButton(),
+    Assets: assetsPanel(),
+  });
+  await openStore("Skybox Shader");
   const groups = store().getByRole("navigation", { name: "素材と機能" }).getByRole("group");
   observe("storeGroups", await groups.evaluateAll((list) => list.map((g) => `${g.getAttribute("aria-label")}: ${[...g.querySelectorAll("button")].map((b) => b.innerText.split("\n")[0]).join(" / ")}`)));
-  await storeCategory("Skybox Shader").click();
-  await settle(1500);
+  await settle(300);
   const allSkies = (await skyList().locator("[data-catalog-card]").allInnerTexts()).map((text) => text.split("\n")[0]);
   observe("skyStore", {
     total: allSkies.length,
@@ -906,8 +1047,8 @@ async function pageSkyLight() {
   await apply.scrollIntoViewIfNeeded();
   observe("skyCheckboxCheckedByDefault", await check.isChecked());
   observe("skyDetail", (await skyDetail().innerText()).split("\n").filter(Boolean).slice(0, 12));
-  await capture("sky-light", "sky-apply", "G1", "「昼の青空」のカードを選び、「追加後にSkyboxへ設定」にチェックがある状態で「Skyboxに設定」を押す", {
-    昼の青空: skyCard(BOOK.sky.name),
+  await capture("sky-light", "sky-apply", "G1", `「${BOOK.sky.name}」のカードを選び、「追加後にSkyboxへ設定」にチェックがある状態で「Skyboxに設定」を押す`, {
+    [BOOK.sky.name]: skyCard(BOOK.sky.name),
     追加後にSkyboxへ設定: check.locator("xpath=ancestor::label[1]"),
     Skyboxに設定: apply,
     詳細: skyDetail(),
@@ -919,15 +1060,17 @@ async function pageSkyLight() {
   await settle(1500);
   observe("skyApplied", { storeStaysOpen: (await store().count()) > 0, status: await statusBarText() });
   await closeStore();
-  await capture("sky-light", "sky-result", "G1", "空が「昼の青空」になったシーン。Assetsの「Skybox Shader」フォルダーに空のマテリアルが入る", {
+  await capture("sky-light", "sky-result", "G1", `空が「${BOOK.sky.name}」になったシーン。Assetsの「Skybox Shader」フォルダーに空のマテリアルが入る`, {
     空のマテリアル: assetsPanel().locator(`button[title*="${BOOK.sky.name}"]`),
     空: sceneCanvas(),
   }, { wait: 1500 });
 
   // G2: the Light. Only its rotation changes; colour and strength stay as they are.
+  // The deck is thin, so the camera moves close to it for this pair.
+  await lookAt(VIEW.deck, "deck");
   await selectEntity("Light");
   const direction = ["X", "Y", "Z"].map((axis) => inspector().getByRole("spinbutton", { name: `照らす方向 ${axis}`, exact: true }));
-  await capture("sky-light", "light-before", "G2", "Lightを選んだ最初の状態（回転 -37.24 / 31.51 / 0）。開始位置の側（+Z）を向いたBoxの面が暗い", {
+  await capture("sky-light", "light-before", "G2", "Lightを選んだ最初の状態（回転 -37.24 / 31.51 / 0）。光はほぼ真上から当たり、開始位置の側（+Z）を向いたデッキの面が暗い", {
     Lightの行: entityLine("Light"),
     回転: vectorRow("回転"),
     照らす方向: [direction[0], direction[2]],
@@ -942,32 +1085,32 @@ async function pageSkyLight() {
     direction: await Promise.all(direction.map((field) => field.inputValue())),
   });
   observe("lightRotationNotes", LIGHT_NOTES);
-  await capture("sky-light", "light-after", "G2", "Lightの回転を -10 / 20 / 0 にすると、上と開始位置の側から光が当たり、Boxの手前の面と床が明るくなる", {
+  await capture("sky-light", "light-after", "G2", `Lightの回転を ${BOOK.light.rotation.join(" / ")} にすると、夕日のように開始位置の側から低く光が当たり、デッキの手前の面が明るくなる。床は少し落ち着いた明るさになる`, {
     回転: vectorRow("回転"),
     回転X: vectorField("回転", "X"),
     回転Y: vectorField("回転", "Y"),
     照らす方向: [direction[0], direction[2]],
     Box: await entitySceneRect("Box"),
   });
+  await lookAt(VIEW.yard, "yard after the Light");
   await waitUntilSaved();
 }
 
-// How the Light's rotation was chosen. These values were tried by hand in the
-// same Studio version (1.0.22) with the daytime sky, the default Light colour
-// (#fff7ed) and strength (2.4); this script only applies the chosen one.
+// How the Light's rotation was chosen. The values were tried with the finished
+// house in the same Studio version (1.0.22) under the sunset sky, with the
+// default Light colour (#fff7ed) and strength (2.4); this script only applies
+// the chosen one. "front", "floor" and "side" are the share of the light that
+// reaches a wall facing the starting point (+Z), the ground and a wall facing +X.
 const LIGHT_NOTES = {
   convention:
     "The Light is a three.js DirectionalLight inside the Entity. Its lamp sits 1 m above the Entity (three.js default position 0 / 1 / 0) and it aims at 「照らす方向」 (0 / 0 / -1). So with rotation 0 / 0 / 0 the light travels along (0, -1, -1): 45° downwards, towards -Z. The Entity's rotation (X, then Y, in degrees) turns that vector. The Entity's position does not change the direction.",
   whyTheStartIsDark:
-    "Rotation -37.24 / 31.51 / 0 turns (0, -1, -1) into about (-0.37, -0.93, -0.05): almost straight down, slightly from +X. Tops and +X faces are lit, but faces that look towards +Z (the starting point) get about 5% of the light and look black.",
+    "Rotation -37.24 / 31.51 / 0 turns (0, -1, -1) into about (-0.37, -0.93, -0.05): almost straight down, slightly from +X. The ground is bright, but faces that look towards +Z (the starting point), like the front of the house, get about 5% of the light and look black.",
   tried: [
-    { rotation: [0, 0, 0], result: "45° from the starting side. +Z faces bright, but +X faces get no light (black) and the floor is the darkest of all candidates." },
-    { rotation: [0, 30, 0], result: "+Z and +X faces both lit, floor as dark as with 0 / 0 / 0." },
-    { rotation: [-10, 20, 0], result: "chosen: light falls at about 54° from above, from the starting side and a little from the right. Floor clearly brighter, +Z faces and the rabbit bright, +X faces a shade darker so the box reads as a solid. Shadows are about 0.7 × the height." },
-    { rotation: [-10, 30, 0], result: "close to the chosen one; +Z and +X faces almost equally bright, so the box looks flatter." },
-    { rotation: [-20, 20, 0], result: "steeper (about 62°): floor a little brighter, +Z faces and the rabbit a little greyer." },
-    { rotation: [-20, 0, 0], result: "+X faces get no light (black)." },
-    { rotation: [-30, 30, 0], result: "too steep: +Z faces and the rabbit turn grey-brown." },
+    { rotation: [-10, 20, 0], share: { front: 0.53, floor: 0.81, side: 0.24 }, result: "a daytime direction: bright floor, but the front of the house is only half lit and the mood is noon, not evening." },
+    { rotation: [10, 30, 0], share: { front: 0.73, floor: 0.59, side: 0.35 }, result: "chosen: the light comes from the starting side at about 36° above the ground and a little from the right. The front of the house is bright and readable, the floor keeps a fresh green, the right wall is a shade darker so the house reads as a solid." },
+    { rotation: [10, 20, 0], share: { front: 0.78, floor: 0.58, side: 0.24 }, result: "very close to the chosen one; the right wall is darker." },
+    { rotation: [20, 30, 0], share: { front: 0.82, floor: 0.45, side: 0.35 }, result: "lower sun (about 27°): the house front is the brightest, but the floor turns dark olive and prints dark." },
   ],
 };
 
@@ -999,19 +1142,25 @@ async function pageColliderSpawn() {
   observe("spawnDefault", await readTransform());
   await setVector("位置", BOOK.spawn.position);
   await setVector("回転", BOOK.spawn.rotation);
-  await capture("collider-spawn", "spawn-transform", "D2", "SpawnPointの位置 0 / 0.1 / 4、回転 0 / 0 / 0。奥にBoxが見える", {
+  await settle(800);
+  // The editing view draws no marker for the starting point; the move gizmo of
+  // the selected SpawnPoint is the only thing that shows where it is.
+  const spawnGizmo = await gizmoParts();
+  observe("spawnMarker", { drawnInTheEditingView: Boolean(await entitySceneRect("SpawnPoint")), gizmoFound: Boolean(spawnGizmo.redRect && spawnGizmo.greenRect) });
+  await capture("collider-spawn", "spawn-transform", "D2", `SpawnPointの位置 ${BOOK.spawn.position.join(" / ")}、回転 ${BOOK.spawn.rotation.join(" / ")}。選んだSpawnPointの移動ギズモが開始位置に出て、その先にBox（デッキ）が見える`, {
     SpawnPointの行: entityLine("SpawnPoint"),
     Transform: transformRows(),
     位置: vectorRow("位置"),
     回転: vectorRow("回転"),
+    開始位置のギズモ: unionRects(spawnGizmo.redRect, spawnGizmo.greenRect),
     Box: await entitySceneRect("Box"),
   });
   await waitUntilSaved();
 
-  // D3: Play. The player looks towards -Z, so the Box at Z -3 is ahead on the left.
+  // D3: Play. The player looks towards -Z, straight at the deck.
   await startPlay();
   observe("playHint", await sceneView().getByRole("status").allInnerTexts());
-  await capture("collider-spawn", "play-start", "D3", "Playを押した直後。開始位置から-Z方向を向き、左前にBoxが見える", {
+  await capture("collider-spawn", "play-start", "D3", "Playを押した直後。開始位置から-Z方向を向き、正面の先にBox（デッキ）が見える", {
     Stop: stopButton(),
     PlayWindow: sceneCanvas(),
     操作の案内: playHint(),
@@ -1029,7 +1178,7 @@ async function pageColliderSpawn() {
   for (let step = 0; step < WALK_BURSTS; step += 1) await walk("w", WALK_BURST_MILLISECONDS);
   const afterWalk = await canvasShot();
   observe("walkChangedTheView", (await analyse("diff", { a: beforeWalk.b64, b: afterWalk.b64 })).count > 2000);
-  await capture("collider-spawn", "play-walk", "D3", "Wキーで前へ歩いた後。Boxに近づいている", { PlayWindow: sceneCanvas(), Stop: stopButton(), 操作の案内: playHint() });
+  await capture("collider-spawn", "play-walk", "D3", "Wキーで前へ歩いた後。Box（デッキ）に近づいている", { PlayWindow: sceneCanvas(), Stop: stopButton(), 操作の案内: playHint() });
 
   // D4
   await capture("collider-spawn", "play-stop", "D4", "Play中の上部。Stopで編集へ戻る", {
@@ -1041,21 +1190,21 @@ async function pageColliderSpawn() {
   await capture("collider-spawn", "back-to-edit", "D4", "Stopの後。Play前の選択と視点に戻る", { Play: playButton(), SpawnPointの行: entityLine("SpawnPoint") });
 }
 
-// W is tapped in short bursts so the player stops in front of the Box.
+// W is pressed in two bursts so the player stops a few metres in front of the deck.
 const WALK_BURSTS = Number(process.env.CAPTURE_WALK_BURSTS ?? 2);
-const WALK_BURST_MILLISECONDS = Number(process.env.CAPTURE_WALK_MS ?? 150);
+const WALK_BURST_MILLISECONDS = Number(process.env.CAPTURE_WALK_MS ?? 300);
 
 /** The colour field of a material shown in the Inspector. */
 const materialColor = () => inspector().locator('input[type="color"]').first();
 const openMaterialButton = () => inspector().getByRole("button", { name: "割り当て中のマテリアルをInspectorで開く" });
 const backButton = () => inspector().getByRole("button", { name: /へ戻る$/ });
 
-/** E 「色を変える」: the Box becomes light brown, the floor green. */
+/** E 「色を変える」: the Box becomes a wooden brown, the floor a fresh green. */
 async function pageMaterialColor() {
   console.log("E material-color");
 
-  // Where the Box is drawn (the camera does not move on this page). The floor is measured at
-  // the end: its starting grey is too close to the sky near the horizon to be told apart.
+  // The deck is thin and far in the wide view, so its colour is changed in the close view.
+  await lookAt(VIEW.deck, "deck for its colour");
   const boxRect = await entitySceneRect("Box");
 
   // E1: Box → the button to the right of its material field opens 「Box Material」.
@@ -1093,7 +1242,7 @@ async function pageMaterialColor() {
   // E2
   await materialColor().fill(BOOK.box.color);
   await settle(800);
-  await capture("material-color", "box-color", "E2", "「Box Material」のBase Color（基本色）のRGBを #c9a27a にする。シーンのBoxが明るい茶色になる", {
+  await capture("material-color", "box-color", "E2", `「Box Material」のBase Color（基本色）のRGBを ${BOOK.box.color} にする。シーンのBoxが木のデッキらしい茶色になる`, {
     BaseColor見出し: baseColorHeading,
     RGB: materialColor().locator("xpath=.."),
     色の欄: materialColor(),
@@ -1101,7 +1250,8 @@ async function pageMaterialColor() {
     Box: boxRect,
   });
 
-  // E3: the same for the floor.
+  // E3: the same for the floor, in the wide view.
+  await lookAt(VIEW.yard, "yard for the floor colour");
   await selectEntity("Plane");
   await openMaterialButton().scrollIntoViewIfNeeded();
   observe("floorMaterial", await selectedMaterialName());
@@ -1116,18 +1266,22 @@ async function pageMaterialColor() {
   observe("floorColorBefore", await materialColor().inputValue());
   await materialColor().fill(BOOK.floor.color);
   await settle(800);
-  await capture("material-color", "floor-color", "E3", "「Plane Material」のBase ColorのRGBを #8fb573 にする。床が緑になる", {
+  await capture("material-color", "floor-color", "E3", `「Plane Material」のBase ColorのRGBを ${BOOK.floor.color} にする。床が明るい緑になる`, {
     BaseColor見出し: inspector().getByRole("heading", { name: /^Base Color/ }),
     RGB: materialColor().locator("xpath=.."),
     色の欄: materialColor(),
     Planeへ戻る: backButton(),
+    床: await entitySceneRect("Plane"),
   });
 
   // E4: the result, and the way back to the Entity.
+  const boxInYard = await entitySceneRect("Box");
+  const floorInYard = await entitySceneRect("Plane");
   observe("backButtonOfTheFloor", await backButton().innerText());
-  await capture("material-color", "colors-result", "E4", "空の下の、明るい茶色のBoxと緑の床。Inspector上部の「Planeへ戻る」でEntityの表示へ戻る", {
+  await capture("material-color", "colors-result", "E4", "夕焼けの空の下の、茶色のBox（デッキ）と緑の床。Inspector上部の「Planeへ戻る」でEntityの表示へ戻る", {
     Planeへ戻る: backButton(),
-    Box: boxRect,
+    Box: boxInYard,
+    床: floorInYard,
     空: sceneCanvas(),
   });
   await backButton().click();
@@ -1135,105 +1289,12 @@ async function pageMaterialColor() {
   observe("afterBackButton", (await inspector().innerText()).split("\n").filter(Boolean).slice(0, 2));
 
   // The same view without the outline of the selected floor (the Light is outside the view).
-  const floorRect = await entitySceneRect("Plane");
   await selectEntity("Light");
-  await capture("material-color", "colors-scene", "E4", "色を変えた後のシーン。青空の下に茶色のBoxと緑の床（選択の枠なし）", {
-    床: floorRect,
-    Box: boxRect,
+  await capture("material-color", "colors-scene", "E4", "色を変えた後のシーン。夕焼けの空の下に茶色のBox（デッキ）と緑の床（選択の枠なし）", {
+    床: floorInYard,
+    Box: boxInYard,
     空: sceneCanvas(),
   });
-  for (const entry of manifest.captures) {
-    if (entry.group === "material-color" && ["floor-color", "colors-result"].includes(entry.name)) entry.targets.床 = toPixels(await unionBox(floorRect));
-  }
-  await waitUntilSaved();
-}
-
-/** F 「画像の看板」: a rabbit picture from the store on a Plane named 看板. */
-async function pageSign() {
-  console.log("F sign");
-
-  // F1: アセットストア → 3Dと演出 → 透過画像 → 「うさぎ」 → プロジェクトに追加.
-  await openStore("透過画像");
-  const cards = store().locator("[data-catalog-card]");
-  observe("transparentImages", { count: await cards.count(), names: (await cards.allInnerTexts()).map((text) => text.split("\n")[0]) });
-  const search = store().getByRole("textbox", { name: "透過画像を検索" });
-  await search.fill(BOOK.sign.image);
-  await settle(800);
-  const rabbit = cards.first();
-  await rabbit.click();
-  const detail = store().getByLabel("選択したアセットの詳細");
-  await detail.getByRole("img", { name: `${BOOK.sign.image}のプレビュー` }).waitFor();
-  await settle(1500);
-  const addRabbit = detail.getByRole("button", { name: "プロジェクトに追加", exact: true });
-  await addRabbit.scrollIntoViewIfNeeded();
-  observe("rabbitDetail", (await detail.innerText()).split("\n").filter(Boolean));
-  await capture("sign", "rabbit-store", "F1", "アセットストア → 3Dと演出 → 透過画像 → 「うさぎ」で検索 → カード → 「プロジェクトに追加」", {
-    "3Dと演出": store().getByRole("navigation", { name: "素材と機能" }).getByRole("group", { name: "3Dと演出" }),
-    透過画像: storeCategory("透過画像"),
-    検索欄: search,
-    うさぎのカード: rabbit,
-    プロジェクトに追加: addRabbit,
-    詳細: detail,
-  });
-  await addRabbit.click();
-  await detail.getByRole("status").filter({ hasText: "追加しました" }).waitFor({ timeout: 60_000 });
-  observe("rabbitAdded", { message: await detail.getByRole("status").innerText(), storeStaysOpen: (await store().count()) > 0 });
-  await capture("sign", "rabbit-added", "F1", "追加後の表示。ストアは開いたままなので右上の×で閉じる", {
-    追加の表示: detail.getByRole("status"),
-    閉じる: store().getByRole("button", { name: "「アセットストア」を閉じる" }),
-  });
-  await closeStore();
-
-  // F2: 素材を追加 → Entityを作成 → 基本形状 → Plane, named 看板.
-  const menu = await openAddMenu();
-  await menu.getByRole("button", { name: "Entityを作成", exact: true }).click();
-  await menu.getByRole("button", { name: /^基本形状/ }).click();
-  await settle(300);
-  const planeItem = menu.getByRole("menuitem", { name: "Plane", exact: true });
-  await capture("sign", "plane-menu", "F2", "素材を追加 → Entityを作成 → 基本形状 → Plane", {
-    素材を追加: banner().getByRole("button", { name: "素材を追加", exact: true }),
-    Entityを作成: menu.getByRole("button", { name: "Entityを作成", exact: true }),
-    基本形状: menu.getByRole("button", { name: /^基本形状/ }),
-    Plane: planeItem,
-    メニュー: menu,
-  });
-  await planeItem.click();
-  await settle(800);
-  observe("newPlane", { ...(await readTransform()), material: await selectedMaterialName(), hierarchy: await hierarchyOutline() });
-  await capture("sign", "plane-added", "F2", "追加直後のPlane（Hierarchyの一番下、床と同じ向きで寝ている）。Inspector上部の名前欄で「看板」に変える", {
-    新しいPlaneの行: entityLine("Plane", 1),
-    Entity名: entityNameField(),
-    Transform: transformRows(),
-  });
-  await renameSelectedEntity(BOOK.sign.name);
-
-  // F3: stand it up on the Box. The picture side faces +Z, towards the starting point.
-  await setVector("位置", BOOK.sign.position);
-  await setVector("回転", BOOK.sign.rotation);
-  await setVector("大きさ", BOOK.sign.scale);
-  await capture("sign", "sign-transform", "F3", "名前を「看板」にして、位置 -2.5 / 1.7 / -3、回転 0 / 0 / 0、大きさ 1.4 / 1.4 / 1", {
-    Entity名: entityNameField(),
-    Transform: transformRows(),
-    位置: vectorRow("位置"),
-    回転: vectorRow("回転"),
-    大きさ: vectorRow("大きさ"),
-    看板の行: entityLine(BOOK.sign.name),
-    看板: await entitySceneRect(BOOK.sign.name),
-  });
-
-  // F4: the rabbit material.
-  const slot = inspector().getByRole("combobox", { name: "Defaultのマテリアル" });
-  await slot.scrollIntoViewIfNeeded();
-  observe("signMaterialOptions", await slot.locator("option").allInnerTexts());
-  await slot.selectOption({ label: BOOK.sign.image });
-  await settle(1500);
-  await capture("sign", "sign-material", "F4", "看板のマテリアル欄で「うさぎ」を選ぶ。背景は透明になり、うさぎがBoxの上に立つ", {
-    マテリアル欄: slot,
-    マテリアル見出し: inspector().getByRole("heading", { name: "マテリアル", exact: true }),
-    看板: await entitySceneRect(BOOK.sign.name),
-    Box: await entitySceneRect("Box"),
-  });
-  observe("hierarchyAfterSign", await hierarchyOutline());
   await waitUntilSaved();
 }
 
@@ -1248,125 +1309,227 @@ async function hierarchyOutline() {
     );
 }
 
-/** H 「ストアのベンチと木を置く」. */
+const setSearch = () => store().getByRole("textbox", { name: "3Dセットを検索" });
+const setList = () => store().getByRole("region", { name: "3Dセット一覧" });
+const treeNames = () => [BOOK.tree.card, BOOK.tree.right, BOOK.tree.left];
+/** Everything that moves by itself; hidden while another Entity is measured in the 3D view. */
+const movingThings = () => [...treeNames(), BOOK.furnish[0].card];
+
+/**
+ * Open the store's 3Dセット list, search and select a card. Returns the card,
+ * its add button and what the search found.
+ */
+async function findSet(item) {
+  await openStore("3Dセット");
+  await setSearch().fill(item.search);
+  await settle(800);
+  const names = await listTitles("3Dセット一覧");
+  const card = listCard("3Dセット一覧", item.card);
+  await card.click();
+  await waitForThumbnail(card);
+  return {
+    card,
+    add: store().getByRole("button", { name: `${item.card}をシーンへ追加` }),
+    found: { search: item.search, count: await setList().getByRole("status").innerText(), names },
+  };
+}
+
+/** Press the add button of the selected set and wait until its parent row is in the Hierarchy. */
+async function addSet(item, add) {
+  const before = await hierarchyOutline();
+  await add.click();
+  await entityRow(item.card).waitFor({ timeout: 90_000 });
+  await settle(2500);
+  const after = await hierarchyOutline();
+  const result = {
+    storeStaysOpen: (await store().count()) > 0,
+    status: await statusBarText(),
+    selectedAfterAdding: await entityNameField().inputValue().catch(() => null),
+    placedAt: await readTransform().catch(() => null),
+    newRows: after.filter((row) => !before.includes(row)),
+  };
+  await closeStore();
+  return result;
+}
+
+/** H 「家と木を置く」: the house from the store, a garden tree, and its copy. */
 async function pageImportAssets() {
   console.log("H import-assets");
+  const house = BOOK.house;
+  const tree = BOOK.tree;
+  await lookAt(VIEW.house, "house");
 
-  // H1: 3Dセット → 「ベンチ」.
+  // H1: Assets panel → アセットストア → 3Dセット → 「小屋」.
+  await capture("import-assets", "store-button", "H1", "Assetsパネルの「アセットストア」ボタンからストアを開く", {
+    アセットストア: storeButton(),
+    Assets: assetsPanel(),
+  });
   await openStore("3Dセット");
   observe("setStore", {
-    count: await store().getByRole("region", { name: "3Dセット一覧" }).getByRole("status").innerText(),
+    count: await setList().getByRole("status").innerText(),
     categories: await store().getByRole("combobox", { name: "3Dセットのカテゴリ" }).locator("option").allInnerTexts(),
     names: await listTitles("3Dセット一覧"),
   });
-  await store().getByRole("combobox", { name: "3Dセットのカテゴリ" }).selectOption({ index: 2 });
-  await settle(600);
-  observe("setStoreNature", await listTitles("3Dセット一覧"));
-  await store().getByRole("combobox", { name: "3Dセットのカテゴリ" }).selectOption({ index: 0 });
-  const search = store().getByRole("textbox", { name: "3Dセットを検索" });
-  await search.fill(BOOK.bench.search);
-  await settle(800);
-  const benchCard = listCard("3Dセット一覧", BOOK.bench.card);
-  await benchCard.click();
-  await waitForThumbnail(benchCard);
-  const addBench = store().getByRole("button", { name: `${BOOK.bench.card}をシーンへ追加` });
-  observe("benchSearch", { count: await store().getByRole("region", { name: "3Dセット一覧" }).getByRole("status").innerText(), names: await listTitles("3Dセット一覧") });
-  await capture("import-assets", "bench-store", "H1", "アセットストア → 3Dと演出 → 3Dセット → 「ベンチ」で検索 → 「ベンチ」のカード → 「ベンチをシーンへ追加」", {
+  const houseSet = await findSet(house);
+  observe("houseSearch", houseSet.found);
+  observe("houseDetail", (await store().innerText()).split("\n").filter((line) => /原点|Collider|ライト|灯り/.test(line)).slice(0, 6));
+  await capture("import-assets", "house-store", "H1", `アセットストア → 3Dと演出 → 3Dセット → 「${house.search}」で検索 → 「${house.card}」のカード → 「${house.card}をシーンへ追加」`, {
     "3Dセット": storeCategory("3Dセット"),
-    検索欄: search,
-    ベンチのカード: benchCard,
-    ベンチをシーンへ追加: addBench,
+    検索欄: setSearch(),
+    小屋のカード: houseSet.card,
+    小屋をシーンへ追加: houseSet.add,
   }, { wait: 3000 });
-  await addBench.click();
-  await entityRow(BOOK.bench.card).waitFor({ timeout: 60_000 });
-  await settle(2500);
-  observe("benchAdded", { storeStaysOpen: (await store().count()) > 0, status: await statusBarText(), transform: await readTransform() });
+  observe("houseAdded", await addSet(house, houseSet.add));
 
-  // H2: the same list → 「木」.
-  await openStore("3Dセット");
-  await store().getByRole("textbox", { name: "3Dセットを検索" }).fill(BOOK.tree.search);
-  await settle(800);
-  const treeCard = listCard("3Dセット一覧", BOOK.tree.card);
-  await treeCard.click();
-  await waitForThumbnail(treeCard);
-  const addTree = store().getByRole("button", { name: `${BOOK.tree.card}をシーンへ追加` });
-  observe("treeSearch", { count: await store().getByRole("region", { name: "3Dセット一覧" }).getByRole("status").innerText(), names: await listTitles("3Dセット一覧") });
-  await capture("import-assets", "tree-store", "H2", "同じ3Dセットで「木」を検索 → 「木」のカード → 「木をシーンへ追加」", {
-    検索欄: store().getByRole("textbox", { name: "3Dセットを検索" }),
-    木のカード: treeCard,
-    木をシーンへ追加: addTree,
-  }, { wait: 3000 });
-  await addTree.click();
-  await entityRow(BOOK.tree.card).waitFor({ timeout: 60_000 });
-  await settle(2500);
-  observe("treeAdded", { storeStaysOpen: (await store().count()) > 0, status: await statusBarText(), transform: await readTransform() });
-  await closeStore();
-  observe("hierarchyAfterSets", await hierarchyOutline());
-
-  // H3: move the parents. The bench already faces +Z (the starting point), so its rotation stays 0.
-  await selectEntity(BOOK.tree.card);
-  await setVector("位置", BOOK.tree.leftPosition);
-  await selectEntity(BOOK.bench.card);
-  await setVector("位置", BOOK.bench.position);
-  await settle(800);
-  await capture("import-assets", "bench-transform", "H3", "親の行「ベンチ」を選び、位置 0 / 0 / -7（回転と大きさはそのまま）。子は「ベンチ本体」", {
-    親ベンチの行: entityLine(BOOK.bench.card),
-    子ベンチ本体の行: entityLine("ベンチ本体"),
-    親子の行: [entityLine(BOOK.bench.card), entityLine("ベンチ本体")],
+  // H2: the parent row carries the whole house. Its model and two lamps are the children.
+  await selectEntity(house.card); // the first row with this name is the parent
+  await setVector("位置", house.position);
+  await settle(1200);
+  const houseChildren = [entityLine(house.card, 1), entityLine("灯り 1"), entityLine("灯り 2")];
+  await capture("import-assets", "house-transform", "H2", `親の行「${house.card}」を選び、位置 ${house.position.join(" / ")}（回転と大きさはそのまま）。子は同じ名前のモデルと「灯り 1」「灯り 2」。玄関の前にBoxのデッキが来る`, {
+    親小屋の行: entityLine(house.card, 0),
+    子の行: houseChildren,
+    親子の行: [entityLine(house.card, 0), ...houseChildren],
     Transform: transformRows(),
     位置: vectorRow("位置"),
-    ベンチ: await entitySceneRect(BOOK.bench.card),
-  });
-  await selectEntity(BOOK.tree.card);
-  await capture("import-assets", "tree-transform", "H3", "親の行「木」を選び、位置 -2.5 / 0 / -9。子は「本体」", {
-    親木の行: entityLine(BOOK.tree.card),
-    子本体の行: entityRow("本体").locator("xpath=ancestor::*[@role='treeitem'][1]"),
-    Transform: transformRows(),
-    位置: vectorRow("位置"),
-    木: await entitySceneRect(BOOK.tree.card),
+    家: await entitySceneRect(house.card, { nth: 1 }),
   });
 
-  // H4: right-click the tree parent → 複製, move the copy, name both.
-  const menu = await openHierarchyMenu(BOOK.tree.card);
+  // H3: the same list → 「庭木」.
+  const treeSet = await findSet(tree);
+  observe("treeSearch", treeSet.found);
+  await capture("import-assets", "tree-store", "H3", `同じ3Dセットで「${tree.search}」を検索 → 「${tree.card}」のカード → 「${tree.card}をシーンへ追加」`, {
+    検索欄: setSearch(),
+    木のカード: treeSet.card,
+    木をシーンへ追加: treeSet.add,
+  }, { wait: 3000 });
+  observe("treeAdded", await addSet(tree, treeSet.add));
+  await selectEntity(tree.card);
+  await setVector("位置", tree.rightPosition);
+  await settle(1200);
+  await capture("import-assets", "tree-transform", "H3", `親の行「${tree.card}」を選び、位置 ${tree.rightPosition.join(" / ")}（家の右）。子は「本体」`, {
+    親木の行: entityLine(tree.card),
+    子本体の行: entityLine("本体"),
+    Transform: transformRows(),
+    位置: vectorRow("位置"),
+    木: await entitySceneRect(tree.card),
+  });
+
+  // H4: right-click the tree parent → 複製, move the copy to the left of the house, name both.
+  const menu = await openHierarchyMenu(tree.card);
   const duplicate = menu.getByRole("menuitem", { name: "複製" });
   observe("hierarchyMenu", (await menu.getByRole("menuitem").allInnerTexts()).map((t) => t.replace(/\n/g, " ")));
-  await capture("import-assets", "tree-duplicate-menu", "H4", "親の行「木」を右クリック → 「複製」", { 複製: duplicate, メニュー: menu, 木の行: entityLine(BOOK.tree.card) });
+  await capture("import-assets", "tree-duplicate-menu", "H4", `親の行「${tree.card}」を右クリック → 「複製」`, { 複製: duplicate, メニュー: menu, 木の行: entityLine(tree.card) });
   await duplicate.click();
   await settle(800);
   observe("afterDuplicate", { selectedName: await entityNameField().inputValue(), transform: await readTransform(), hierarchy: await hierarchyOutline() });
-  await renameSelectedEntity(BOOK.tree.right);
-  await setVector("位置", BOOK.tree.rightPosition);
-  await selectEntity(BOOK.tree.card);
-  await renameSelectedEntity(BOOK.tree.left);
-  await selectEntity(BOOK.tree.right);
-  await settle(800);
-  await capture("import-assets", "trees-placed", "H4", "複製した木を 2.5 / 0 / -9 に置き、「木（左）」「木（右）」と名前を付けた広場", {
-    木左の行: entityLine(BOOK.tree.left),
-    木右の行: entityLine(BOOK.tree.right),
+  await renameSelectedEntity(tree.left);
+  await setVector("位置", tree.leftPosition);
+  await selectEntity(tree.card);
+  await renameSelectedEntity(tree.right);
+  await selectEntity(tree.left);
+  await settle(1200);
+  await capture("import-assets", "trees-placed", "H4", `複製した木を ${tree.leftPosition.join(" / ")} に置き、「${tree.left}」「${tree.right}」と名前を付けたところ。家の左右に木が立つ`, {
+    木左の行: entityLine(tree.left),
+    木右の行: entityLine(tree.right),
     Entity名: entityNameField(),
     位置: vectorRow("位置"),
-    木右: await entitySceneRect(BOOK.tree.right),
-    木左: await entitySceneRect(BOOK.tree.left),
-    ベンチ: await entitySceneRect(BOOK.bench.card),
+    木右: await entitySceneRect(tree.right, { quiet: [tree.left] }),
+    木左: await entitySceneRect(tree.left, { quiet: [tree.right] }),
+    家: await entitySceneRect(house.card, { nth: 1, quiet: [tree.left, tree.right] }),
   });
+  observe("hierarchyAfterHouseAndTrees", await hierarchyOutline());
   await waitUntilSaved();
 }
 
-/** I: the finished plaza in Play, then the export dialog. */
+// The camera for each thing that goes into the room (the fire stays in the house view).
+const FURNISH_VIEW = { lamp: "insideLamp", bed: "inside", shelf: "inside" };
+
+/** F 「焚き火と家具を置く」: a fire in the garden, then a bed, a bookshelf and a lamp inside the house. */
+async function pageFurnish() {
+  console.log("F furnish");
+  const added = {};
+  let view = null;
+  for (const [index, item] of BOOK.furnish.entries()) {
+    const step = `F${index + 1}`;
+    const where = item.position.join(" / ");
+    const wanted = FURNISH_VIEW[item.key];
+    if (wanted && wanted !== view) {
+      // The furniture goes into the room, so the camera moves in through the door.
+      await lookAt(VIEW[wanted], wanted);
+      view = wanted;
+    }
+    const found = await findSet(item);
+    await capture("furnish", `${item.key}-store`, step, `アセットストア → 3Dセット → 「${item.search}」で検索 → 「${item.card}」のカード → 「${item.card}をシーンへ追加」`, {
+      検索欄: setSearch(),
+      カード: found.card,
+      シーンへ追加: found.add,
+    }, { wait: 3000 });
+    const result = await addSet(item, found.add);
+    await selectEntity(item.card);
+    await setVector("位置", item.position);
+    await settle(1200);
+    await entityRow(item.card).scrollIntoViewIfNeeded();
+    // What is drawn: the model row of the set (the lights and particles only change the light around it).
+    const model = item.model ? { name: item.model, nth: 0 } : { name: item.card, nth: 1 };
+    const rect = await entitySceneRect(model.name, { nth: model.nth, quiet: movingThings().filter((name) => name !== item.card) });
+    await capture("furnish", `${item.key}-placed`, step, item.indoors
+      ? `親の行「${item.card}」を選び、位置 ${where}。${item.name}が家の中に入る（玄関の内側から見た視点）`
+      : `親の行「${item.card}」を選び、位置 ${where}。${item.name}が家の前の庭に入る`, {
+      行: entityLine(item.card, 0),
+      位置: vectorRow("位置"),
+      シーン内: rect,
+    });
+    added[item.key] = { ...found.found, ...result, sceneRectFound: Boolean(rect) };
+  }
+  observe("furnishAdded", added);
+  observe("hierarchyAfterFurnish", await hierarchyOutline());
+  await lookAt(VIEW.house, "house after the furniture");
+  await waitUntilSaved();
+}
+
+/** Where the player stands in Play, as 「診断」 shows it: [x, y, z]. */
+async function playPosition() {
+  await settle(800); // the reading follows the player with a short delay
+  const text = await readCamera();
+  return { text, at: (text ?? "").split(",").map((value) => Number(value)) };
+}
+
+/** Walk forward (W) in short bursts until the player's Z is close to `z`. */
+async function walkToZ(z) {
+  const trail = [];
+  for (let attempt = 0; attempt < 8; attempt += 1) {
+    const { text, at } = await playPosition();
+    trail.push(text);
+    const left = at[2] - z;
+    if (!(left > 0.2)) break;
+    await walk("w", Math.max(60, Math.min(500, Math.round(left * 200)))); // about 5 m a second
+  }
+  return trail;
+}
+
+/** I: the finished world in Play (from the start, at the door, inside), then the export dialog. */
 async function pageFinishCheck() {
   console.log("I finish-check");
 
-  // I3: Play from the starting point: the finished plaza.
+  // I3: Play from the starting point, then walk up to the deck and in through the door.
   await startPlay();
-  await capture("finish-check", "play-result", "I3", "完成した広場を開始位置からPlayで見たところ", {
+  await capture("finish-check", "play-result", "I3", "完成したワールドを開始位置からPlayで見たところ。正面に家、左手前に焚き火", {
     PlayWindow: sceneCanvas(),
     Stop: stopButton(),
     操作の案内: playHint(),
   }, { wait: 1500 });
-  // Look around a little, as a visitor would.
-  await playDrag(-160, 0);
-  await capture("finish-check", "play-look-left", "I3", "Play中に視点を左へ向けたところ（看板）", { PlayWindow: sceneCanvas() });
-  await playDrag(160, 0);
+  const toDeck = await walkToZ(PLAY_STOPS.deck);
+  await capture("finish-check", "play-door", "I3", "Wキーで歩いてデッキの上に立ち、開いた扉から家の中をのぞいたところ", { PlayWindow: sceneCanvas(), 操作の案内: playHint() }, { wait: 1200 });
+  const toRoom = await walkToZ(PLAY_STOPS.room);
+  await capture("finish-check", "play-inside", "I3", "そのままWキーで玄関まで進んだところ。正面に本棚、上に天井の灯り", { PlayWindow: sceneCanvas(), 操作の案内: playHint() }, { wait: 1200 });
+  // Turning the view needs a drag. Headless Chromium refuses the mouse capture
+  // that the drag asks for, so from here on the violet panel says
+  // 「マウスを固定できません…」; a reader's browser shows 「マウス固定中…」 instead.
+  await playDrag(PLAY_STOPS.turn, 0);
+  observe("playHintAfterDrag", await playHint().getByRole("status").innerText());
+  await capture("finish-check", "play-inside-left", "I3", "家の中で視点を左へ向けたところ。ベッド、天井の灯り、本棚が並ぶ（ヘッドレスのブラウザーではマウスを固定できないので、案内の3行目は読者の画面と違う）", { PlayWindow: sceneCanvas(), 操作の案内: playHint() }, { wait: 1200 });
+  observe("playWalk", { toDeck, toRoom, turnedBy: PLAY_STOPS.turn, end: (await playPosition()).text });
 
   // I4: Stop, then 「プロジェクトを書き出す」.
   await stopPlay();
@@ -1391,6 +1554,11 @@ async function pageFinishCheck() {
   await dialog.getByRole("button", { name: "閉じる" }).click();
   await dialog.waitFor({ state: "detached" });
 }
+
+// Where the player stops in Play (Z): on the deck in front of the door, then
+// in the doorway (further in, the bookshelf fills the picture). `turn` is the drag (pixels, negative = left) that turns
+// the view about a third of a quarter turn towards the bed.
+const PLAY_STOPS = { deck: 3.0, room: 1.7, turn: -300 };
 
 /** J 「作品を紹介して公開する」: publication fields and the publish dialog. */
 async function pagePublish() {
@@ -1464,12 +1632,12 @@ async function pagePublish() {
   await waitUntilSaved();
 }
 
-/** K: pictures of the finished plaza for the cover and the opening page. */
+/** K: pictures of the finished world for the cover and the opening page. */
 async function pageBeauty() {
   console.log("K beauty");
 
-  // No grid, no start marker, nothing selected in view. These switches are in
-  // the side panels, so they are set before the view is enlarged or resized.
+  // No grid. The switch is in the side panels, so it is set before the view is
+  // enlarged or resized.
   await openSceneSettings();
   const grid = inspector().getByRole("checkbox", { name: "グリッドを表示" });
   await grid.scrollIntoViewIfNeeded();
@@ -1482,7 +1650,8 @@ async function pageBeauty() {
   await grid.uncheck();
   await closeSceneSettings();
 
-  // Play first, while the start marker is still switched on.
+  // Play first. The violet panel with the controls is part of every Play view;
+  // Studio has no switch for it.
   await selectEntity("Light"); // its icon and gizmo are far above the view
   await setEnlarged(true);
   await startPlay();
@@ -1497,56 +1666,155 @@ async function pageBeauty() {
   await settle(2500);
   await setEnlarged(false);
 
-  // The editing view: hide the start marker with its eye in the Hierarchy, and
-  // set the camera while the panels are still there (the Light stays selected,
-  // its icon and gizmo are outside the picture).
-  const spawnEye = hierarchy().getByRole("button", { name: /^SpawnPointを(有効|無効)にする$/ });
-  await spawnEye.click();
-  await selectEntity("Light");
-  await zoomOut(-2);
-  await panDown(0.12); // the horizon moves down, more sky
-  await selectEntity("Light");
+  // The editing view. The camera is set while the panels are there, then the
+  // empty sky is clicked so that nothing is selected: no gizmo and no outline.
+  // The small lamp icons of the Point Lights (house, fire, ceiling lamp) are
+  // drawn in every editing view; only the recording view leaves them out.
 
-  // K1: landscape.
+  // K1: landscape, three-quarter view and front view.
+  await lookAt(VIEW.wide, "beauty wide");
+  observe("beautyNothingSelected", await selectNothing());
   await setEnlarged(true);
-  observe("beautyCameraLandscape", await readCamera());
-  await capture("beauty", "landscape-wide", "K1", "完成した広場と青空（編集画面、シーンだけを広げた表示。グリッド・開始位置の目印・選択枠なし）", { 画像: sceneCanvas() }, { wait: 1500 });
-  await orbit(20, 0);
-  await orbit(0, -3);
-  observe("beautyCameraFront", await readCamera());
-  await capture("beauty", "landscape-front", "K1", "完成した広場を正面から見たところ（編集画面、シーンだけを広げた表示）", { 画像: sceneCanvas() }, { wait: 1500 });
+  await capture("beauty", "landscape-wide", "K1", "完成した家と庭を斜め前から見たところ（編集画面、シーンだけを広げた表示。グリッドと選択枠なし。Point Lightの小さな目印は残る）", { 画像: sceneCanvas() }, { wait: 1500 });
+  await setEnlarged(false);
+  await cleanShot("landscape-wide-clean", "16:9", "K1", "同じ視点を「録画」パネルの録画ビュー（編集中の視点、16:9）で表示。グリッド・ギズモ・ライトの目印がない");
+  await lookAt(VIEW.front, "beauty front");
+  await selectNothing();
+  await setEnlarged(true);
+  await capture("beauty", "landscape-front", "K1", "完成した家と庭を正面から見たところ（編集画面、シーンだけを広げた表示）", { 画像: sceneCanvas() }, { wait: 1500 });
+  await setEnlarged(false);
+  await cleanShot("landscape-front-clean", "16:9", "K1", "正面の視点を録画ビュー（編集中の視点、16:9）で表示。グリッド・ギズモ・ライトの目印がない");
 
   // K2: portrait, for the cover. The view is narrower, so the camera steps back
-  // until the sign, the bench and both trees fit; the upper part stays sky.
+  // and looks a little higher: sky above, the house, the fire and the lawn below.
+  await lookAt(VIEW.cover, "beauty cover");
+  await selectNothing();
+  await setEnlarged(true);
   await page.setViewportSize(PORTRAIT_VIEWPORT);
   await settle(2500);
-  await zoomOut(6);
   observe("portraitCanvas", await sceneCanvas().boundingBox());
-  observe("beautyCameraPortrait", await readCamera());
-  await capture("beauty", "portrait-plaza", "K2", "縦長（表紙用）：上の約4割が空、その下に看板・ベンチ・2本の木が収まる（編集画面、正面の視点）", { 画像: sceneCanvas() }, { wait: 1500 });
-
-  // Put the editor back as the book leaves it.
+  await capture("beauty", "portrait-house", "K2", "縦長（表紙用）：上に夕焼けの空、中央に家、手前に焚き火と芝生（編集画面、斜め前の視点。Point Lightの小さな目印は残る）", { 画像: sceneCanvas() }, { wait: 1500 });
   await page.setViewportSize(VIEWPORT);
   await settle(2500);
   await setEnlarged(false);
-  await spawnEye.click();
-  await settle(500);
+  await cleanShot("portrait-clean", "4:5", "K2", "縦長（表紙用）：同じ視点を録画ビュー（編集中の視点、4:5）で表示。グリッド・ギズモ・ライトの目印がない", PORTRAIT_VIEWPORT);
+  await zoomOut(VIEW.coverTall.zoom - VIEW.cover.zoom);
+  await rememberView(VIEW.coverTall, "beauty cover tall");
+  await cleanShot("portrait-clean-tall", "9:16", "K2", "縦長（表紙用）：同じ向きで少し離れ、録画ビュー（編集中の視点、9:16）で表示。グリッド・ギズモ・ライトの目印がない", PORTRAIT_VIEWPORT);
+  await resetRecordingPanel();
+
+  // Put the editor back as the book leaves it.
+  await lookAt(VIEW.house, "house at the end");
   await openSceneSettings();
   await inspector().getByRole("checkbox", { name: "グリッドを表示" }).check();
   await closeSceneSettings();
   await waitUntilSaved();
 }
 
+// The 「録画」 panel of the scene toolbar can show the scene as a recording
+// would see it: 「録画ビューを表示」 with 「編集中の視点」 and without
+// 「グリッドやギズモを映す」 draws the editing view with no grid, gizmo, outline
+// or light icons, in the chosen aspect ratio (bars fill the rest of the view).
+// Nothing is recorded: 「録画を開始」 is never pressed.
+const recordingPanelClose = () => page.getByRole("button", { name: "録画パネルを閉じる" });
+const recordingButton = () => page.getByRole("button", { name: "録画", exact: true }).first();
+const recordingCheckbox = (label) => page.getByRole("checkbox", { name: label, exact: true });
+const RECORDING_SWITCHES = ["エディターのパネルを表示", "グリッドやギズモを映す", "REC表示（動画には入りません）"];
+
+async function openRecordingPanel() {
+  if (!(await recordingPanelClose().count())) {
+    await recordingButton().click();
+    await recordingPanelClose().waitFor();
+    await settle(400);
+  }
+}
+
+/**
+ * Photograph the current editing view as a clean frame in the recording view.
+ * `aspect` is one of the panel's ratios ("16:9", "9:16", "1:1", "4:5"). A
+ * failure here is recorded and does not stop the run.
+ */
+async function cleanShot(name, aspect, step, shows, viewport = VIEWPORT) {
+  const notes = { aspect };
+  try {
+    await openRecordingPanel();
+    if (!manifest.observations.recordingPanel) {
+      observe("recordingPanel", {
+        button: await recordingButton().getAttribute("title"),
+        aspects: await page.getByRole("radiogroup", { name: "アスペクト比" }).getByRole("radio").evaluateAll((list) => list.map((b) => `${b.innerText}（${b.title}）${b.getAttribute("aria-checked") === "true" ? " ←" : ""}`)),
+        cameras: await page.getByRole("radiogroup", { name: "録画に使うカメラ" }).getByRole("radio").evaluateAll((list) => list.map((b) => `${b.innerText}${b.getAttribute("aria-checked") === "true" ? " ←" : ""}`)),
+        switches: Object.fromEntries(await Promise.all(RECORDING_SWITCHES.map(async (label) => [label, await recordingCheckbox(label).isChecked()]))),
+      });
+    }
+    await page.getByRole("radiogroup", { name: "アスペクト比" }).getByRole("radio", { name: aspect, exact: true }).click();
+    await page.getByRole("radiogroup", { name: "録画に使うカメラ" }).getByRole("radio", { name: "編集中の視点" }).click();
+    for (const label of RECORDING_SWITCHES) await recordingCheckbox(label).uncheck();
+    await page.getByRole("button", { name: "録画ビューを表示" }).click();
+    await page.getByRole("region", { name: "録画ビュー" }).first().waitFor();
+    await recordingPanelClose().click();
+    if (viewport !== VIEWPORT) await page.setViewportSize(viewport);
+    await settle(2500);
+    // The picture keeps its ratio inside the view; the rest is filled with bars.
+    const box = await sceneCanvas().boundingBox();
+    const [w, h] = aspect.split(":").map(Number);
+    const scale = Math.min(box.width / w, box.height / h);
+    const frame = [box.x + (box.width - w * scale) / 2, box.y + (box.height - h * scale) / 2, w * scale, h * scale];
+    notes.view = box;
+    notes.frame = frame;
+    await capture("beauty", name, step, shows, { 画像: { rect: frame }, 録画ビュー: sceneCanvas(), 編集表示へ戻る: page.getByRole("button", { name: "編集表示へ戻る" }).first() }, { wait: 1500 });
+    notes.captured = true;
+  } catch (error) {
+    notes.failure = String(error?.message ?? error).slice(0, 600);
+    await page.screenshot({ path: path.join(options.out, `failure-${name}.png`) }).catch(() => {});
+  }
+  // Back to the editing view, whatever happened.
+  if (viewport !== VIEWPORT) {
+    await page.setViewportSize(VIEWPORT);
+    await settle(2500);
+  }
+  if (await recordingPanelClose().count()) await recordingPanelClose().click();
+  const back = page.getByRole("button", { name: "編集表示へ戻る" }).first();
+  if (await back.count()) await back.click();
+  await page.getByRole("region", { name: "シーン", exact: true }).waitFor();
+  await settle(1200);
+  observe(`cleanView:${name}`, notes);
+}
+
+/**
+ * Click the empty sky at the top of the 3D view: the selection is cleared, so
+ * no gizmo, outline or highlighted icon is drawn. Returns false (and selects
+ * the Light again) if the click landed on something.
+ */
+async function selectNothing() {
+  const box = await sceneCanvas().boundingBox();
+  await page.mouse.click(box.x + box.width / 2, box.y + Math.min(120, box.height * 0.16));
+  await settle(500);
+  await restPointer();
+  if (await entityNameField().isVisible().catch(() => false)) {
+    await parkSelection();
+    return false;
+  }
+  return true;
+}
+
+/** Leave the 「録画」 panel as a new project has it. */
+async function resetRecordingPanel() {
+  try {
+    await openRecordingPanel();
+    await page.getByRole("radiogroup", { name: "アスペクト比" }).getByRole("radio", { name: "16:9", exact: true }).click();
+    await page.getByRole("radiogroup", { name: "録画に使うカメラ" }).getByRole("radio", { name: "録画用カメラ" }).click();
+    await recordingCheckbox(RECORDING_SWITCHES[2]).check();
+    await recordingPanelClose().click();
+    await settle(400);
+  } catch (error) {
+    observe("recordingPanelReset", String(error?.message ?? error).slice(0, 300));
+  }
+}
+
 /** 「このビューだけを広げる」 / 「パネルを戻す」 at the left of the scene toolbar. */
 async function setEnlarged(on) {
   await sceneView().getByRole("button", { name: on ? "このビューだけを広げる" : "パネルを戻す" }).click();
   await settle(1500);
-}
-
-/** Slide the picture down (positive) or up by a fraction of the view height. */
-async function panDown(fraction) {
-  const { height } = await sceneCanvas().boundingBox();
-  await sceneDrag(0, fraction * height, "right");
 }
 
 /** The final values of every Entity, read from the Inspector. */
@@ -1589,8 +1857,8 @@ try {
   await pageSkyLight();
   await pageColliderSpawn();
   await pageMaterialColor();
-  await pageSign();
   await pageImportAssets();
+  await pageFurnish();
   await pageFinishCheck();
   await pagePublish();
   await recordFinalTransforms();

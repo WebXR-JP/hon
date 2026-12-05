@@ -6,7 +6,7 @@
 
 [ダウンロード](https://github.com/WebXR-JP/hon/releases) · [入門書の見本（PDF）](examples/first-xrift.pdf) · [9種類のテンプレート](docs/templates/README.md)
 
-テンプレートを選んで文章・画像・コードの枠を配置し、PDFかPNGに書き出します。本はJSONと画像のフォルダーとして保存するので、Gitで管理できます。内蔵のMCPサーバーを使うと、AIが開いている本を直接編集できます。
+テンプレートを選んで文章・画像・コードの枠を配置し、PDFかPNGに書き出します。本はJSONと画像のフォルダーとして保存するので、Gitで管理できます。内蔵のMCPサーバーを使うと、開いている本をAIが直接編集できます。
 
 ## 開発
 

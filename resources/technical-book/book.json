@@ -14,7 +14,7 @@
       {
         "id": "01",
         "title": "はじめる準備",
-        "description": "XRiftとStudioを知り、新しいワールドを開きます。",
+        "description": "XRiftとStudioの役割を知り、新しいワールドを作ります。",
         "pageKeys": [
           "studio-role",
           "new-project",
@@ -24,7 +24,7 @@
       {
         "id": "02",
         "title": "形と空をつくる",
-        "description": "箱を台にし、空と光をつけて、歩いて確かめます。",
+        "description": "箱から玄関の台を作り、空と光をつけて歩いて確かめます。",
         "pageKeys": [
           "transform-basics",
           "sky-light",
@@ -33,30 +33,22 @@
       },
       {
         "id": "03",
-        "title": "色と絵をつける",
-        "description": "台と床に色をつけ、絵の看板を立てます。",
+        "title": "家をつくる",
+        "description": "台と床に色をつけ、家と木、焚き火や家具を並べます。",
         "pageKeys": [
           "material-color",
-          "sign"
-        ]
-      },
-      {
-        "id": "04",
-        "title": "モデルを置く",
-        "description": "ベンチと木を置き、全体を歩いて保存します。",
-        "pageKeys": [
           "import-assets",
+          "furnish",
           "finish-check"
         ]
       },
       {
-        "id": "05",
+        "id": "04",
         "title": "アップロードする",
-        "description": "アカウントを用意し、作品をXRiftへ送ります。",
+        "description": "アカウントを用意して、作ったワールドをXRiftへ送ります。",
         "pageKeys": [
           "account-prepare",
-          "publish-prepare",
-          "publish-review"
+          "publish-prepare"
         ]
       }
     ],
@@ -73,11 +65,10 @@
     "pages/sky-light.json",
     "pages/collider-spawn.json",
     "pages/material-color.json",
-    "pages/sign.json",
     "pages/import-assets.json",
+    "pages/furnish.json",
     "pages/finish-check.json",
     "pages/account-prepare.json",
-    "pages/publish-prepare.json",
-    "pages/publish-review.json"
+    "pages/publish-prepare.json"
   ]
 }

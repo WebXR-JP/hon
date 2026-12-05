@@ -29,7 +29,7 @@ def build_templates(root,doc,manifest):
     pages={p['key']:p for p in doc['pages']}
     # Retain identifiers and version-5 primitives. Existing saved documents do not change.
     meta={
-    'book-tech':('本一冊','はじめてのXRift Studio',f'操作を4手順ずつ進める、配置・空と光・色・看板・モデル・アップロードまでの{len(doc["pages"])}ページ'),
+    'book-tech':('本一冊','はじめてのXRift Studio',f'操作を4手順ずつ進める、配置・空と光・色・モデル・アップロードまでの{len(doc["pages"])}ページ'),
     'cover-tech':('基本','技術書の表紙','完成したワールドの実画面と公式ロゴ、編集可能な日本語書名を使った表紙'),
     'toc-tech':('基本','技術書の目次','章・節名と右揃えのページ番号を2段組でまとめた1ページの目次'),
     'toc-editorial':('基本','読みやすい目次','章名・節名・参照ページを揃えた、長い入門書にも使える目次'),

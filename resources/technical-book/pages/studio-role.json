@@ -146,7 +146,7 @@
       "y": 79,
       "width": 72,
       "height": 49,
-      "text": "XRift（エックスリフト）は、作成したワールドを訪れて遊ぶサービスです。URLを開いてPCやスマートフォン、VRヘッドセットで参加できます。ゲスト参加もできます。",
+      "text": "XRift（エックスリフト）は作ったワールドに入って遊ぶサービスです。URLを開いてPCやスマートフォン、VRヘッドセットで参加でき、ゲストでも入れます。",
       "fontFamily": "Noto Sans JP",
       "fontSize": 10.5,
       "lineHeight": 1.55,
@@ -229,7 +229,7 @@
       "y": 174,
       "width": 72,
       "height": 49,
-      "text": "XRift Studio（エックスリフト スタジオ）は、ワールドを作るためのエディターです。本書では床と箱に色をつけ、絵の看板とベンチと木を置いて、空の下の小さな広場を作ります。",
+      "text": "XRift Studio（エックスリフト スタジオ）はワールドを作るエディターです。この本では中に入れる小さな家を夕焼けの空の下に置き、庭木と焚き火、家具を並べます。",
       "fontFamily": "Noto Sans JP",
       "fontSize": 10.5,
       "lineHeight": 1.55,
@@ -239,7 +239,7 @@
     {
       "id": "learn-01034",
       "type": "image",
-      "source": "assets/live/p3-plaza.png",
+      "source": "assets/live/p3-world.png",
       "x": 105,
       "y": 174,
       "width": 80,
@@ -253,7 +253,7 @@
       "y": 222,
       "width": 80,
       "height": 5,
-      "text": "本書で作る広場",
+      "text": "この本で作る家",
       "fontFamily": "Noto Sans JP",
       "fontSize": 7.3,
       "lineHeight": 1.2,
@@ -290,7 +290,7 @@
       "id": "prepare-materials-heading",
       "y": 239,
       "height": 8,
-      "text": "制作前に用意するもの",
+      "text": "作る前に用意するもの",
       "fontSize": 11,
       "bold": true
     },
@@ -304,7 +304,7 @@
       "id": "prepare-materials-body",
       "y": 250,
       "height": 24,
-      "text": "本書ではPCのブラウザー版を使います。マウスとインターネット接続を用意してください。素材はすべてStudioのアセットストアから追加します。まず作って歩いてみて、アップロードの直前にXRiftのアカウントを準備します。",
+      "text": "PCのブラウザー版を使うので、マウスとインターネット接続を用意してください。素材はすべてStudioのアセットストアから追加します。まず作って歩いてみて、XRiftのアカウントはアップロードの直前に準備します。",
       "fontSize": 10.5,
       "bold": false
     }

@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "reviewedOn": "2026-12-05",
   "honBaselineCommit": "d9e02c317cd2878d9b9ff15cd901621cb11db8b0",
-  "courseStatus": "Beginner scope: placing objects, sky and light, colours, a picture sign, store models, Play, and uploading to XRift. Interactive items and advanced lessons are excluded from this book.",
-  "publishedVideoCount": 9,
-  "writtenOnlyLessonCount": 7,
-  "courseChapters": 5,
+  "courseStatus": "Beginner scope: placing objects, sky and light, colours, a house and furniture from the store, Play, and uploading to XRift. Pictures, interactive items and advanced lessons are excluded from this book.",
+  "publishedVideoCount": 8,
+  "writtenOnlyLessonCount": 5,
+  "courseChapters": 4,
   "lessons": [
     {
       "slug": "course-start-here",
@@ -61,10 +61,10 @@
       "mediaStatus": "published-video",
       "sourceDocument": "docs/guide/lesson-01-04.md",
       "sourceDocumentSha256": "3cc17ebef8ea9f884605a67f6a9627639ddd06d98b9ea381007cf47d3d671bb2",
-      "courseChapterId": "04",
+      "courseChapterId": "03",
       "url": "https://webxr-jp.github.io/xrift-studio/guide/lesson-01-04.html",
       "bookIncluded": true,
-      "bookPage": 11
+      "bookPage": 10
     },
     {
       "slug": "lesson-02-03",
@@ -77,18 +77,6 @@
       "bookIncluded": true,
       "courseChapterId": "03",
       "bookPage": 9
-    },
-    {
-      "slug": "lesson-02-04",
-      "title": "画像を貼って、模様の大きさを変える",
-      "bookPageKey": "sign",
-      "mediaStatus": "published-video",
-      "sourceDocument": "docs/guide/lesson-02-04.md",
-      "sourceDocumentSha256": "729102148b88cad9c2bcc0cafa1e1d398a7fd5c00dbb24c106da5fa47ea9dce6",
-      "url": "https://webxr-jp.github.io/xrift-studio/guide/lesson-02-04.html",
-      "bookIncluded": true,
-      "courseChapterId": "03",
-      "bookPage": 10
     },
     {
       "slug": "lesson-01-05",
@@ -133,7 +121,7 @@
       "mediaStatus": "written-only-video-not-recorded",
       "sourceDocument": "docs/guide/course-publish-prepare.md",
       "sourceDocumentSha256": "fff7b1b39bafd369827436b3e3d2691dd9312f06085b33eae165a297079b8aec",
-      "courseChapterId": "05",
+      "courseChapterId": "04",
       "bookIncluded": true,
       "bookPage": 14
     },
@@ -144,7 +132,7 @@
       "mediaStatus": "written-only-video-not-recorded",
       "sourceDocument": "docs/guide/course-publish-account.md",
       "sourceDocumentSha256": "71624327f8c06c2937619956dbb11fc5d9f78eb8390fad6207da07befc3eeeb8",
-      "courseChapterId": "05",
+      "courseChapterId": "04",
       "bookIncluded": true,
       "bookPage": 13
     },
@@ -155,31 +143,9 @@
       "mediaStatus": "written-only-video-not-recorded",
       "sourceDocument": "docs/guide/course-publish-upload.md",
       "sourceDocumentSha256": "d483cc1683710e4177077c79e074226ed6df6a9b99a8cd9a482ffb0beb49e3fb",
-      "courseChapterId": "05",
+      "courseChapterId": "04",
       "bookIncluded": true,
       "bookPage": 14
-    },
-    {
-      "slug": "course-publish-review",
-      "title": "審査と一覧への公開を確認する",
-      "bookPageKey": "publish-review",
-      "mediaStatus": "written-only-video-not-recorded",
-      "sourceDocument": "docs/guide/course-publish-review.md",
-      "sourceDocumentSha256": "e53cf2d21993288731e19a069e1f1d028f6b079e5bbc51654aa22ad8fa2d1881",
-      "courseChapterId": "05",
-      "bookIncluded": true,
-      "bookPage": 15
-    },
-    {
-      "slug": "course-publish-invite",
-      "title": "ワールドに入り、友達を招く",
-      "bookPageKey": "publish-review",
-      "mediaStatus": "written-only-video-not-recorded",
-      "sourceDocument": "docs/guide/course-publish-invite.md",
-      "sourceDocumentSha256": "4941cd8ad098a0ca342e8eeb098bd3e8d5983145eabc92b98cab6d4a7ac7e635",
-      "courseChapterId": "05",
-      "bookIncluded": true,
-      "bookPage": 15
     },
     {
       "slug": "book-store-models",
@@ -187,22 +153,22 @@
       "bookPageKey": "import-assets",
       "mediaStatus": "written-only-video-not-recorded",
       "sourceDocument": "resources/technical-book/pages/import-assets.json",
-      "sourceDocumentSha256": "7188ea56eb3598e0beb1163b540c6395411f243dbb89b6a971f79aa826254431",
-      "courseChapterId": "04",
+      "sourceDocumentSha256": "f46fc435109952e2fca34ac42e9f017992f17769508b9e18a78c43543365fda9",
+      "courseChapterId": "03",
       "bookIncluded": true,
-      "bookPage": 11
+      "bookPage": 10
     }
   ],
   "bookProcedures": [],
   "catalogPublishedVideoCount": 19,
   "catalogWrittenOnlyLessonCount": 10,
   "bookTitle": "はじめてのXRift Studio",
-  "pageCount": 15,
+  "pageCount": 14,
   "chapters": [
     {
       "id": "01",
       "title": "はじめる準備",
-      "description": "XRiftとStudioを知り、新しいワールドを開きます。",
+      "description": "XRiftとStudioの役割を知り、新しいワールドを作ります。",
       "pageKeys": [
         "studio-role",
         "new-project",
@@ -212,7 +178,7 @@
     {
       "id": "02",
       "title": "形と空をつくる",
-      "description": "箱を台にし、空と光をつけて、歩いて確かめます。",
+      "description": "箱から玄関の台を作り、空と光をつけて歩いて確かめます。",
       "pageKeys": [
         "transform-basics",
         "sky-light",
@@ -221,30 +187,22 @@
     },
     {
       "id": "03",
-      "title": "色と絵をつける",
-      "description": "台と床に色をつけ、絵の看板を立てます。",
+      "title": "家をつくる",
+      "description": "台と床に色をつけ、家と木、焚き火や家具を並べます。",
       "pageKeys": [
         "material-color",
-        "sign"
-      ]
-    },
-    {
-      "id": "04",
-      "title": "モデルを置く",
-      "description": "ベンチと木を置き、全体を歩いて保存します。",
-      "pageKeys": [
         "import-assets",
+        "furnish",
         "finish-check"
       ]
     },
     {
-      "id": "05",
+      "id": "04",
       "title": "アップロードする",
-      "description": "アカウントを用意し、作品をXRiftへ送ります。",
+      "description": "アカウントを用意して、作ったワールドをXRiftへ送ります。",
       "pageKeys": [
         "account-prepare",
-        "publish-prepare",
-        "publish-review"
+        "publish-prepare"
       ]
     }
   ]

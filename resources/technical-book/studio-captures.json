@@ -1,49 +1,49 @@
 {
  "studioVersion": "1.0.22",
- "studioUrl": "https://webxr-jp.github.io/xrift-studio/editor.html",
- "capturedAt": "2026-12-05T10:49:18.685Z",
+ "studioUrl": "http://localhost:4317/editor.html",
+ "capturedAt": "2026-12-05T13:30:21.597Z",
  "method": "Playwright Chromium, fresh browser context, live browser editor. Real application state; assets from the in-app asset store; no sign-in, no API key, no upload.",
  "script": "scripts/capture-studio-screens.mjs",
  "book": {
   "projectName": "my-first-world",
   "box": {
    "position": [
-    -2.5,
     0.5,
-    -3
+    0.05,
+    2.5
    ],
    "scale": [
-    1.4,
-    1,
-    0.6
+    2,
+    0.1,
+    1.5
    ],
    "rotationTrialY": 45,
-   "color": "#c9a27a"
+   "color": "#b08a5a"
   },
   "floor": {
    "scale": [
-    20,
-    20,
+    30,
+    30,
     1
    ],
-   "color": "#8fb573"
+   "color": "#a8d88a"
   },
   "sky": {
    "pack": "一日の空・7つの時間帯",
-   "name": "昼の青空"
+   "name": "茜の夕空"
   },
   "light": {
    "rotation": [
-    -10,
-    20,
+    10,
+    30,
     0
    ]
   },
   "spawn": {
    "position": [
-    0,
+    0.5,
     0.1,
-    4
+    10
    ],
    "rotation": [
     0,
@@ -51,104 +51,89 @@
     0
    ]
   },
-  "sign": {
-   "name": "看板",
-   "image": "うさぎ",
+  "house": {
+   "search": "小屋",
+   "card": "小屋（家の骨組み）",
    "position": [
-    -2.5,
-    1.7,
-    -3
-   ],
-   "rotation": [
     0,
     0,
     0
-   ],
-   "scale": [
-    1.4,
-    1.4,
-    1
-   ]
-  },
-  "bench": {
-   "search": "ベンチ",
-   "card": "ベンチ",
-   "position": [
-    0,
-    0,
-    -7
    ]
   },
   "tree": {
-   "search": "木",
-   "card": "木",
-   "left": "木（左）",
-   "right": "木（右）",
-   "leftPosition": [
-    -2.5,
-    0,
-    -9
-   ],
+   "search": "庭木",
+   "card": "庭木（風にそよぐ・軽量版）",
+   "right": "庭木（右）",
+   "left": "庭木（左）",
    "rightPosition": [
-    2.5,
+    5,
     0,
-    -9
+    -1
+   ],
+   "leftPosition": [
+    -7,
+    0,
+    1
    ]
   },
-  "worldTitle": "空の下の小さな広場",
-  "worldDescription": "空の下で、看板とベンチと木のある小さな広場です。"
+  "furnish": [
+   {
+    "key": "fire",
+    "name": "焚き火",
+    "search": "焚き火",
+    "card": "焚き火",
+    "model": "石の炉と薪",
+    "position": [
+     -2,
+     0,
+     5
+    ],
+    "indoors": false
+   },
+   {
+    "key": "lamp",
+    "name": "天井の灯り",
+    "search": "天井の灯り",
+    "card": "天井の灯り",
+    "position": [
+     0,
+     1.9,
+     0
+    ],
+    "indoors": true
+   },
+   {
+    "key": "bed",
+    "name": "ベッド",
+    "search": "ベッド",
+    "card": "ベッド（羽毛布団とひざ掛け）",
+    "position": [
+     -1.2,
+     0,
+     -0.4
+    ],
+    "indoors": true
+   },
+   {
+    "key": "shelf",
+    "name": "本棚",
+    "search": "本棚",
+    "card": "本棚（本と小物つき）",
+    "position": [
+     0,
+     0,
+     -1.3
+    ],
+    "indoors": true
+   }
+  ],
+  "worldTitle": "夕暮れの小さな家",
+  "worldDescription": "夕焼けの下に、小さな家と焚き火と庭木があります。家の中にも入れます。"
  },
  "crops": {
-  "p10-add": {
-   "capture": "sign/rabbit-store.png",
-   "step": "F1",
-   "box": [
-    1694,
-    1285,
-    495,
-    110
-   ],
-   "targets": [
-    [
-     1717.5,
-     1309.13,
-     447,
-     60
-    ]
-   ]
-  },
-  "p10-board": {
-   "capture": "sign/sign-transform.png",
-   "step": "F3",
-   "box": [
-    502,
-    450,
-    420,
-    400
-   ],
-   "targets": []
-  },
-  "p10-card": {
-   "capture": "sign/rabbit-store.png",
-   "step": "F1",
-   "box": [
-    530,
-    488,
-    240,
-    320
-   ],
-   "targets": [
-    [
-     541.5,
-     499.5,
-     214.5,
-     297
-    ]
-   ]
-  },
   "p10-category": {
-   "capture": "sign/rabbit-store.png",
-   "step": "F1",
+   "capture": "import-assets/house-store.png",
+   "step": "H1",
    "box": [
     214,
     845,
@@ -164,45 +149,9 @@
     ]
    ]
   },
-  "p10-material": {
-   "capture": "sign/sign-material.png",
-   "step": "F4",
-   "box": [
-    1930,
-    905,
-    460,
-    150
-   ],
-   "targets": [
-    [
-     2007,
-     995.25,
-     307.5,
-     42
-    ]
-   ]
-  },
-  "p10-name": {
-   "capture": "sign/sign-transform.png",
-   "step": "F3",
-   "box": [
-    1930,
-    150,
-    460,
-    90
-   ],
-   "targets": [
-    [
-     1989,
-     175.5,
-     379.5,
-     42
-    ]
-   ]
-  },
-  "p10-numbers": {
-   "capture": "sign/sign-transform.png",
-   "step": "F3",
+  "p10-copy-position": {
+   "capture": "import-assets/trees-placed.png",
+   "step": "H4",
    "box": [
     1930,
     290,
@@ -215,88 +164,58 @@
      313.5,
      319.5,
      42
-    ],
-    [
-     2046,
-     367.5,
-     319.5,
-     42
-    ],
-    [
-     2046,
-     424.5,
-     319.5,
-     42
     ]
    ]
   },
-  "p10-plane-menu": {
-   "capture": "sign/plane-menu.png",
-   "step": "F2",
+  "p10-duplicate": {
+   "capture": "import-assets/tree-duplicate-menu.png",
+   "step": "H4",
    "box": [
-    1520,
     0,
-    460,
-    310
+    536,
+    510,
+    240
    ],
    "targets": [
     [
-     1532.74,
-     17.25,
-     188.41,
-     48
-    ],
-    [
-     1543.24,
-     84.75,
-     411,
-     42
-    ],
-    [
-     1568.74,
-     168.75,
-     385.5,
-     42
-    ],
-    [
-     1594.24,
-     252.75,
-     360,
-     42
+     124.5,
+     728.25,
+     369,
+     36
     ]
    ]
   },
-  "p10-result": {
-   "capture": "sign/sign-material.png",
-   "step": "F4",
+  "p10-house": {
+   "capture": "import-assets/house-transform.png",
+   "step": "H2",
    "box": [
-    502,
-    450,
-    420,
+    527,
+    454,
+    1100,
     400
    ],
    "targets": []
   },
-  "p11-bench-add": {
-   "capture": "import-assets/bench-store.png",
+  "p10-house-add": {
+   "capture": "import-assets/house-store.png",
    "step": "H1",
    "box": [
     1540,
-    1225,
+    1285,
     640,
-    100
+    84
    ],
    "targets": [
     [
      1552.5,
-     1252.5,
+     1303.5,
      612,
      48
     ]
    ]
   },
-  "p11-bench-card": {
-   "capture": "import-assets/bench-store.png",
+  "p10-house-card": {
+   "capture": "import-assets/house-store.png",
    "step": "H1",
    "box": [
     530,
@@ -313,8 +232,44 @@
     ]
    ]
   },
-  "p11-bench-search": {
-   "capture": "import-assets/bench-store.png",
+  "p10-house-position": {
+   "capture": "import-assets/house-transform.png",
+   "step": "H2",
+   "box": [
+    1930,
+    290,
+    460,
+    200
+   ],
+   "targets": [
+    [
+     2046,
+     313.5,
+     319.5,
+     42
+    ]
+   ]
+  },
+  "p10-house-rows": {
+   "capture": "import-assets/house-transform.png",
+   "step": "H2",
+   "box": [
+    0,
+    392,
+    278,
+    160
+   ],
+   "targets": [
+    [
+     0,
+     400.5,
+     276,
+     36
+    ]
+   ]
+  },
+  "p10-house-search": {
+   "capture": "import-assets/house-store.png",
    "step": "H1",
    "box": [
     530,
@@ -331,110 +286,51 @@
     ]
    ]
   },
-  "p11-category": {
-   "capture": "import-assets/bench-store.png",
-   "step": "H1",
-   "box": [
-    214,
-    845,
-    306,
-    133
-   ],
-   "targets": [
-    [
-     223.5,
-     855,
-     286.5,
-     113.25
-    ]
-   ]
-  },
-  "p11-duplicate": {
-   "capture": "import-assets/tree-duplicate-menu.png",
-   "step": "H4",
-   "box": [
-    0,
-    500,
-    510,
-    240
-   ],
-   "targets": [
-    [
-     124.5,
-     692.25,
-     369,
-     36
-    ]
-   ]
-  },
-  "p11-placed": {
-   "capture": "import-assets/tree-transform.png",
-   "step": "H3",
-   "box": [
-    640,
-    450,
-    900,
-    300
-   ],
-   "targets": []
-  },
-  "p11-result": {
+  "p10-result": {
    "capture": "import-assets/trees-placed.png",
    "step": "H4",
    "box": [
-    865,
-    383,
-    730,
-    414
+    278,
+    250,
+    1642,
+    560
    ],
    "targets": []
   },
-  "p11-rows": {
-   "capture": "import-assets/tree-transform.png",
+  "p10-tree-add": {
+   "capture": "import-assets/tree-store.png",
    "step": "H3",
    "box": [
-    0,
-    420,
-    278,
-    170
-   ],
-   "targets": [
-    [
-     0,
-     508.5,
-     276,
-     36
-    ]
-   ]
-  },
-  "p11-tree-add": {
-   "capture": "import-assets/tree-store.png",
-   "step": "H2",
-   "box": [
     1540,
-    1225,
+    1285,
     640,
-    100
+    84
    ],
    "targets": [
     [
      1552.5,
-     1252.5,
+     1303.5,
      612,
      48
     ]
    ]
   },
-  "p11-tree-card": {
+  "p10-tree-card": {
    "capture": "import-assets/tree-store.png",
-   "step": "H2",
+   "step": "H3",
    "box": [
     530,
-    430,
+    432,
     500,
-    510
+    345
    ],
    "targets": [
+    [
+     541.5,
+     445.5,
+     685.5,
+     54
+    ],
     [
      787.88,
      573,
@@ -443,7 +339,7 @@
     ]
    ]
   },
-  "p11-tree-position": {
+  "p10-tree-position": {
    "capture": "import-assets/tree-transform.png",
    "step": "H3",
    "box": [
@@ -460,6 +356,247 @@
      42
     ]
    ]
+  },
+  "p10-tree-rows": {
+   "capture": "import-assets/tree-transform.png",
+   "step": "H3",
+   "box": [
+    0,
+    536,
+    278,
+    90
+   ],
+   "targets": [
+    [
+     0,
+     544.5,
+     276,
+     36
+    ]
+   ]
+  },
+  "p11-bed": {
+   "capture": "furnish/bed-placed.png",
+   "step": "F3",
+   "box": [
+    300,
+    858,
+    1300,
+    400
+   ],
+   "targets": []
+  },
+  "p11-bed-card": {
+   "capture": "furnish/bed-store.png",
+   "step": "F3",
+   "box": [
+    530,
+    432,
+    500,
+    345
+   ],
+   "targets": [
+    [
+     541.5,
+     445.5,
+     685.5,
+     54
+    ],
+    [
+     541.5,
+     573,
+     228.38,
+     354.61
+    ]
+   ]
+  },
+  "p11-bed-position": {
+   "capture": "furnish/bed-placed.png",
+   "step": "F3",
+   "box": [
+    1930,
+    290,
+    460,
+    200
+   ],
+   "targets": [
+    [
+     2046,
+     313.5,
+     319.5,
+     42
+    ]
+   ]
+  },
+  "p11-fire": {
+   "capture": "furnish/fire-placed.png",
+   "step": "F1",
+   "box": [
+    377,
+    519,
+    1000,
+    340
+   ],
+   "targets": []
+  },
+  "p11-fire-card": {
+   "capture": "furnish/fire-store.png",
+   "step": "F1",
+   "box": [
+    530,
+    432,
+    500,
+    345
+   ],
+   "targets": [
+    [
+     541.5,
+     445.5,
+     685.5,
+     54
+    ],
+    [
+     541.5,
+     573,
+     228.38,
+     354.61
+    ]
+   ]
+  },
+  "p11-fire-position": {
+   "capture": "furnish/fire-placed.png",
+   "step": "F1",
+   "box": [
+    1930,
+    290,
+    460,
+    200
+   ],
+   "targets": [
+    [
+     2046,
+     313.5,
+     319.5,
+     42
+    ]
+   ]
+  },
+  "p11-lamp": {
+   "capture": "furnish/lamp-placed.png",
+   "step": "F2",
+   "box": [
+    560,
+    138,
+    980,
+    450
+   ],
+   "targets": []
+  },
+  "p11-lamp-card": {
+   "capture": "furnish/lamp-store.png",
+   "step": "F2",
+   "box": [
+    530,
+    432,
+    500,
+    345
+   ],
+   "targets": [
+    [
+     541.5,
+     445.5,
+     685.5,
+     54
+    ],
+    [
+     541.5,
+     573,
+     228.38,
+     354.61
+    ]
+   ]
+  },
+  "p11-lamp-position": {
+   "capture": "furnish/lamp-placed.png",
+   "step": "F2",
+   "box": [
+    1930,
+    290,
+    460,
+    200
+   ],
+   "targets": [
+    [
+     2046,
+     313.5,
+     319.5,
+     42
+    ]
+   ]
+  },
+  "p11-shelf": {
+   "capture": "furnish/shelf-placed.png",
+   "step": "F4",
+   "box": [
+    420,
+    300,
+    1500,
+    958
+   ],
+   "targets": []
+  },
+  "p11-shelf-card": {
+   "capture": "furnish/shelf-store.png",
+   "step": "F4",
+   "box": [
+    530,
+    432,
+    500,
+    345
+   ],
+   "targets": [
+    [
+     541.5,
+     445.5,
+     685.5,
+     54
+    ],
+    [
+     541.5,
+     573,
+     228.38,
+     354.61
+    ]
+   ]
+  },
+  "p11-shelf-position": {
+   "capture": "furnish/shelf-placed.png",
+   "step": "F4",
+   "box": [
+    1930,
+    290,
+    460,
+    200
+   ],
+   "targets": [
+    [
+     2046,
+     313.5,
+     319.5,
+     42
+    ]
+   ]
+  },
+  "p12-door": {
+   "capture": "finish-check/play-door.png",
+   "step": "I3",
+   "box": [
+    520,
+    270,
+    1200,
+    900
+   ],
+   "targets": []
   },
   "p12-export": {
    "capture": "finish-check/export-dialog.png",
@@ -497,13 +634,13 @@
     ]
    ]
   },
-  "p12-look": {
-   "capture": "finish-check/play-look-left.png",
+  "p12-inside": {
+   "capture": "finish-check/play-inside.png",
    "step": "I3",
    "box": [
-    278,
-    138,
-    1642,
+    520,
+    270,
+    1200,
     900
    ],
    "targets": []
@@ -513,9 +650,9 @@
    "step": "I3",
    "box": [
     278,
-    138,
+    270,
     1642,
-    900
+    988
    ],
    "targets": []
   },
@@ -765,14 +902,14 @@
     ]
    ]
   },
-  "p3-plaza": {
-   "capture": "beauty/landscape-front.png",
+  "p3-world": {
+   "capture": "beauty/landscape-front-clean.png",
    "step": "K1",
    "box": [
-    190,
-    500,
-    1800,
-    990
+    200,
+    330,
+    2000,
+    1100
    ]
   },
   "p4-choice": {
@@ -940,7 +1077,7 @@
    "step": "C4",
    "box": [
     350,
-    560,
+    597,
     1300,
     400
    ],
@@ -950,17 +1087,17 @@
    "capture": "transform-basics/box-dragged.png",
    "step": "C1",
    "box": [
-    670,
-    560,
+    673,
+    564,
     1000,
     380
    ],
    "targets": [
     [
-     1235,
-     770,
-     60,
-     36
+     1257,
+     781.5,
+     19.5,
+     12
     ]
    ]
   },
@@ -992,8 +1129,8 @@
    "capture": "transform-basics/box-transform.png",
    "step": "C2",
    "box": [
-    883,
-    440,
+    647,
+    784,
     500,
     270
    ],
@@ -1039,8 +1176,8 @@
    "capture": "transform-basics/box-rotated.png",
    "step": "C3",
    "box": [
-    883,
-    440,
+    630,
+    777,
     500,
     270
    ],
@@ -1061,30 +1198,6 @@
      17.25,
      48,
      48
-    ]
-   ]
-  },
-  "p7-add-menu": {
-   "capture": "sky-light/add-menu.png",
-   "step": "G1",
-   "box": [
-    1520,
-    0,
-    460,
-    330
-   ],
-   "targets": [
-    [
-     1532.74,
-     17.25,
-     188.41,
-     48
-    ],
-    [
-     1543.24,
-     266.25,
-     411,
-     42
     ]
    ]
   },
@@ -1128,10 +1241,10 @@
    "capture": "sky-light/light-after.png",
    "step": "G2",
    "box": [
-    452,
-    585,
-    520,
-    320
+    568,
+    658,
+    1000,
+    600
    ],
    "targets": []
   },
@@ -1139,10 +1252,10 @@
    "capture": "sky-light/light-before.png",
    "step": "G2",
    "box": [
-    452,
-    585,
-    520,
-    320
+    568,
+    658,
+    1000,
+    600
    ],
    "targets": []
   },
@@ -1187,9 +1300,9 @@
    "step": "G1",
    "box": [
     1664,
-    1150,
+    1190,
     525,
-    245
+    205
    ],
    "targets": [
     [
@@ -1205,9 +1318,27 @@
    "step": "G1",
    "box": [
     524,
-    464,
+    862,
     1140,
-    406
+    330
+   ],
+   "targets": [
+    [
+     913.99,
+     874.38,
+     357.49,
+     308.88
+    ]
+   ]
+  },
+  "p7-sky-pack": {
+   "capture": "sky-light/sky-apply.png",
+   "step": "G1",
+   "box": [
+    524,
+    452,
+    640,
+    92
    ],
    "targets": [
     [
@@ -1215,12 +1346,6 @@
      478.5,
      184.41,
      37.5
-    ],
-    [
-     1286.48,
-     550.5,
-     357.49,
-     308.88
     ]
    ]
   },
@@ -1229,11 +1354,29 @@
    "step": "G2",
    "box": [
     278,
-    300,
+    190,
     1642,
-    800
+    1000
    ],
    "targets": []
+  },
+  "p7-store-button": {
+   "capture": "sky-light/store-button.png",
+   "step": "G1",
+   "box": [
+    1240,
+    1239,
+    680,
+    157
+   ],
+   "targets": [
+    [
+     1568.67,
+     1266.75,
+     180.91,
+     45
+    ]
+   ]
   },
   "p8-collision": {
    "capture": "collider-spawn/floor-collision.png",
@@ -1258,7 +1401,7 @@
    "step": "D3",
    "box": [
     278,
-    138,
+    420,
     1642,
     780
    ],
@@ -1341,7 +1484,7 @@
    "step": "D3",
    "box": [
     278,
-    138,
+    420,
     1642,
     780
    ],
@@ -1387,10 +1530,10 @@
    "capture": "material-color/box-color.png",
    "step": "E2",
    "box": [
-    462,
-    601,
-    500,
-    288
+    568,
+    676,
+    1000,
+    576
    ],
    "targets": []
   },
@@ -1463,96 +1606,6 @@
  "xriftWeb": {
   "note": "XRift本体（app.xrift.net）のログイン後の画面と公式アイコン。ログイン後の画面は撮影スクリプトの対象外で、2026-10-07に手で撮影した。アカウント名が写る元画像はリポジトリに置かず、切り抜きだけを残す。登録・ログインの画面（p13）はscripts/capture-xrift-login.mjsで撮る。アカウントの作成・APIキーの発行・アップロードは行っていない。",
   "images": [
-   {
-    "source": "assets/live/guide-review-tab.png",
-    "from": "xrift-review.jpg",
-    "crop": [
-     430,
-     360,
-     608,
-     426
-    ]
-   },
-   {
-    "source": "assets/live/guide-review-current.png",
-    "from": "xrift-review.jpg",
-    "crop": [
-     309,
-     497,
-     414,
-     537
-    ]
-   },
-   {
-    "source": "assets/live/guide-review-approved.png",
-    "from": "xrift-review.jpg",
-    "crop": [
-     1307,
-     494,
-     1403,
-     541
-    ]
-   },
-   {
-    "source": "assets/live/guide-world-settings-tab.png",
-    "from": "xrift-settings.jpg",
-    "crop": [
-     592,
-     363,
-     690,
-     430
-    ]
-   },
-   {
-    "source": "assets/live/guide-world-listing.png",
-    "from": "xrift-settings.jpg",
-    "crop": [
-     311,
-     449,
-     631,
-     494
-    ]
-   },
-   {
-    "source": "assets/live/guide-instance-tab.png",
-    "from": "xrift-instance.jpg",
-    "crop": [
-     0,
-     365,
-     149,
-     429
-    ]
-   },
-   {
-    "source": "assets/live/guide-instance-create.png",
-    "from": "xrift-instance.jpg",
-    "crop": [
-     1024,
-     431,
-     1140,
-     488
-    ]
-   },
-   {
-    "source": "assets/live/guide-instance-entry.png",
-    "from": "xrift-instance.jpg",
-    "crop": [
-     0,
-     494,
-     281,
-     630
-    ]
-   },
-   {
-    "source": "assets/live/guide-same-instance.png",
-    "from": "xrift-world-detail.jpg",
-    "crop": [
-     300,
-     492,
-     581,
-     634
-    ]
-   },
    {
     "source": "assets/live/xrift-intro.jpg",
     "from": "XRiftのワールド画面（2026-10-07、ブラウザー）"

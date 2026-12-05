@@ -7,7 +7,7 @@
     {
       "id": "01",
       "title": "はじめる準備",
-      "description": "XRiftとStudioを知り、新しいワールドを開きます。",
+      "description": "XRiftとStudioの役割を知り、新しいワールドを作ります。",
       "pageKeys": [
         "studio-role",
         "new-project",
@@ -17,7 +17,7 @@
     {
       "id": "02",
       "title": "形と空をつくる",
-      "description": "箱を台にし、空と光をつけて、歩いて確かめます。",
+      "description": "箱から玄関の台を作り、空と光をつけて歩いて確かめます。",
       "pageKeys": [
         "transform-basics",
         "sky-light",
@@ -26,30 +26,22 @@
     },
     {
       "id": "03",
-      "title": "色と絵をつける",
-      "description": "台と床に色をつけ、絵の看板を立てます。",
+      "title": "家をつくる",
+      "description": "台と床に色をつけ、家と木、焚き火や家具を並べます。",
       "pageKeys": [
         "material-color",
-        "sign"
-      ]
-    },
-    {
-      "id": "04",
-      "title": "モデルを置く",
-      "description": "ベンチと木を置き、全体を歩いて保存します。",
-      "pageKeys": [
         "import-assets",
+        "furnish",
         "finish-check"
       ]
     },
     {
-      "id": "05",
+      "id": "04",
       "title": "アップロードする",
-      "description": "アカウントを用意し、作品をXRiftへ送ります。",
+      "description": "アカウントを用意して、作ったワールドをXRiftへ送ります。",
       "pageKeys": [
         "account-prepare",
-        "publish-prepare",
-        "publish-review"
+        "publish-prepare"
       ]
     }
   ],
@@ -77,7 +69,7 @@
     },
     {
       "id": "transform-basics",
-      "title": "箱を動かして台にする"
+      "title": "箱を玄関の台にする"
     },
     {
       "id": "sky-light",
@@ -92,16 +84,16 @@
       "title": "色を変える"
     },
     {
-      "id": "sign",
-      "title": "絵の看板を立てる"
+      "id": "import-assets",
+      "title": "家と木を置く"
     },
     {
-      "id": "import-assets",
-      "title": "ベンチと木を置く"
+      "id": "furnish",
+      "title": "焚き火と家具を置く"
     },
     {
       "id": "finish-check",
-      "title": "全体を歩いて保存する"
+      "title": "家の中を確かめて保存する"
     },
     {
       "id": "account-prepare",
@@ -110,10 +102,6 @@
     {
       "id": "publish-prepare",
       "title": "ワールドをアップロードする"
-    },
-    {
-      "id": "publish-review",
-      "title": "アップロードのあとに確かめる"
     }
   ],
   "links": [
@@ -189,16 +177,6 @@
     },
     {
       "sourcePageId": "toc-1",
-      "frameId": "four-toc-link-sign",
-      "targetPageId": "sign"
-    },
-    {
-      "sourcePageId": "toc-1",
-      "frameId": "four-toc-number-sign",
-      "targetPageId": "sign"
-    },
-    {
-      "sourcePageId": "toc-1",
       "frameId": "four-toc-link-import-assets",
       "targetPageId": "import-assets"
     },
@@ -206,6 +184,16 @@
       "sourcePageId": "toc-1",
       "frameId": "four-toc-number-import-assets",
       "targetPageId": "import-assets"
+    },
+    {
+      "sourcePageId": "toc-1",
+      "frameId": "four-toc-link-furnish",
+      "targetPageId": "furnish"
+    },
+    {
+      "sourcePageId": "toc-1",
+      "frameId": "four-toc-number-furnish",
+      "targetPageId": "furnish"
     },
     {
       "sourcePageId": "toc-1",
@@ -236,16 +224,6 @@
       "sourcePageId": "toc-1",
       "frameId": "four-toc-number-publish-prepare",
       "targetPageId": "publish-prepare"
-    },
-    {
-      "sourcePageId": "toc-1",
-      "frameId": "four-toc-link-publish-review",
-      "targetPageId": "publish-review"
-    },
-    {
-      "sourcePageId": "toc-1",
-      "frameId": "four-toc-number-publish-review",
-      "targetPageId": "publish-review"
     },
     {
       "sourcePageId": "studio-role",
@@ -323,16 +301,6 @@
       "uri": "https://webxr-jp.github.io/xrift-studio/guide/lesson-02-03.html"
     },
     {
-      "sourcePageId": "sign",
-      "frameId": "four-sign-toc",
-      "targetPageId": "toc-1"
-    },
-    {
-      "sourcePageId": "sign",
-      "frameId": "four-sign-video",
-      "uri": "https://webxr-jp.github.io/xrift-studio/guide/lesson-02-04.html"
-    },
-    {
       "sourcePageId": "import-assets",
       "frameId": "four-import-assets-toc",
       "targetPageId": "toc-1"
@@ -341,6 +309,11 @@
       "sourcePageId": "import-assets",
       "frameId": "four-import-assets-video",
       "uri": "https://webxr-jp.github.io/xrift-studio/guide/lesson-01-04.html"
+    },
+    {
+      "sourcePageId": "furnish",
+      "frameId": "four-furnish-toc",
+      "targetPageId": "toc-1"
     },
     {
       "sourcePageId": "finish-check",
@@ -365,11 +338,6 @@
     {
       "sourcePageId": "publish-prepare",
       "frameId": "four-publish-prepare-toc",
-      "targetPageId": "toc-1"
-    },
-    {
-      "sourcePageId": "publish-review",
-      "frameId": "four-publish-review-toc",
       "targetPageId": "toc-1"
     }
   ],
@@ -403,12 +371,12 @@
       "targetPageId": "material-color"
     },
     {
-      "frameId": "four-toc-number-sign",
-      "targetPageId": "sign"
-    },
-    {
       "frameId": "four-toc-number-import-assets",
       "targetPageId": "import-assets"
+    },
+    {
+      "frameId": "four-toc-number-furnish",
+      "targetPageId": "furnish"
     },
     {
       "frameId": "four-toc-number-finish-check",
@@ -421,10 +389,6 @@
     {
       "frameId": "four-toc-number-publish-prepare",
       "targetPageId": "publish-prepare"
-    },
-    {
-      "frameId": "four-toc-number-publish-review",
-      "targetPageId": "publish-review"
     }
   ]
 }
