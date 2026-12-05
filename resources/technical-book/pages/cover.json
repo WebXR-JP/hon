@@ -21,7 +21,7 @@
     {
       "id": "learn-00332",
       "type": "image",
-      "source": "assets/seaside-cover-art-v2.png",
+      "source": "assets/plaza-cover.png",
       "x": 0,
       "y": 0,
       "width": 210,
@@ -58,7 +58,7 @@
       "fontFamily": "Noto Sans JP",
       "fontSize": 30,
       "lineHeight": 1.2,
-      "color": "#ffffff",
+      "color": "#171c24",
       "bold": true
     },
     {
@@ -72,7 +72,7 @@
       "fontFamily": "Noto Sans JP",
       "fontSize": 38,
       "lineHeight": 1.2,
-      "color": "#ffffff",
+      "color": "#171c24",
       "bold": true
     }
   ]

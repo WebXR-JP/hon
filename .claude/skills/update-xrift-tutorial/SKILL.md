@@ -5,60 +5,45 @@ description: 入門書「はじめてのXRift Studio」をXRift Studioの新し�
 
 # XRift Studio入門書の更新
 
-入門書は「XRift Studioのチュートリアルを公開するためのテンプレート」です。Studioが更新されたら、原稿・実画面・誌面をこの手順でそろえます。
+入門書の範囲は「置く → 空と光 → 色 → 絵の看板 → モデル → 歩いて確かめる → アップロード」まで。ボタンなどの仕掛けは扱わない。
 
-## 原稿の場所
+## どこを直すか
 
-| 対象 | 場所 |
+| 直したいもの | 場所 |
 |---|---|
-| ページの順番・章・目次 | `resources/technical-book/book.json` |
-| 各ページの本文と枠 | `resources/technical-book/pages/<key>.json` |
-| 実画面の画像 | `resources/technical-book/assets/`（`live/`は切り抜き） |
-| 章・教材・公開動画の対応 | `resources/technical-book/lesson-manifest-source.json` |
-| 出典と加工の記録 | `resources/technical-book/*provenance*.json` |
-| 生成物（直接編集しない） | `examples/first-xrift.hon.json`、`examples/first-xrift.pdf`、`resources/technical-book/book.hon.json` |
+| Studioの操作ページ（p4〜p12、p14）の本文・画像・赤枠 | `scripts/make-studio-pages.py` |
+| 撮影の手順と、赤枠が指す場所 | `scripts/capture-studio-screens.mjs` |
+| XRift本体のページ（p3、p13、p15）の本文 | `resources/technical-book/pages/<key>.json` |
+| 章・教材・公開動画の対応 | `scripts/make-studio-pages.py`の`CHAPTERS`と`MAP` |
 
-参照ページは`{p:ページkey}`と書きます。ページ番号を直接書きません。
+`pages/`の操作ページ、`book.hon.json`、`examples/first-xrift.*`は生成物なので、直接編集しない。参照ページは`{p:ページkey}`と書く。
 
 ## 手順
 
-1. **対象のバージョンを決める。** Studioのリポジトリ（`WebXR-JP/xrift-studio`）のタグを確認し、対象のバージョンは撮影の記録（`resources/technical-book/studio-captures-<日付>.json`の`studioVersion`）に残す。
-2. **画面の項目名を照合する。** 本文の「」内の項目名を取り出し、Studioのソースに同じ文字列があるか検索する。`${name}をシーンへ追加`のように組み立てる文言は型で確認する。XRift本体（app.xrift.net）の項目名はStudioのソースにないので、実画面で確認する。
-3. **Studioで手順を通す。** xrift-studio MCPがあれば、新しいプロジェクトで本の手順を1ページずつ実行し、数値と結果が本文と一致するか確かめる（`get_editor_context` → 編集 → `capture_scene_view`）。本文と違う点は、Studioに合わせて原稿を直す。
-4. **実画面を撮り直す。** Studioの操作画面は、撮影スクリプトでブラウザ版から一括で撮り直す（Studioのリポジトリの`node_modules`にあるPlaywrightを使う。約5分）。
+1. **撮影する**（約6分。Studioのチェックアウトの`node_modules`にあるPlaywrightを使う）。
    ```sh
    cd <xrift-studioのチェックアウト>
    node <hon>/scripts/capture-studio-screens.mjs --studio . \
-     --url https://webxr-jp.github.io/xrift-studio/editor.html --out <出力先>
+     --url https://webxr-jp.github.io/xrift-studio/editor.html --out <撮影先>
    ```
-   - スクリプトは本の手順どおりに新しいプロジェクトを作り、`<出力先>/<group>/<name>.png`と`capture-manifest.json`（バージョン、初期値、赤枠の対象の位置）を書き出す。手順や項目名が変わって止まったら、`<出力先>/failure.png`を見てスクリプトと原稿の両方を直す。
-   - 原本は`resources/assets/xrift-studio/<group>/`へ、切り抜きは`resources/technical-book/assets/live/`と`examples/assets/live/`の両方へ同じ名前で入れる。切り抜き範囲と対象の位置は`resources/technical-book/studio-captures-<日付>.json`に記録する。
-   - 切り抜きは前回と同じ画素サイズにそろえる。対象が動いたら、記録の`targetsInCrop`との差を枠の幅（mm）÷切り抜きの幅（px）で換算し、`pages/<key>.json`の赤枠（`guide-callout-…`、`beginner-box-…`）を動かす。
-   - XRift本体（app.xrift.net）の画面はスクリプトの対象外。ログイン後の画面は手で撮る。
-
-   撮影では次を必ず守る。
-   - 新しいプロジェクトとブラウザー版を使い、プロジェクト一覧・保存先のパス・アカウント名・アイコン・訪問履歴・他の人のワールドを写さない。
-   - 入力例は`example@example.com`、`xrift_sk_...`などの見本の値にする。
-   - 拡大図は元の画素を切り抜く。生成画像で画面を作らない。ぼやける倍率まで拡大しない。
-   - 出典・撮影日・Studioのバージョン・加工内容をprovenanceへ記録する。
-5. **原稿を直す。** `pages/<key>.json`の`text`を編集する。枠の大きさは固定なので、文字数を大きく増やさない。
-6. **誌面を生成する。**
+   項目名や手順が変わって止まったら、`<撮影先>/failure.png`を見て、撮影スクリプトと本文の両方を直す。
+2. **ページを作る。**
    ```sh
+   python3 scripts/make-studio-pages.py <撮影先>
    python3 scripts/make-tech-book.py
    bash ./build.sh
    hon --check-layout examples/first-xrift.hon.json
-   hon examples/first-xrift.hon.json --export-book <出力先> --page-images
-   # 目次リンク付きのPDF。PyMuPDFが必要（pip install -r requirements-authoring.txt）
    python3 scripts/export-learning-book.py --hon <honの実行ファイル> --output <出力先>
    cp "<出力先>/はじめてのXRift Studio.pdf" examples/first-xrift.pdf
    hon --export-catalog docs/templates
    ```
-7. **全ページを目で確認する。** 書き出したPNGを1ページずつ見て、あふれ・重なり・ぼやけ・古い画面・個人情報がないか確認する。
-8. **日本語を校正する。** `review-japanese`スキルを使う。
-9. **記録をそろえる。** ページ数や章を変えたら、`README.md`、`AGENTS.md`、`lesson-manifest-source.json`を合わせる。未公開の教材へ公開リンクを作らない。
+   `make-studio-pages.py`にはPillow、`export-learning-book.py`にはPyMuPDFが必要。
+3. **全ページを目で確認する。** `<出力先>/native/page-*.png`を1ページずつ見て、赤枠のずれ・あふれ・古い画面・個人情報がないか確かめる。
+4. **評価と校正。** 難易度と手順は`review-japanese`スキルの方法でNeonに評価させ、指摘はStudioの実画面で確かめてから反映する。ユーザーに確認を頼むときはPDFを渡す。
 
 ## 守ること
 
-- 内蔵テンプレートの9 IDと誌面のデザインを変えない。別デザインのテンプレートを追加しない。
-- 保存済みの文書、コード枠、図形、補足ブロックを壊さない。
-- 公開前に`release`スキルの「公開前の確認」を済ませる。
+- 撮影では、サインインしない・APIキーを入力しない・アップロードを押さない。入力例は見本の値にする。
+- XRift本体（app.xrift.net）の画面は撮影スクリプトの対象外。ログインが必要なので、ユーザーに撮影を頼む。アカウント名が写る画像はリポジトリに置かない。
+- 内蔵テンプレートの9 IDと誌面のデザインを変えない。未公開の教材へ公開リンクを作らない。
+- ページ数や章を変えたら、`AGENTS.md`の記述も合わせる。

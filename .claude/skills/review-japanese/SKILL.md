@@ -18,7 +18,7 @@ description: 入門書の本文とhonの画面の文言を、Gemini（Neon）で
    agy -p "（依頼文）" --model gemini-4-neon-high --mode plan
    ```
 3. 指摘を1件ずつ原文と照合する。手順・数値・項目名を変える提案は、Studioの実画面かソースで確かめてから採用する。
-4. 入門書は`pages/<key>.json`、画面は`ja.json`だけを直し、`python3 scripts/make-tech-book.py`、`hon --check-layout`、`hon --check-i18n`を実行して、ページ画像であふれがないか見る。
+4. 入門書はStudioの操作ページなら`scripts/make-studio-pages.py`の本文（直したら`update-xrift-tutorial`の手順で作り直す）、それ以外は`pages/<key>.json`、画面は`ja.json`だけを直し、`python3 scripts/make-tech-book.py`、`hon --check-layout`、`hon --check-i18n`を実行して、ページ画像であふれがないか見る。
 
 ## 依頼文に入れること
 

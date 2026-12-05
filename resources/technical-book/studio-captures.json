@@ -1,0 +1,1566 @@
+{
+ "studioVersion": "1.0.22",
+ "studioUrl": "https://webxr-jp.github.io/xrift-studio/editor.html",
+ "capturedAt": "2026-12-05T10:49:18.685Z",
+ "method": "Playwright Chromium, fresh browser context, live browser editor. Real application state; assets from the in-app asset store; no sign-in, no API key, no upload.",
+ "script": "scripts/capture-studio-screens.mjs",
+ "book": {
+  "projectName": "my-first-world",
+  "box": {
+   "position": [
+    -2.5,
+    0.5,
+    -3
+   ],
+   "scale": [
+    1.4,
+    1,
+    0.6
+   ],
+   "rotationTrialY": 45,
+   "color": "#c9a27a"
+  },
+  "floor": {
+   "scale": [
+    20,
+    20,
+    1
+   ],
+   "color": "#8fb573"
+  },
+  "sky": {
+   "pack": "一日の空・7つの時間帯",
+   "name": "昼の青空"
+  },
+  "light": {
+   "rotation": [
+    -10,
+    20,
+    0
+   ]
+  },
+  "spawn": {
+   "position": [
+    0,
+    0.1,
+    4
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ]
+  },
+  "sign": {
+   "name": "看板",
+   "image": "うさぎ",
+   "position": [
+    -2.5,
+    1.7,
+    -3
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "scale": [
+    1.4,
+    1.4,
+    1
+   ]
+  },
+  "bench": {
+   "search": "ベンチ",
+   "card": "ベンチ",
+   "position": [
+    0,
+    0,
+    -7
+   ]
+  },
+  "tree": {
+   "search": "木",
+   "card": "木",
+   "left": "木（左）",
+   "right": "木（右）",
+   "leftPosition": [
+    -2.5,
+    0,
+    -9
+   ],
+   "rightPosition": [
+    2.5,
+    0,
+    -9
+   ]
+  },
+  "worldTitle": "空の下の小さな広場",
+  "worldDescription": "空の下で、看板とベンチと木のある小さな広場です。"
+ },
+ "crops": {
+  "p10-add": {
+   "capture": "sign/rabbit-store.png",
+   "step": "F1",
+   "box": [
+    1694,
+    1285,
+    495,
+    110
+   ],
+   "targets": [
+    [
+     1717.5,
+     1309.13,
+     447,
+     60
+    ]
+   ]
+  },
+  "p10-board": {
+   "capture": "sign/sign-transform.png",
+   "step": "F3",
+   "box": [
+    502,
+    450,
+    420,
+    400
+   ],
+   "targets": []
+  },
+  "p10-card": {
+   "capture": "sign/rabbit-store.png",
+   "step": "F1",
+   "box": [
+    530,
+    488,
+    240,
+    320
+   ],
+   "targets": [
+    [
+     541.5,
+     499.5,
+     214.5,
+     297
+    ]
+   ]
+  },
+  "p10-category": {
+   "capture": "sign/rabbit-store.png",
+   "step": "F1",
+   "box": [
+    214,
+    845,
+    306,
+    133
+   ],
+   "targets": [
+    [
+     223.5,
+     855,
+     286.5,
+     113.25
+    ]
+   ]
+  },
+  "p10-material": {
+   "capture": "sign/sign-material.png",
+   "step": "F4",
+   "box": [
+    1930,
+    905,
+    460,
+    150
+   ],
+   "targets": [
+    [
+     2007,
+     995.25,
+     307.5,
+     42
+    ]
+   ]
+  },
+  "p10-name": {
+   "capture": "sign/sign-transform.png",
+   "step": "F3",
+   "box": [
+    1930,
+    150,
+    460,
+    90
+   ],
+   "targets": [
+    [
+     1989,
+     175.5,
+     379.5,
+     42
+    ]
+   ]
+  },
+  "p10-numbers": {
+   "capture": "sign/sign-transform.png",
+   "step": "F3",
+   "box": [
+    1930,
+    290,
+    460,
+    200
+   ],
+   "targets": [
+    [
+     2046,
+     313.5,
+     319.5,
+     42
+    ],
+    [
+     2046,
+     367.5,
+     319.5,
+     42
+    ],
+    [
+     2046,
+     424.5,
+     319.5,
+     42
+    ]
+   ]
+  },
+  "p10-plane-menu": {
+   "capture": "sign/plane-menu.png",
+   "step": "F2",
+   "box": [
+    1520,
+    0,
+    460,
+    310
+   ],
+   "targets": [
+    [
+     1532.74,
+     17.25,
+     188.41,
+     48
+    ],
+    [
+     1543.24,
+     84.75,
+     411,
+     42
+    ],
+    [
+     1568.74,
+     168.75,
+     385.5,
+     42
+    ],
+    [
+     1594.24,
+     252.75,
+     360,
+     42
+    ]
+   ]
+  },
+  "p10-result": {
+   "capture": "sign/sign-material.png",
+   "step": "F4",
+   "box": [
+    502,
+    450,
+    420,
+    400
+   ],
+   "targets": []
+  },
+  "p11-bench-add": {
+   "capture": "import-assets/bench-store.png",
+   "step": "H1",
+   "box": [
+    1540,
+    1225,
+    640,
+    100
+   ],
+   "targets": [
+    [
+     1552.5,
+     1252.5,
+     612,
+     48
+    ]
+   ]
+  },
+  "p11-bench-card": {
+   "capture": "import-assets/bench-store.png",
+   "step": "H1",
+   "box": [
+    530,
+    560,
+    252,
+    380
+   ],
+   "targets": [
+    [
+     541.5,
+     573,
+     228.38,
+     354.61
+    ]
+   ]
+  },
+  "p11-bench-search": {
+   "capture": "import-assets/bench-store.png",
+   "step": "H1",
+   "box": [
+    530,
+    432,
+    500,
+    82
+   ],
+   "targets": [
+    [
+     541.5,
+     445.5,
+     685.5,
+     54
+    ]
+   ]
+  },
+  "p11-category": {
+   "capture": "import-assets/bench-store.png",
+   "step": "H1",
+   "box": [
+    214,
+    845,
+    306,
+    133
+   ],
+   "targets": [
+    [
+     223.5,
+     855,
+     286.5,
+     113.25
+    ]
+   ]
+  },
+  "p11-duplicate": {
+   "capture": "import-assets/tree-duplicate-menu.png",
+   "step": "H4",
+   "box": [
+    0,
+    500,
+    510,
+    240
+   ],
+   "targets": [
+    [
+     124.5,
+     692.25,
+     369,
+     36
+    ]
+   ]
+  },
+  "p11-placed": {
+   "capture": "import-assets/tree-transform.png",
+   "step": "H3",
+   "box": [
+    640,
+    450,
+    900,
+    300
+   ],
+   "targets": []
+  },
+  "p11-result": {
+   "capture": "import-assets/trees-placed.png",
+   "step": "H4",
+   "box": [
+    865,
+    383,
+    730,
+    414
+   ],
+   "targets": []
+  },
+  "p11-rows": {
+   "capture": "import-assets/tree-transform.png",
+   "step": "H3",
+   "box": [
+    0,
+    420,
+    278,
+    170
+   ],
+   "targets": [
+    [
+     0,
+     508.5,
+     276,
+     36
+    ]
+   ]
+  },
+  "p11-tree-add": {
+   "capture": "import-assets/tree-store.png",
+   "step": "H2",
+   "box": [
+    1540,
+    1225,
+    640,
+    100
+   ],
+   "targets": [
+    [
+     1552.5,
+     1252.5,
+     612,
+     48
+    ]
+   ]
+  },
+  "p11-tree-card": {
+   "capture": "import-assets/tree-store.png",
+   "step": "H2",
+   "box": [
+    530,
+    430,
+    500,
+    510
+   ],
+   "targets": [
+    [
+     787.88,
+     573,
+     228.38,
+     354.61
+    ]
+   ]
+  },
+  "p11-tree-position": {
+   "capture": "import-assets/tree-transform.png",
+   "step": "H3",
+   "box": [
+    1930,
+    290,
+    460,
+    200
+   ],
+   "targets": [
+    [
+     2046,
+     313.5,
+     319.5,
+     42
+    ]
+   ]
+  },
+  "p12-export": {
+   "capture": "finish-check/export-dialog.png",
+   "step": "I4",
+   "box": [
+    806,
+    566,
+    788,
+    518
+   ],
+   "targets": [
+    [
+     1358.2,
+     994.69,
+     194.3,
+     60
+    ]
+   ]
+  },
+  "p12-export-button": {
+   "capture": "finish-check/export-button.png",
+   "step": "I4",
+   "box": [
+    1620,
+    0,
+    610,
+    84
+   ],
+   "targets": [
+    [
+     1944.54,
+     17.25,
+     263.65,
+     48
+    ]
+   ]
+  },
+  "p12-look": {
+   "capture": "finish-check/play-look-left.png",
+   "step": "I3",
+   "box": [
+    278,
+    138,
+    1642,
+    900
+   ],
+   "targets": []
+  },
+  "p12-play": {
+   "capture": "finish-check/play-result.png",
+   "step": "I3",
+   "box": [
+    278,
+    138,
+    1642,
+    900
+   ],
+   "targets": []
+  },
+  "p12-saved": {
+   "capture": "finish-check/export-button.png",
+   "step": "I4",
+   "box": [
+    1290,
+    0,
+    940,
+    84
+   ],
+   "targets": [
+    [
+     1317.82,
+     29.25,
+     189.42,
+     24
+    ]
+   ]
+  },
+  "p13-fields": {
+   "capture": "xrift-login/register.png",
+   "step": "p13",
+   "box": [
+    808,
+    420,
+    784,
+    580
+   ],
+   "targets": [
+    [
+     868,
+     505,
+     664,
+     92
+    ],
+    [
+     868,
+     688,
+     664,
+     92
+    ],
+    [
+     868,
+     872,
+     664,
+     92
+    ]
+   ]
+  },
+  "p13-login": {
+   "capture": "xrift-login/login.png",
+   "step": "p13",
+   "box": [
+    808,
+    370,
+    784,
+    760
+   ],
+   "targets": [
+    [
+     868,
+     390,
+     332,
+     112
+    ],
+    [
+     868,
+     996,
+     664,
+     104
+    ]
+   ]
+  },
+  "p13-submit": {
+   "capture": "xrift-login/register.png",
+   "step": "p13",
+   "box": [
+    808,
+    970,
+    784,
+    260
+   ],
+   "targets": [
+    [
+     868,
+     1100,
+     664,
+     104
+    ]
+   ]
+  },
+  "p13-tab": {
+   "capture": "xrift-login/login.png",
+   "step": "p13",
+   "box": [
+    808,
+    200,
+    784,
+    330
+   ],
+   "targets": [
+    [
+     1200,
+     390,
+     332,
+     112
+    ]
+   ]
+  },
+  "p14-button": {
+   "capture": "publish/publish-button.png",
+   "step": "J2",
+   "box": [
+    1900,
+    0,
+    500,
+    84
+   ],
+   "targets": [
+    [
+     2220.19,
+     17.25,
+     161.81,
+     48
+    ]
+   ]
+  },
+  "p14-fields": {
+   "capture": "publish/publication-metadata.png",
+   "step": "J1",
+   "box": [
+    1930,
+    860,
+    460,
+    400
+   ],
+   "targets": [
+    [
+     1959,
+     996,
+     403.5,
+     51
+    ],
+    [
+     1959,
+     1092,
+     403.5,
+     147
+    ]
+   ]
+  },
+  "p14-gear": {
+   "capture": "publish/publication-metadata.png",
+   "step": "J1",
+   "box": [
+    0,
+    1500,
+    280,
+    150
+   ],
+   "targets": [
+    [
+     63,
+     1596,
+     48,
+     48
+    ]
+   ]
+  },
+  "p14-key": {
+   "capture": "publish/publish-controls.png",
+   "step": "J2",
+   "box": [
+    816,
+    990,
+    768,
+    140
+   ],
+   "targets": [
+    [
+     1403.32,
+     1007.25,
+     149.18,
+     24
+    ],
+    [
+     847.5,
+     1043.25,
+     627,
+     66
+    ]
+   ]
+  },
+  "p14-new": {
+   "capture": "publish/publish-controls.png",
+   "step": "J2",
+   "box": [
+    816,
+    520,
+    768,
+    80
+   ],
+   "targets": [
+    [
+     867,
+     542.25,
+     666,
+     24
+    ]
+   ]
+  },
+  "p14-send": {
+   "capture": "publish/publish-controls.png",
+   "step": "J2",
+   "box": [
+    816,
+    1250,
+    768,
+    110
+   ],
+   "targets": [
+    [
+     1270.85,
+     1278,
+     281.65,
+     60
+    ]
+   ]
+  },
+  "p14-thumbnail": {
+   "capture": "publish/publish-thumbnail.png",
+   "step": "J2",
+   "box": [
+    816,
+    620,
+    768,
+    360
+   ],
+   "targets": [
+    [
+     847.5,
+     897.75,
+     175.1,
+     60
+    ]
+   ]
+  },
+  "p3-plaza": {
+   "capture": "beauty/landscape-front.png",
+   "step": "K1",
+   "box": [
+    190,
+    500,
+    1800,
+    990
+   ]
+  },
+  "p4-choice": {
+   "capture": "new-project/create-choice.png",
+   "step": "A2",
+   "box": [
+    806,
+    561,
+    788,
+    529
+   ],
+   "targets": [
+    [
+     847.5,
+     729.75,
+     705,
+     104.25
+    ]
+   ]
+  },
+  "p4-entities": {
+   "capture": "editor-layout/editor-baseline.png",
+   "step": "B",
+   "box": [
+    0,
+    84,
+    278,
+    330
+   ],
+   "targets": [
+    [
+     0,
+     256,
+     277,
+     144
+    ]
+   ]
+  },
+  "p4-library": {
+   "capture": "new-project/project-library.png",
+   "step": "A1",
+   "box": [
+    370,
+    95,
+    1000,
+    300
+   ],
+   "targets": [
+    [
+     390,
+     193.5,
+     1224,
+     120
+    ]
+   ]
+  },
+  "p4-name": {
+   "capture": "new-project/create-name.png",
+   "step": "A3",
+   "box": [
+    806,
+    619,
+    788,
+    413
+   ],
+   "targets": [
+    [
+     847.5,
+     780.38,
+     705,
+     66
+    ],
+    [
+     1395.12,
+     943.13,
+     157.38,
+     60
+    ]
+   ]
+  },
+  "p4-saved": {
+   "capture": "new-project/editor-opened.png",
+   "step": "A4",
+   "box": [
+    1290,
+    0,
+    440,
+    84
+   ],
+   "targets": [
+    [
+     1317.82,
+     29.25,
+     189.42,
+     24
+    ]
+   ]
+  },
+  "p5-regions": {
+   "capture": "editor-layout/editor-baseline.png",
+   "step": "B",
+   "box": [
+    0,
+    0,
+    2400,
+    1588
+   ]
+  },
+  "p6-box-row": {
+   "capture": "transform-basics/box-gizmo.png",
+   "step": "C1",
+   "box": [
+    0,
+    235,
+    278,
+    180
+   ],
+   "targets": [
+    [
+     0,
+     292.5,
+     276,
+     36
+    ]
+   ]
+  },
+  "p6-dragged": {
+   "capture": "transform-basics/box-dragged.png",
+   "step": "C1",
+   "box": [
+    1930,
+    290,
+    460,
+    200
+   ],
+   "targets": [
+    [
+     2046,
+     313.5,
+     100.5,
+     42
+    ]
+   ]
+  },
+  "p6-floor": {
+   "capture": "transform-basics/floor-wide.png",
+   "step": "C4",
+   "box": [
+    1930,
+    290,
+    460,
+    200
+   ],
+   "targets": [
+    [
+     2046,
+     424.5,
+     319.5,
+     42
+    ]
+   ]
+  },
+  "p6-floor-scene": {
+   "capture": "transform-basics/floor-wide.png",
+   "step": "C4",
+   "box": [
+    350,
+    560,
+    1300,
+    400
+   ],
+   "targets": []
+  },
+  "p6-gizmo": {
+   "capture": "transform-basics/box-dragged.png",
+   "step": "C1",
+   "box": [
+    670,
+    560,
+    1000,
+    380
+   ],
+   "targets": [
+    [
+     1235,
+     770,
+     60,
+     36
+    ]
+   ]
+  },
+  "p6-numbers": {
+   "capture": "transform-basics/box-transform.png",
+   "step": "C2",
+   "box": [
+    1930,
+    290,
+    460,
+    200
+   ],
+   "targets": [
+    [
+     2046,
+     313.5,
+     319.5,
+     42
+    ],
+    [
+     2046,
+     424.5,
+     319.5,
+     42
+    ]
+   ]
+  },
+  "p6-numbers-scene": {
+   "capture": "transform-basics/box-transform.png",
+   "step": "C2",
+   "box": [
+    883,
+    440,
+    500,
+    270
+   ],
+   "targets": []
+  },
+  "p6-plane-row": {
+   "capture": "transform-basics/floor-wide.png",
+   "step": "C4",
+   "box": [
+    0,
+    235,
+    278,
+    180
+   ],
+   "targets": [
+    [
+     0,
+     256.5,
+     276,
+     36
+    ]
+   ]
+  },
+  "p6-rotate": {
+   "capture": "transform-basics/box-rotated.png",
+   "step": "C3",
+   "box": [
+    1930,
+    290,
+    460,
+    200
+   ],
+   "targets": [
+    [
+     2155.5,
+     367.5,
+     100.5,
+     42
+    ]
+   ]
+  },
+  "p6-rotate-scene": {
+   "capture": "transform-basics/box-rotated.png",
+   "step": "C3",
+   "box": [
+    883,
+    440,
+    500,
+    270
+   ],
+   "targets": []
+  },
+  "p6-undo": {
+   "capture": "transform-basics/box-undo.png",
+   "step": "C3",
+   "box": [
+    1100,
+    0,
+    520,
+    84
+   ],
+   "targets": [
+    [
+     1184.32,
+     17.25,
+     48,
+     48
+    ]
+   ]
+  },
+  "p7-add-menu": {
+   "capture": "sky-light/add-menu.png",
+   "step": "G1",
+   "box": [
+    1520,
+    0,
+    460,
+    330
+   ],
+   "targets": [
+    [
+     1532.74,
+     17.25,
+     188.41,
+     48
+    ],
+    [
+     1543.24,
+     266.25,
+     411,
+     42
+    ]
+   ]
+  },
+  "p7-category": {
+   "capture": "sky-light/sky-store.png",
+   "step": "G1",
+   "box": [
+    214,
+    1085,
+    306,
+    135
+   ],
+   "targets": [
+    [
+     223.5,
+     1121.25,
+     286.5,
+     89.25
+    ]
+   ]
+  },
+  "p7-close": {
+   "capture": "sky-light/sky-apply.png",
+   "step": "G1",
+   "box": [
+    2040,
+    258,
+    150,
+    84
+   ],
+   "targets": [
+    [
+     2109,
+     273,
+     49.5,
+     49.5
+    ]
+   ]
+  },
+  "p7-light-after": {
+   "capture": "sky-light/light-after.png",
+   "step": "G2",
+   "box": [
+    452,
+    585,
+    520,
+    320
+   ],
+   "targets": []
+  },
+  "p7-light-before": {
+   "capture": "sky-light/light-before.png",
+   "step": "G2",
+   "box": [
+    452,
+    585,
+    520,
+    320
+   ],
+   "targets": []
+  },
+  "p7-light-rotation": {
+   "capture": "sky-light/light-after.png",
+   "step": "G2",
+   "box": [
+    1930,
+    290,
+    460,
+    200
+   ],
+   "targets": [
+    [
+     2046,
+     367.5,
+     319.5,
+     42
+    ]
+   ]
+  },
+  "p7-light-row": {
+   "capture": "sky-light/light-before.png",
+   "step": "G2",
+   "box": [
+    0,
+    235,
+    278,
+    180
+   ],
+   "targets": [
+    [
+     0,
+     328.5,
+     276,
+     36
+    ]
+   ]
+  },
+  "p7-sky-apply": {
+   "capture": "sky-light/sky-apply.png",
+   "step": "G1",
+   "box": [
+    1664,
+    1150,
+    525,
+    245
+   ],
+   "targets": [
+    [
+     1687.5,
+     1309.59,
+     477,
+     60
+    ]
+   ]
+  },
+  "p7-sky-list": {
+   "capture": "sky-light/sky-apply.png",
+   "step": "G1",
+   "box": [
+    524,
+    464,
+    1140,
+    406
+   ],
+   "targets": [
+    [
+     541.5,
+     478.5,
+     184.41,
+     37.5
+    ],
+    [
+     1286.48,
+     550.5,
+     357.49,
+     308.88
+    ]
+   ]
+  },
+  "p7-sky-result": {
+   "capture": "sky-light/light-after.png",
+   "step": "G2",
+   "box": [
+    278,
+    300,
+    1642,
+    800
+   ],
+   "targets": []
+  },
+  "p8-collision": {
+   "capture": "collider-spawn/floor-collision.png",
+   "step": "D1",
+   "box": [
+    1930,
+    500,
+    460,
+    220
+   ],
+   "targets": [
+    [
+     1956,
+     588,
+     409.5,
+     24
+    ]
+   ]
+  },
+  "p8-play": {
+   "capture": "collider-spawn/play-start.png",
+   "step": "D3",
+   "box": [
+    278,
+    138,
+    1642,
+    780
+   ],
+   "targets": []
+  },
+  "p8-play-button": {
+   "capture": "collider-spawn/back-to-edit.png",
+   "step": "D4",
+   "box": [
+    278,
+    84,
+    760,
+    54
+   ],
+   "targets": [
+    [
+     755.88,
+     89.25,
+     120,
+     42
+    ]
+   ]
+  },
+  "p8-spawn": {
+   "capture": "collider-spawn/spawn-transform.png",
+   "step": "D2",
+   "box": [
+    1930,
+    290,
+    460,
+    200
+   ],
+   "targets": [
+    [
+     2046,
+     313.5,
+     319.5,
+     42
+    ]
+   ]
+  },
+  "p8-spawn-row": {
+   "capture": "collider-spawn/spawn-transform.png",
+   "step": "D2",
+   "box": [
+    0,
+    235,
+    278,
+    180
+   ],
+   "targets": [
+    [
+     0,
+     364.5,
+     276,
+     36
+    ]
+   ]
+  },
+  "p8-stop-button": {
+   "capture": "collider-spawn/play-walk.png",
+   "step": "D3",
+   "box": [
+    278,
+    84,
+    760,
+    54
+   ],
+   "targets": [
+    [
+     755.88,
+     89.25,
+     120,
+     42
+    ]
+   ]
+  },
+  "p8-walk": {
+   "capture": "collider-spawn/play-walk.png",
+   "step": "D3",
+   "box": [
+    278,
+    138,
+    1642,
+    780
+   ],
+   "targets": []
+  },
+  "p9-box-color": {
+   "capture": "material-color/box-color.png",
+   "step": "E2",
+   "box": [
+    1930,
+    930,
+    460,
+    220
+   ],
+   "targets": [
+    [
+     2314.5,
+     1086,
+     54,
+     42
+    ]
+   ]
+  },
+  "p9-box-row": {
+   "capture": "material-color/box-material-field.png",
+   "step": "E1",
+   "box": [
+    0,
+    235,
+    278,
+    180
+   ],
+   "targets": [
+    [
+     0,
+     292.5,
+     276,
+     36
+    ]
+   ]
+  },
+  "p9-box-scene": {
+   "capture": "material-color/box-color.png",
+   "step": "E2",
+   "box": [
+    462,
+    601,
+    500,
+    288
+   ],
+   "targets": []
+  },
+  "p9-floor-color": {
+   "capture": "material-color/floor-color.png",
+   "step": "E3",
+   "box": [
+    1930,
+    930,
+    460,
+    220
+   ],
+   "targets": [
+    [
+     2314.5,
+     1086,
+     54,
+     42
+    ]
+   ]
+  },
+  "p9-open": {
+   "capture": "material-color/box-material-field.png",
+   "step": "E1",
+   "box": [
+    1930,
+    905,
+    460,
+    150
+   ],
+   "targets": [
+    [
+     2323.5,
+     995.25,
+     42,
+     42
+    ]
+   ]
+  },
+  "p9-plane-row": {
+   "capture": "material-color/floor-material-field.png",
+   "step": "E3",
+   "box": [
+    0,
+    235,
+    278,
+    180
+   ],
+   "targets": [
+    [
+     0,
+     256.5,
+     276,
+     36
+    ]
+   ]
+  },
+  "p9-result": {
+   "capture": "material-color/colors-scene.png",
+   "step": "E4",
+   "box": [
+    278,
+    300,
+    1642,
+    800
+   ],
+   "targets": []
+  }
+ },
+ "xriftWeb": {
+  "note": "XRift本体（app.xrift.net）のログイン後の画面と公式アイコン。ログイン後の画面は撮影スクリプトの対象外で、2026-10-07に手で撮影した。アカウント名が写る元画像はリポジトリに置かず、切り抜きだけを残す。登録・ログインの画面（p13）はscripts/capture-xrift-login.mjsで撮る。アカウントの作成・APIキーの発行・アップロードは行っていない。",
+  "images": [
+   {
+    "source": "assets/live/guide-review-tab.png",
+    "from": "xrift-review.jpg",
+    "crop": [
+     430,
+     360,
+     608,
+     426
+    ]
+   },
+   {
+    "source": "assets/live/guide-review-current.png",
+    "from": "xrift-review.jpg",
+    "crop": [
+     309,
+     497,
+     414,
+     537
+    ]
+   },
+   {
+    "source": "assets/live/guide-review-approved.png",
+    "from": "xrift-review.jpg",
+    "crop": [
+     1307,
+     494,
+     1403,
+     541
+    ]
+   },
+   {
+    "source": "assets/live/guide-world-settings-tab.png",
+    "from": "xrift-settings.jpg",
+    "crop": [
+     592,
+     363,
+     690,
+     430
+    ]
+   },
+   {
+    "source": "assets/live/guide-world-listing.png",
+    "from": "xrift-settings.jpg",
+    "crop": [
+     311,
+     449,
+     631,
+     494
+    ]
+   },
+   {
+    "source": "assets/live/guide-instance-tab.png",
+    "from": "xrift-instance.jpg",
+    "crop": [
+     0,
+     365,
+     149,
+     429
+    ]
+   },
+   {
+    "source": "assets/live/guide-instance-create.png",
+    "from": "xrift-instance.jpg",
+    "crop": [
+     1024,
+     431,
+     1140,
+     488
+    ]
+   },
+   {
+    "source": "assets/live/guide-instance-entry.png",
+    "from": "xrift-instance.jpg",
+    "crop": [
+     0,
+     494,
+     281,
+     630
+    ]
+   },
+   {
+    "source": "assets/live/guide-same-instance.png",
+    "from": "xrift-world-detail.jpg",
+    "crop": [
+     300,
+     492,
+     581,
+     634
+    ]
+   },
+   {
+    "source": "assets/live/xrift-intro.jpg",
+    "from": "XRiftのワールド画面（2026-10-07、ブラウザー）"
+   },
+   {
+    "source": "assets/xrift-studio-official-icon.png",
+    "from": "https://github.com/WebXR-JP/xrift-studio/blob/main/src-tauri/icons/128x128%402x.png"
+   }
+  ]
+ }
+}

@@ -29,8 +29,8 @@ def build_templates(root,doc,manifest):
     pages={p['key']:p for p in doc['pages']}
     # Retain identifiers and version-5 primitives. Existing saved documents do not change.
     meta={
-    'book-tech':('本一冊','はじめてのXRift Studio',f'操作を4手順ずつ進める、空・地形・海・モデルの配置・公開・招待までの{len(doc["pages"])}ページ'),
-    'cover-tech':('基本','技術書の表紙','海辺のAI生成イラストと公式ロゴ、編集可能な日本語書名を使った紫の表紙'),
+    'book-tech':('本一冊','はじめてのXRift Studio',f'操作を4手順ずつ進める、配置・空と光・色・看板・モデル・アップロードまでの{len(doc["pages"])}ページ'),
+    'cover-tech':('基本','技術書の表紙','完成したワールドの実画面と公式ロゴ、編集可能な日本語書名を使った表紙'),
     'toc-tech':('基本','技術書の目次','章・節名と右揃えのページ番号を2段組でまとめた1ページの目次'),
     'toc-editorial':('基本','読みやすい目次','章名・節名・参照ページを揃えた、長い入門書にも使える目次'),
     'chapter-tech':('章・区切り','技術書の章扉','学習目標、準備、章内の読む順番をまとめた章の入口'),
@@ -75,7 +75,7 @@ def build_templates(root,doc,manifest):
         write(path,entry)
     # The same discovered asset registry works in a compiled build and in the external overlay.
     write(root/'resources/assets/beginner-book-images.json',[
-        dict(id='beginner-image-'+str(i+1),kind='image',name=a['name'],category='XRift',description='XRift入門書の実画面・公式素材・QR。表紙はAI生成イラスト',tags=['XRift','入門','実画面','海辺','image','screenshot','seaside','tutorial'],source=a['source'],provenance='resources/technical-book/'+('beginner-review-2026-10-26.json' if '/beginner-' in a['source'] else 'operation-callouts-2026-10-25.json' if '/guide-' in a['source'] else 'rabbit-store-capture-2026-10-25.json' if '/rabbit-store-' in a['source'] else 'cover-prompt-v2.txt' if 'seaside-cover-art-v2' in a['source'] else 'cover-prompt.txt' if 'seaside-cover-art' in a['source'] else 'rabbit-texture-prompt.txt' if 'rabbit-texture' in a['source'] else 'live-capture-provenance.json' if '/live/' in a['source'] else 'seaside-provenance.json'),assets=[dict(source=a['source'],path=':/book/'+a['source'])])
+        dict(id='beginner-image-'+str(i+1),kind='image',name=a['name'],category='XRift',description='XRift入門書の実画面と公式素材',tags=['XRift','入門','実画面','image','screenshot','tutorial'],source=a['source'],provenance='resources/technical-book/studio-captures.json',assets=[dict(source=a['source'],path=':/book/'+a['source'])])
         for i,a in enumerate(doc['assets'])
     ])
     block=dict(id='video-reference',name='動画への案内',category='参照',description='公開URLが確認できた教材だけに使う、動画と本文の案内',tags=['動画','参照','video','lesson'],frames=[])

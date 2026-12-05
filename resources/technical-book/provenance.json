@@ -1,20 +1,11 @@
 {
-  "title": "はじめてのXRift Studio 小さな公園をつくって公開しよう",
-  "pages": 26,
   "date": "2026-10-01",
-  "manuscript": [
-    "scripts/make-tech-book.py",
-    "scripts/studio_screenshot_manuscript.py"
-  ],
   "sources": [
     "https://github.com/WebXR-JP/xrift-handson-2026-04",
     "https://webxr-jp.github.io/xrift-studio/",
     "https://webxr-jp.github.io/xrift-studio/guide/publishing.html"
   ],
-  "editorialSkill": "local editorial skill (private path removed for publication)",
   "captureRecord": "guide-captures.json",
-  "cropRecord": "guide-crops.json",
-  "publication": "Not uploaded; publish confirmation screenshots captured. Awaiting authorization for final publication screenshots.",
   "assets": [
     {
       "file": "assets/guide-ambient-enabled-detail-972-170-1265-333.png",
@@ -237,18 +228,10 @@
       "source": "https://github.com/WebXR-JP/xrift-studio/blob/main/src-tauri/icons/128x128%402x.png"
     }
   ],
-  "verification": {
-    "nativePDFExport": "passed",
-    "nativePageImages": 24,
-    "nativeCatalogExport": "93 templates passed",
-    "textOnlyPages": 0,
-    "missingImageFiles": 0,
-    "imageFrames": 51,
-    "yomiyasuScore": 95
-  },
   "brandSources": [
     "https://xrift.net/assets",
     "https://xrift.net/xrift.svg",
     "https://github.com/WebXR-JP/xrift-studio/blob/main/src-tauri/icons/128x128%402x.png"
-  ]
+  ],
+  "note": "共通素材（resources/assets）に登録した2026-10の実画面の取得記録。入門書の現在の画面はstudio-captures.jsonを参照。"
 }

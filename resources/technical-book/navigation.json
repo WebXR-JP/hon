@@ -6,8 +6,8 @@
   "chapters": [
     {
       "id": "01",
-      "title": "XRiftと制作環境",
-      "description": "サービスと画面を知り、新しいワールドを開きます。",
+      "title": "はじめる準備",
+      "description": "XRiftとStudioを知り、新しいワールドを開きます。",
       "pageKeys": [
         "studio-role",
         "new-project",
@@ -16,53 +16,39 @@
     },
     {
       "id": "02",
-      "title": "基本の操作方法",
-      "description": "色・画像・形・配置を試します。",
+      "title": "形と空をつくる",
+      "description": "箱を台にし、空と光をつけて、歩いて確かめます。",
       "pageKeys": [
-        "material-color",
-        "add-sphere"
-      ]
-    },
-    {
-      "id": "03",
-      "title": "空・島・海の作成方法",
-      "description": "空と地形、海と光を設定します。",
-      "pageKeys": [
-        "park-light",
-        "park-plan"
-      ]
-    },
-    {
-      "id": "04",
-      "title": "好きなモデルの配置",
-      "description": "モデルを配置し、数値の目安を確認します。",
-      "pageKeys": [
-        "import-assets",
-        "park-placement"
-      ]
-    },
-    {
-      "id": "05",
-      "title": "動作確認と歩行",
-      "description": "床と開始位置を設定して、実際に歩きます。",
-      "pageKeys": [
+        "transform-basics",
+        "sky-light",
         "collider-spawn"
       ]
     },
     {
-      "id": "06",
-      "title": "公開データの送信",
-      "description": "公開の直前にアカウントとAPIキーを用意し、作品を送信します。",
+      "id": "03",
+      "title": "色と絵をつける",
+      "description": "台と床に色をつけ、絵の看板を立てます。",
       "pageKeys": [
-        "account-prepare",
-        "publish-prepare"
+        "material-color",
+        "sign"
       ]
     },
     {
-      "id": "07",
-      "title": "公開後の確認と招待",
-      "description": "公開状況を確認し、友達を招きます。",
+      "id": "04",
+      "title": "モデルを置く",
+      "description": "ベンチと木を置き、全体を歩いて保存します。",
       "pageKeys": [
+        "import-assets",
+        "finish-check"
+      ]
+    },
+    {
+      "id": "05",
+      "title": "アップロードする",
+      "description": "アカウントを用意し、作品をXRiftへ送ります。",
+      "pageKeys": [
+        "account-prepare",
+        "publish-prepare",
         "publish-review"
       ]
     }
@@ -83,39 +69,39 @@
     },
     {
       "id": "new-project",
-      "title": "制作を始める"
+      "title": "新しいワールドを作る"
     },
     {
       "id": "editor-layout",
-      "title": "画面の構成と各部の役割"
+      "title": "画面の4つの領域"
     },
     {
-      "id": "material-color",
-      "title": "色と画像を設定する"
+      "id": "transform-basics",
+      "title": "箱を動かして台にする"
     },
     {
-      "id": "add-sphere",
-      "title": "形と配置を調整する"
-    },
-    {
-      "id": "park-light",
-      "title": "空と地形を作る"
-    },
-    {
-      "id": "park-plan",
-      "title": "海と光を設定する"
-    },
-    {
-      "id": "import-assets",
-      "title": "ストアのベンチと木を配置する"
-    },
-    {
-      "id": "park-placement",
-      "title": "配置の調整と数値の目安"
+      "id": "sky-light",
+      "title": "空と光をつける"
     },
     {
       "id": "collider-spawn",
-      "title": "床と開始位置を確認して歩く"
+      "title": "歩いて確かめる"
+    },
+    {
+      "id": "material-color",
+      "title": "色を変える"
+    },
+    {
+      "id": "sign",
+      "title": "絵の看板を立てる"
+    },
+    {
+      "id": "import-assets",
+      "title": "ベンチと木を置く"
+    },
+    {
+      "id": "finish-check",
+      "title": "全体を歩いて保存する"
     },
     {
       "id": "account-prepare",
@@ -123,11 +109,11 @@
     },
     {
       "id": "publish-prepare",
-      "title": "作品を紹介して公開する"
+      "title": "ワールドをアップロードする"
     },
     {
       "id": "publish-review",
-      "title": "公開を確認して友達を招く"
+      "title": "アップロードのあとに確かめる"
     }
   ],
   "links": [
@@ -163,6 +149,36 @@
     },
     {
       "sourcePageId": "toc-1",
+      "frameId": "four-toc-link-transform-basics",
+      "targetPageId": "transform-basics"
+    },
+    {
+      "sourcePageId": "toc-1",
+      "frameId": "four-toc-number-transform-basics",
+      "targetPageId": "transform-basics"
+    },
+    {
+      "sourcePageId": "toc-1",
+      "frameId": "four-toc-link-sky-light",
+      "targetPageId": "sky-light"
+    },
+    {
+      "sourcePageId": "toc-1",
+      "frameId": "four-toc-number-sky-light",
+      "targetPageId": "sky-light"
+    },
+    {
+      "sourcePageId": "toc-1",
+      "frameId": "four-toc-link-collider-spawn",
+      "targetPageId": "collider-spawn"
+    },
+    {
+      "sourcePageId": "toc-1",
+      "frameId": "four-toc-number-collider-spawn",
+      "targetPageId": "collider-spawn"
+    },
+    {
+      "sourcePageId": "toc-1",
       "frameId": "four-toc-link-material-color",
       "targetPageId": "material-color"
     },
@@ -173,33 +189,13 @@
     },
     {
       "sourcePageId": "toc-1",
-      "frameId": "four-toc-link-add-sphere",
-      "targetPageId": "add-sphere"
+      "frameId": "four-toc-link-sign",
+      "targetPageId": "sign"
     },
     {
       "sourcePageId": "toc-1",
-      "frameId": "four-toc-number-add-sphere",
-      "targetPageId": "add-sphere"
-    },
-    {
-      "sourcePageId": "toc-1",
-      "frameId": "four-toc-link-park-light",
-      "targetPageId": "park-light"
-    },
-    {
-      "sourcePageId": "toc-1",
-      "frameId": "four-toc-number-park-light",
-      "targetPageId": "park-light"
-    },
-    {
-      "sourcePageId": "toc-1",
-      "frameId": "four-toc-link-park-plan",
-      "targetPageId": "park-plan"
-    },
-    {
-      "sourcePageId": "toc-1",
-      "frameId": "four-toc-number-park-plan",
-      "targetPageId": "park-plan"
+      "frameId": "four-toc-number-sign",
+      "targetPageId": "sign"
     },
     {
       "sourcePageId": "toc-1",
@@ -213,23 +209,23 @@
     },
     {
       "sourcePageId": "toc-1",
-      "frameId": "four-toc-link-park-placement",
-      "targetPageId": "park-placement"
+      "frameId": "four-toc-link-finish-check",
+      "targetPageId": "finish-check"
     },
     {
       "sourcePageId": "toc-1",
-      "frameId": "four-toc-number-park-placement",
-      "targetPageId": "park-placement"
+      "frameId": "four-toc-number-finish-check",
+      "targetPageId": "finish-check"
     },
     {
       "sourcePageId": "toc-1",
-      "frameId": "four-toc-link-collider-spawn",
-      "targetPageId": "collider-spawn"
+      "frameId": "four-toc-link-account-prepare",
+      "targetPageId": "account-prepare"
     },
     {
       "sourcePageId": "toc-1",
-      "frameId": "four-toc-number-collider-spawn",
-      "targetPageId": "collider-spawn"
+      "frameId": "four-toc-number-account-prepare",
+      "targetPageId": "account-prepare"
     },
     {
       "sourcePageId": "toc-1",
@@ -252,16 +248,6 @@
       "targetPageId": "publish-review"
     },
     {
-      "sourcePageId": "toc-1",
-      "frameId": "four-toc-link-account-prepare",
-      "targetPageId": "account-prepare"
-    },
-    {
-      "sourcePageId": "toc-1",
-      "frameId": "four-toc-number-account-prepare",
-      "targetPageId": "account-prepare"
-    },
-    {
       "sourcePageId": "studio-role",
       "frameId": "learn-01018",
       "targetPageId": "toc-1"
@@ -278,63 +264,43 @@
     },
     {
       "sourcePageId": "new-project",
-      "frameId": "four-new-project-step-1-body",
-      "uri": "https://webxr-jp.github.io/xrift-studio/editor.html"
-    },
-    {
-      "sourcePageId": "new-project",
       "frameId": "four-new-project-video",
       "uri": "https://webxr-jp.github.io/xrift-studio/guide/lesson-01-01.html"
     },
     {
+      "sourcePageId": "new-project",
+      "frameId": "four-new-project-step-1-body",
+      "uri": "https://webxr-jp.github.io/xrift-studio/editor.html"
+    },
+    {
       "sourcePageId": "editor-layout",
-      "frameId": "learn-01045",
+      "frameId": "four-editor-layout-toc",
       "targetPageId": "toc-1"
     },
     {
-      "sourcePageId": "material-color",
-      "frameId": "four-material-color-toc",
+      "sourcePageId": "editor-layout",
+      "frameId": "four-editor-layout-video",
+      "uri": "https://webxr-jp.github.io/xrift-studio/guide/lesson-01-03.html"
+    },
+    {
+      "sourcePageId": "transform-basics",
+      "frameId": "four-transform-basics-toc",
       "targetPageId": "toc-1"
     },
     {
-      "sourcePageId": "add-sphere",
-      "frameId": "four-add-sphere-toc",
+      "sourcePageId": "transform-basics",
+      "frameId": "four-transform-basics-video",
+      "uri": "https://webxr-jp.github.io/xrift-studio/guide/lesson-01-02.html"
+    },
+    {
+      "sourcePageId": "sky-light",
+      "frameId": "four-sky-light-toc",
       "targetPageId": "toc-1"
     },
     {
-      "sourcePageId": "add-sphere",
-      "frameId": "four-add-sphere-video",
-      "uri": "https://webxr-jp.github.io/xrift-studio/guide/lesson-01-04.html"
-    },
-    {
-      "sourcePageId": "park-light",
-      "frameId": "four-park-light-toc",
-      "targetPageId": "toc-1"
-    },
-    {
-      "sourcePageId": "park-light",
-      "frameId": "four-park-light-video",
+      "sourcePageId": "sky-light",
+      "frameId": "four-sky-light-video",
       "uri": "https://webxr-jp.github.io/xrift-studio/guide/lesson-01-07.html"
-    },
-    {
-      "sourcePageId": "park-plan",
-      "frameId": "four-park-plan-toc",
-      "targetPageId": "toc-1"
-    },
-    {
-      "sourcePageId": "park-plan",
-      "frameId": "four-park-plan-video",
-      "uri": "https://webxr-jp.github.io/xrift-studio/guide/lesson-01-06.html"
-    },
-    {
-      "sourcePageId": "import-assets",
-      "frameId": "four-import-assets-toc",
-      "targetPageId": "toc-1"
-    },
-    {
-      "sourcePageId": "park-placement",
-      "frameId": "learn-00503",
-      "targetPageId": "toc-1"
     },
     {
       "sourcePageId": "collider-spawn",
@@ -345,6 +311,41 @@
       "sourcePageId": "collider-spawn",
       "frameId": "four-collider-spawn-video",
       "uri": "https://webxr-jp.github.io/xrift-studio/guide/lesson-01-05.html"
+    },
+    {
+      "sourcePageId": "material-color",
+      "frameId": "four-material-color-toc",
+      "targetPageId": "toc-1"
+    },
+    {
+      "sourcePageId": "material-color",
+      "frameId": "four-material-color-video",
+      "uri": "https://webxr-jp.github.io/xrift-studio/guide/lesson-02-03.html"
+    },
+    {
+      "sourcePageId": "sign",
+      "frameId": "four-sign-toc",
+      "targetPageId": "toc-1"
+    },
+    {
+      "sourcePageId": "sign",
+      "frameId": "four-sign-video",
+      "uri": "https://webxr-jp.github.io/xrift-studio/guide/lesson-02-04.html"
+    },
+    {
+      "sourcePageId": "import-assets",
+      "frameId": "four-import-assets-toc",
+      "targetPageId": "toc-1"
+    },
+    {
+      "sourcePageId": "import-assets",
+      "frameId": "four-import-assets-video",
+      "uri": "https://webxr-jp.github.io/xrift-studio/guide/lesson-01-04.html"
+    },
+    {
+      "sourcePageId": "finish-check",
+      "frameId": "four-finish-check-toc",
+      "targetPageId": "toc-1"
     },
     {
       "sourcePageId": "account-prepare",
@@ -386,32 +387,36 @@
       "targetPageId": "editor-layout"
     },
     {
+      "frameId": "four-toc-number-transform-basics",
+      "targetPageId": "transform-basics"
+    },
+    {
+      "frameId": "four-toc-number-sky-light",
+      "targetPageId": "sky-light"
+    },
+    {
+      "frameId": "four-toc-number-collider-spawn",
+      "targetPageId": "collider-spawn"
+    },
+    {
       "frameId": "four-toc-number-material-color",
       "targetPageId": "material-color"
     },
     {
-      "frameId": "four-toc-number-add-sphere",
-      "targetPageId": "add-sphere"
-    },
-    {
-      "frameId": "four-toc-number-park-light",
-      "targetPageId": "park-light"
-    },
-    {
-      "frameId": "four-toc-number-park-plan",
-      "targetPageId": "park-plan"
+      "frameId": "four-toc-number-sign",
+      "targetPageId": "sign"
     },
     {
       "frameId": "four-toc-number-import-assets",
       "targetPageId": "import-assets"
     },
     {
-      "frameId": "four-toc-number-park-placement",
-      "targetPageId": "park-placement"
+      "frameId": "four-toc-number-finish-check",
+      "targetPageId": "finish-check"
     },
     {
-      "frameId": "four-toc-number-collider-spawn",
-      "targetPageId": "collider-spawn"
+      "frameId": "four-toc-number-account-prepare",
+      "targetPageId": "account-prepare"
     },
     {
       "frameId": "four-toc-number-publish-prepare",
@@ -420,10 +425,6 @@
     {
       "frameId": "four-toc-number-publish-review",
       "targetPageId": "publish-review"
-    },
-    {
-      "frameId": "four-toc-number-account-prepare",
-      "targetPageId": "account-prepare"
     }
   ]
 }

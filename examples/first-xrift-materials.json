@@ -4,9 +4,14 @@
   "files": [],
   "storeEntries": [
     {
+      "name": "昼の青空",
+      "category": "Skybox Shader",
+      "pageKey": "sky-light"
+    },
+    {
       "name": "うさぎ",
       "category": "透過画像",
-      "pageKey": "material-color"
+      "pageKey": "sign"
     },
     {
       "name": "ベンチ",
@@ -17,21 +22,6 @@
       "name": "木",
       "category": "3Dセット",
       "pageKey": "import-assets"
-    },
-    {
-      "name": "High Cirrus · 高層の巻雲",
-      "category": "Skybox Shader",
-      "pageKey": "park-light"
-    },
-    {
-      "name": "島",
-      "category": "Terrain",
-      "pageKey": "park-light"
-    },
-    {
-      "name": "南国の浅い入り江",
-      "category": "Water Shader",
-      "pageKey": "park-plan"
     }
   ]
 }

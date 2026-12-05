@@ -13,8 +13,8 @@
     "chapters": [
       {
         "id": "01",
-        "title": "XRiftと制作環境",
-        "description": "サービスと画面を知り、新しいワールドを開きます。",
+        "title": "はじめる準備",
+        "description": "XRiftとStudioを知り、新しいワールドを開きます。",
         "pageKeys": [
           "studio-role",
           "new-project",
@@ -23,53 +23,39 @@
       },
       {
         "id": "02",
-        "title": "基本の操作方法",
-        "description": "色・画像・形・配置を試します。",
+        "title": "形と空をつくる",
+        "description": "箱を台にし、空と光をつけて、歩いて確かめます。",
         "pageKeys": [
-          "material-color",
-          "add-sphere"
-        ]
-      },
-      {
-        "id": "03",
-        "title": "空・島・海の作成方法",
-        "description": "空と地形、海と光を設定します。",
-        "pageKeys": [
-          "park-light",
-          "park-plan"
-        ]
-      },
-      {
-        "id": "04",
-        "title": "好きなモデルの配置",
-        "description": "モデルを配置し、数値の目安を確認します。",
-        "pageKeys": [
-          "import-assets",
-          "park-placement"
-        ]
-      },
-      {
-        "id": "05",
-        "title": "動作確認と歩行",
-        "description": "床と開始位置を設定して、実際に歩きます。",
-        "pageKeys": [
+          "transform-basics",
+          "sky-light",
           "collider-spawn"
         ]
       },
       {
-        "id": "06",
-        "title": "公開データの送信",
-        "description": "公開の直前にアカウントとAPIキーを用意し、作品を送信します。",
+        "id": "03",
+        "title": "色と絵をつける",
+        "description": "台と床に色をつけ、絵の看板を立てます。",
         "pageKeys": [
-          "account-prepare",
-          "publish-prepare"
+          "material-color",
+          "sign"
         ]
       },
       {
-        "id": "07",
-        "title": "公開後の確認と招待",
-        "description": "公開状況を確認し、友達を招きます。",
+        "id": "04",
+        "title": "モデルを置く",
+        "description": "ベンチと木を置き、全体を歩いて保存します。",
         "pageKeys": [
+          "import-assets",
+          "finish-check"
+        ]
+      },
+      {
+        "id": "05",
+        "title": "アップロードする",
+        "description": "アカウントを用意し、作品をXRiftへ送ります。",
+        "pageKeys": [
+          "account-prepare",
+          "publish-prepare",
           "publish-review"
         ]
       }
@@ -83,13 +69,13 @@
     "pages/studio-role.json",
     "pages/new-project.json",
     "pages/editor-layout.json",
-    "pages/material-color.json",
-    "pages/add-sphere.json",
-    "pages/park-light.json",
-    "pages/park-plan.json",
-    "pages/import-assets.json",
-    "pages/park-placement.json",
+    "pages/transform-basics.json",
+    "pages/sky-light.json",
     "pages/collider-spawn.json",
+    "pages/material-color.json",
+    "pages/sign.json",
+    "pages/import-assets.json",
+    "pages/finish-check.json",
     "pages/account-prepare.json",
     "pages/publish-prepare.json",
     "pages/publish-review.json"

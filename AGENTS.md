@@ -6,7 +6,7 @@ honはQt/C++/QMLの技術書・チュートリアル向け組版エディター�
 - 共通素材は`resources/assets/`へ分類し、日英のtagsと出典を記録します。既存のネイティブアイコンと実画面素材を優先します。
 - イラスト・表紙は利用できるimage generation skillを使えます。正確な図や統一アイコンはネイティブベクターで作ります。ブランドロゴは生成せず、出典と再配布条件を確認します。
 - 本文まで書いた用途の異なる例を用意し、灰色の仮画像を完成扱いにしません。コードには等幅書体、言語、ファイル名、折り返しを設定します。
-- `examples/first-xrift.hon.json`は日本語の完成入門書（現在15ページ）です。適した新機能を原稿`scripts/make-tech-book.py`にも反映し、目次と参照ページを合わせます。章・教材・公開動画の対応は`resources/technical-book/lesson-manifest-source.json`で管理し、未公開教材へ公開リンクを作りません。
+- `examples/first-xrift.hon.json`は日本語の完成入門書（現在15ページ、配置からアップロードまで）です。Studioの操作ページは`scripts/make-studio-pages.py`が撮影結果から作り、`scripts/make-tech-book.py`が本にまとめます。章・教材・公開動画の対応は`resources/technical-book/lesson-manifest-source.json`で管理し、未公開教材へ公開リンクを作りません。
 - ビルド後のカタログは`build/catalog`へ自動生成されます。変更したJSONと同じビルドで`hon --export-catalog docs/templates`を実行し、公開カタログを更新します。
 - 書き出しと誌面確認にはhonのネイティブPDF/PNG出力を使います。ユーザーが不要と言ったテストは追加・実行しません。
 - 保存の外部変更検出、相対画像参照、Undo、既存文書、MCPのrevision検証、QMLホットリロードを維持します。
