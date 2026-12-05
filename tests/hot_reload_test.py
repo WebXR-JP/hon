@@ -90,6 +90,12 @@ with tempfile.TemporaryDirectory(prefix='hon-reload-') as tmp:
             component.write_bytes(component.read_bytes() + b'\n// component edit\n')
             wait_for(lambda: reload_count() > count)
             assert_retained()
+        except BaseException:
+            # Show what the app wrote, so a failure on CI can be diagnosed.
+            log.flush()
+            print(f'hon exit code: {proc.poll()}', file=sys.stderr)
+            print(logfile.read_text(errors='replace'), file=sys.stderr)
+            raise
         finally:
             proc.terminate()
             proc.wait(timeout=10)
