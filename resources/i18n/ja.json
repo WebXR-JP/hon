@@ -3,15 +3,15 @@
   "name": "日本語",
   "strings": {
     "status": {
-      "pageOf": "%1 / %2 ページ",
-      "chars": " · %1 文字",
+      "pageOf": "%1 / %2ページ",
+      "chars": "・%1文字",
       "unsaved": "未保存の変更があります",
       "saved": "保存済み",
       "noPath": "保存先は未指定"
     },
     "search": {
-      "replaced": "%1 箇所を置換しました",
-      "hits": "%1 件",
+      "replaced": "%1箇所を置換しました",
+      "hits": "%1件",
       "hit": "%1・枠%2（%3件）",
       "scopePage": "%1ページ",
       "title": "検索と置換",
@@ -23,19 +23,19 @@
       "stats": "%1ページ・%2枠・%3文字・画像%4枚・警告%5件",
       "ready": "書き出せます",
       "needsFix": "修正が必要な箇所があります",
-      "clean": "文章のあふれ・画像の欠落はありません。"
+      "clean": "文章のあふれや画像の欠落はありません"
     },
     "shortcuts": {
       "history": "保存 %1\n元に戻す %2／やり直す %3",
       "frames": "枠の削除 %1／複製 %2",
-      "paste": "画像の貼り付け %1・画像のみ %2",
+      "paste": "画像の貼り付け %1／画像のみ %2",
       "navigation": "ページ送り ←→↑↓（枠未選択）・PageUp/PageDown\n枠の移動 ←→↑↓（選択中・1mm）・Shift＋矢印（5mm）\nホイールでスクロール／Shift＋ホイールで横移動",
       "zoom": "%1＋ホイールで拡大・縮小／%2で全体表示",
       "mouse": "ホイールボタンを押しながら紙面を移動\n枠の右下をドラッグして大きさを変更\nダブルクリックで文章を編集\n画像・素材からドラッグして配置",
       "title": "ショートカット"
     },
     "canvas": {
-      "frameSizeTip": "%1 × %2 mm · ダブルクリックで編集",
+      "frameSizeTip": "%1 × %2mm・ダブルクリックで編集",
       "empty": "文章や画像を置いて、書き始めましょう。",
       "textOverflow": "文章があふれています"
     },
@@ -45,7 +45,7 @@
         "正方形",
         "縦長"
       ],
-      "saveTitle": "生成した画像を保存",
+      "saveTitle": "生成画像を保存",
       "saved": "生成画像を保存しました",
       "title": "画像を生成",
       "promptLabel": "生成したい画像の内容",
@@ -53,29 +53,29 @@
       "orientationLabel": "画像の向き",
       "keyLabel": "OpenAI APIキー（環境変数 OPENAI_API_KEY を使う場合は空欄）",
       "keyPlaceholder": "APIキー",
-      "notice": "生成を押すと説明文がOpenAIへ送信され、APIの利用料金が発生します。キーは保存しません。中止しても送信先の処理や課金が止まらない場合があります。",
+      "notice": "生成を実行すると、入力した内容がOpenAIへ送信され、APIの利用料金が発生します。APIキーは保存されません。中止しても送信先の処理や課金が止まらない場合があります。",
       "busy": "画像を生成しています…",
       "saveButton": "生成画像を保存…",
       "cancel": "生成を中止",
-      "canceledByUser": "生成を中止しました",
+      "canceledByUser": "画像生成を中止しました",
       "generateReplace": "生成して差し替える",
       "generatePlace": "生成して配置する",
       "reselectFrame": "画像枠を選び直してください",
-      "notApplied": "画像枠または文書が変更されたため、生成画像を適用しませんでした。",
+      "notApplied": "画像枠または本が変更されたため、生成画像を適用できませんでした。画像枠を選び直して、もう一度お試しください。",
       "error": {
-        "promptLength": "画像の説明を1〜10000文字で入力してください",
-        "size": "画像サイズが不正です。画像の向きを選び直してください。",
-        "keyMissing": "OpenAI APIキーを入力するか OPENAI_API_KEY を設定してください",
+        "promptLength": "生成したい画像の内容を1〜10000文字で入力してください",
+        "size": "画像サイズが正しくありません。画像の向きを選び直してください。",
+        "keyMissing": "OpenAI APIキーが未設定です。APIキーを入力するか、環境変数 OPENAI_API_KEY を設定してください。",
         "keyFormat": "APIキーの形式が正しくありません。入力内容を確認してください。",
         "tempDir": "一時保存先を作成できません。ディスクの空き容量やアクセス権限を確認してください。",
-        "nothingToSave": "保存できる生成画像がありません",
-        "chooseLocalPng": "このPC内のPNG保存先を選んでください",
+        "nothingToSave": "保存できる生成画像がありません。先に画像を生成してください。",
+        "chooseLocalPng": "このPC以外の場所には保存できません。このPC内の保存先を選んでください。",
         "unreadable": "生成画像を読み込めません。もう一度生成をお試しください。",
         "cannotSaveExisting": "保存できません。既存ファイルと保存先を確認してください。",
         "cannotSave": "生成画像を保存できません。保存先の空き容量やアクセス権限を確認してください。",
         "canceled": "画像生成を中止しました",
         "timeout": "画像生成がタイムアウトしました。時間をおいてもう一度お試しください。",
-        "tooLarge": "生成された画像のサイズが大きすぎます。内容や向きを変えてお試しください。",
+        "tooLarge": "生成画像のサイズが大きすぎます。内容や画像の向きを変えてお試しください。",
         "http": "画像生成に失敗しました（HTTP %1）。APIキー、利用権限、請求設定を確認してください。",
         "connect": "画像生成サービスに接続できません。ネットワーク接続やセキュリティ設定を確認してください。",
         "network": "画像生成中に通信エラーが発生しました。ネットワーク接続を確認してもう一度お試しください。",
@@ -98,15 +98,15 @@
       "generateReplace": "画像を生成して差し替える",
       "replaceHint": "枠の位置や大きさを保って画像を差し替えます。",
       "fitLabel": "画像の収め方",
-      "replaceTargetChanged": "画像枠または文書が変更されました。画像枠を選び直してから差し替えてください。",
-      "notFound": "画像が見つかりません",
+      "replaceTargetChanged": "画像枠または本が変更されました。画像枠を選び直してから差し替えてください。",
+      "notFound": "画像ファイルが見つかりません。移動または削除されていないか確認してください。",
       "invalidTarget": "差し替え先のページまたは編集領域が正しくありません。画像枠を選び直してください。",
-      "replaceFrameMissing": "差し替える画像枠が見つかりません",
-      "chooseLocal": "このPC内の画像ファイルを選んでください",
+      "replaceFrameMissing": "差し替える画像枠が見つかりません。画像枠を選び直してください。",
+      "chooseLocal": "このPC以外にある画像は使えません。このPC内の画像ファイルを選んでください。",
       "pasteFailed": "画像を貼り付けられませんでした。画像データを確認してもう一度お試しください。",
-      "clipboardEmpty": "クリップボードに画像がありません",
-      "galleryLimit": "画像ギャラリーは2000枚までです",
-      "addedToGallery": "画像をギャラリーに追加しました"
+      "clipboardEmpty": "クリップボードに画像がありません。画像をコピーしてから貼り付けてください。",
+      "galleryLimit": "「画像・素材」に登録できる画像は2000枚までです。不要な画像を削除してから追加してください。",
+      "addedToGallery": "画像を「画像・素材」に追加しました"
     },
     "illustration": {
       "kinds": [
@@ -144,32 +144,32 @@
       ],
       "borderWidths": [
         "線なし",
-        "0.2 mm",
-        "0.5 mm",
-        "1 mm",
-        "2 mm"
+        "0.2mm",
+        "0.5mm",
+        "1mm",
+        "2mm"
       ],
       "cornerRadii": [
         "角丸なし",
-        "角丸 1 mm",
-        "角丸 2 mm",
-        "角丸 3 mm",
-        "角丸 5 mm",
+        "角丸 1mm",
+        "角丸 2mm",
+        "角丸 3mm",
+        "角丸 5mm",
         "角丸 最大"
       ],
       "shrinkToFit": "枠に収める",
       "textColorTitle": "文字の色",
       "fillTitle": "枠の塗りつぶし",
       "borderColorTitle": "枠線の色",
-      "fontsTip": "同梱書体：Noto Sans JP（本文ゴシック）／Noto Serif JP（明朝）／Dela Gothic One（見出し）／Yomogi（手書き）",
-      "fontSizeTip": "枠全体の文字サイズ (pt)",
+      "fontsTip": "付属フォント：Noto Sans JP（本文ゴシック）／Noto Serif JP（明朝）／Dela Gothic One（見出し）／Yomogi（手書き）",
+      "fontSizeTip": "枠全体の文字サイズ（pt）",
       "textColor": "文字色",
       "figureColor": "図の色",
-      "groupTextSelection": "文字  ·  B / I / U / S・色は選択した文字へ",
-      "groupText": "文字  ·  枠全体の書式",
+      "groupTextSelection": "文字：B / I / U / S・色は選択した文字へ",
+      "groupText": "文字：枠全体の書式",
       "lineHeight": "行間",
       "padding": "余白",
-      "groupParagraph": "段落  ·  行間と枠内の余白",
+      "groupParagraph": "段落：行間と枠内の余白",
       "width": "幅",
       "height": "高",
       "fill": "塗り",
@@ -180,75 +180,75 @@
       "fitBodyWidth": "本文の幅に合わせる",
       "fitLeftColumn": "左の段に合わせる",
       "fitRightColumn": "右の段に合わせる",
-      "alignLeft": "左へ揃える",
-      "alignCenterH": "左右中央へ",
-      "alignRight": "右へ揃える",
-      "alignTop": "上へ揃える",
-      "alignCenterV": "上下中央へ",
-      "alignBottom": "下へ揃える",
+      "alignLeft": "左に揃える",
+      "alignCenterH": "左右中央に揃える",
+      "alignRight": "右に揃える",
+      "alignTop": "上に揃える",
+      "alignCenterV": "上下中央に揃える",
+      "alignBottom": "下に揃える",
       "bringFront": "前面へ",
       "sendBack": "背面へ",
-      "groupArrange": "配置・枠  ·  単位はmm"
+      "groupArrange": "配置・枠：単位はmm"
     },
     "editor": {
-      "exported": "書き出しました: %1",
-      "externalChangeDirty": "外部の変更があります。編集中の内容は別の名前で保存するか、破棄して開き直してください。",
-      "externalChangeLoaded": "外部の変更を読み込みました",
-      "templateLoadFailed": "テンプレートの定義を読み込めませんでした",
+      "exported": "書き出しました：%1",
+      "externalChangeDirty": "ファイルが外部で変更されています。編集中の内容は別の名前で保存するか、破棄して開き直してください。",
+      "externalChangeLoaded": "外部で変更されたファイルを読み込みました",
+      "templateLoadFailed": "テンプレートを読み込めませんでした。アプリを再起動してお試しください。",
       "createdFromTemplate": "テンプレートから作成しました",
       "opened": "開きました",
       "cannotOverwrite": "既存ファイルは上書きできません。新しいファイル名を指定してください。",
       "saved": "保存しました",
-      "chooseSavePath": "最初に保存先を選んでください",
+      "chooseSavePath": "保存先が未指定です。先に保存先を選んでください。",
       "externalModified": "ファイルが外部で変更されています。開き直すか、別の名前で保存してください。",
-      "columnPaddingTooLarge": "内側の余白が大きいため、この段幅には変更できません",
-      "columnFloatTooLarge": "回り込み画像が大きいため、この段幅には変更できません",
-      "codeOnBodyPage": "コードは本文ページへ配置してください",
-      "codeCopied": "コード本文をコピーしました",
-      "blockOnBodyPage": "補足ブロックは本文ページへ配置してください",
-      "pageLimit": "ページ数は500ページまでです",
+      "columnPaddingTooLarge": "枠内の余白が大きいため、この段幅には変更できません。余白を小さくしてからお試しください。",
+      "columnFloatTooLarge": "回り込み画像が大きいため、この段幅には変更できません。画像を小さくするか外してからお試しください。",
+      "codeOnBodyPage": "コード枠は本文ページにだけ配置できます。本文ページを選んでから配置してください。",
+      "codeCopied": "コードをコピーしました",
+      "blockOnBodyPage": "補足ブロックは本文ページにだけ配置できます。本文ページを選んでから配置してください。",
+      "pageLimit": "ページ数が上限（500ページ）に達しているため、追加できません",
       "spreadBlankAdded": "左右を揃えるため、見開きの前に白紙を1ページ追加しました",
       "lastPage": "最後の1ページは削除できません",
-      "selectTextFrame": "文章枠を選んでください",
-      "floatNeedsWidth": "回り込みには10mm以上の本文幅が必要です",
-      "runningHeadPlaced": "柱とページ番号を配置しました。表紙には表示しません。"
+      "selectTextFrame": "文章枠が選択されていません。文章枠を選んでからお試しください。",
+      "floatNeedsWidth": "画像を回り込ませるには、本文の幅が10mm以上必要です。枠を広げるか、余白や画像を小さくしてください。",
+      "runningHeadPlaced": "書名（柱）とページ番号を配置しました。表紙には表示されません。"
     },
     "mcp": {
       "error": {
-        "cannotStart": "MCPを開始できません: %1",
-        "tokenDir": "MCPの認証情報の保存先を作成できません。アクセス権限や空き容量を確認してください。",
-        "tokenLock": "MCPの認証情報をロックできません",
-        "tokenRead": "MCPの認証情報を安全に読み込めません",
+        "cannotStart": "MCPを開始できません（%1）。設定を確認して、もう一度お試しください。",
+        "tokenDir": "MCPの認証情報の保存先を作成できません。ディスクの空き容量やアクセス権限を確認してください。",
+        "tokenLock": "MCPの認証情報がほかの処理で使用中です。少し待ってから、もう一度お試しください。",
+        "tokenRead": "MCPの認証情報を安全に読み込めません。保存先のアクセス権限を確認してください。",
         "tokenInvalid": "MCPの認証情報が正しくありません",
-        "tokenWriteSafe": "MCPの認証情報を安全に保存できません",
-        "tokenRemoveOld": "古いMCPの認証情報を削除できません",
-        "tokenWrite": "MCPの認証情報を保存できません"
+        "tokenWriteSafe": "MCPの認証情報を安全に保存できません。保存先のアクセス権限を確認してください。",
+        "tokenRemoveOld": "古いMCPの認証情報を削除できません。保存先のアクセス権限を確認してください。",
+        "tokenWrite": "MCPの認証情報を保存できません。ディスクの空き容量やアクセス権限を確認してください。"
       },
       "title": "MCP接続",
       "intro": "開いている本を、AIから直接編集できます。",
       "stopped": "停止中",
-      "stop": "停止する",
+      "stop": "MCPを停止",
       "start": "MCPを開始",
       "copyConfig": "接続設定をコピー",
       "configHint": "MCPを開始すると接続設定が表示されます。",
-      "help": "このPCのMCPクライアントに設定を貼り付けてください。\n編集はすぐに画面へ反映され、元に戻すこともできます。保存は別の操作です。"
+      "help": "このPCのMCPクライアントに設定を貼り付けてください。\n編集はすぐに画面へ反映され、「元に戻す」で取り消せます。保存は自動では行われません。"
     },
     "app": {
-      "graphicsInitFailed": "描画の初期化に失敗しました: %1",
+      "graphicsInitFailed": "画面の描画を初期化できませんでした（%1）。グラフィックドライバーを更新するか、アプリを再起動してください。",
       "qmlReloaded": "QMLを再読み込みしました",
       "qmlReloadFailed": "QMLの再読み込みに失敗しました。修正して保存すると再試行します。"
     },
     "assets": {
-      "blockImageUnreadable": "ブロックの画像を読み込めません: %1",
-      "searchPlaceholder": "素材を検索 / cube・立方体",
-      "import": "読み込む",
+      "blockImageUnreadable": "ブロック内の画像を読み込めませんでした（%1）。画像ファイルがあるか確認してください。",
+      "searchPlaceholder": "素材を検索（例：立方体）",
+      "import": "読み込み",
       "paste": "貼り付け",
-      "logoHint": "出典で条件を確認 → 素材を読み込む",
-      "placeHint": "クリックかドラッグで紙面へ配置",
+      "logoHint": "出典で条件を確認 → 読み込み",
+      "placeHint": "クリックかドラッグでページへ配置",
       "openSource": "出典を開く ↗",
       "noMatch": "一致する素材がありません",
       "dropHere": "画像ファイルをここへドロップ",
-      "limit": "素材は2000件までです"
+      "limit": "登録できる素材は2000件までです。不要な素材を削除してから追加してください。"
     },
     "common": {
       "all": "すべて",
@@ -287,8 +287,8 @@
     },
     "export": {
       "button": "書き出す",
-      "pdfBook": "PDF · 本全体",
-      "pngPage": "PNG · このページ",
+      "pdfBook": "PDF（本全体）",
+      "pngPage": "PNG（このページ）",
       "pdfTitle": "全ページをPDFに書き出す",
       "pngTitle": "このページをPNGに書き出す"
     },
@@ -296,27 +296,27 @@
       "unsavedTitle": "未保存の変更があります",
       "unsavedBody": "変更を保存して続けますか？",
       "deletePageTitle": "ページを削除",
-      "deletePageBody": "現在のページを削除しますか？\n「元に戻す」で取り消せます。",
+      "deletePageBody": "このページを削除しますか？\n「元に戻す」で取り消せます。",
       "openBook": "本を開く",
       "saveBook": "本を保存",
       "imageFilter": "画像 (*.png *.jpg *.jpeg *.webp *.bmp)",
       "chooseImage": "画像を選ぶ",
       "chooseReplacement": "差し替える画像を選ぶ",
-      "addToGallery": "画像をギャラリーに追加"
+      "addToGallery": "画像を「画像・素材」に追加"
     },
     "templates": {
       "addPageTitle": "ページを追加",
-      "newBookTitle": "新しい本を作る",
-      "addPageHint": "今のページの次に追加します。文章・イラストはすべて編集できます。",
-      "newBookHint": "見た目から選んで、あなたの文章に書き換えていきましょう。",
-      "searchPlaceholder": "用途やキーワードで検索 / code・比較・操作"
+      "newBookTitle": "新しい本を作成",
+      "addPageHint": "このページの次に追加します。文章・イラストはすべて編集できます。",
+      "newBookHint": "見た目から選んで、文章を書き換えていきましょう。",
+      "searchPlaceholder": "用途やキーワードで検索（例：code・比較・操作）"
     },
     "sidebar": {
       "pages": "ページ",
       "assets": "画像・素材"
     },
     "pages": {
-      "organize": "ページを整理…",
+      "organize": "ページを整理",
       "add": "ページを追加…",
       "duplicate": "このページを複製",
       "moveBack": "前へ移動",
@@ -324,7 +324,7 @@
       "delete": "このページを削除…"
     },
     "insert": {
-      "menu": "挿入…",
+      "menu": "挿入",
       "text": "文章枠",
       "code": "コード枠",
       "assets": "画像・素材…",
@@ -333,10 +333,10 @@
     "toolbar": {
       "pageSetup": "ページ設定",
       "fit": "全体",
-      "guidesTip": "余白・定規・5mmグリッド",
+      "guidesTip": "余白・定規・5mmグリッドを表示します",
       "guides": "ガイド",
       "snapTip": "位置と大きさを5mm単位に揃えます",
-      "snap": "5mm吸着",
+      "snap": "5mm揃え",
       "smartGuidesTip": "枠の端や中央を他の枠と揃えます",
       "smartGuides": "自動整列"
     },
@@ -353,23 +353,23 @@
       "nextSpread": "次の見開き",
       "nextPage": "次のページ",
       "preview": "見た目を確認",
-      "masterEditing": "全ページ共通の領域を編集しています。表紙への表示は右側で設定できます。"
+      "masterEditing": "共通ヘッダー・フッターを編集しています。表紙に表示するかは右側で設定できます。"
     },
     "inspector": {
       "pageSettings": "このページの設定",
       "writeText": "文章を書く",
       "adjustFigure": "図を整える",
       "adjustImage": "画像を整える",
-      "hint": "枠を選ぶと、文章や見た目を編集できます。\nドラッグで移動、右下のハンドルで大きさを変更できます。",
+      "hint": "枠を選ぶと、文章や見た目を編集できます。\nドラッグで移動、右下の角をドラッグして大きさを変更できます。",
       "compose": "ページの組み立て",
       "addFromTemplate": "テンプレートから追加",
-      "makeToc": "このページに目次を作る",
-      "runningHead": "柱・ページ番号",
-      "headCenter": "書名 ＋ 中央のページ番号",
-      "headRight": "書名 ＋ 右側のページ番号",
+      "makeToc": "このページに目次を作成",
+      "runningHead": "書名・ページ番号",
+      "headCenter": "書名と中央のページ番号",
+      "headRight": "書名と右側のページ番号",
       "typographyTip": "本文は11pt前後、行間は1.7〜1.9が目安です。読みやすさを確かめながら調整できます。",
       "masterStart": "共通部分を表示する最初のページ",
-      "placeholders": "{title} 書名 · {page} ページ番号 · {pages} 総ページ数"
+      "placeholders": "{title} 書名／{page} ページ番号／{pages} 総ページ数"
     },
     "code": {
       "fileName": "ファイル名",
@@ -379,27 +379,27 @@
     },
     "style": {
       "decorateSelection": "選択した文字を装飾",
-      "selectToDecorate": "本文欄で文字を選択して装飾できます",
+      "selectToDecorate": "「文章」欄で文字を選択して装飾できます",
       "clear": "装飾を解除",
       "highlight": "ハイライト",
       "selectionColor": "選択文字の色",
-      "selectTextFirst": "装飾する文字を本文欄で選択してください"
+      "selectTextFirst": "装飾する文字を「文章」欄で選択してください"
     },
     "frame": {
       "duplicate": "枠を複製",
       "delete": "枠を削除"
     },
     "toc": {
-      "dialogTitle": "目次を作る",
+      "dialogTitle": "目次を作成",
       "confirm": "このページを、見出しとページ番号を集めた目次に置き換えます。\nあとから「元に戻す」で取り消せます。",
-      "needHeadings": "見出しのあるページを追加すると目次を作れます",
-      "pageLimit": "ページ数の上限（500ページ）を超えるため、目次を作成できません。",
-      "created": "見出しとページ番号から目次を作成しました。並べ替えたら再作成してください。"
+      "needHeadings": "見出しのあるページがありません。見出しのあるページを追加してから目次を作成してください。",
+      "pageLimit": "ページ数の上限（500ページ）を超えるため、目次を作成できません。不要なページを削除してからお試しください。",
+      "created": "見出しとページ番号から目次を作成しました。ページを並べ替えたら再作成してください。"
     },
     "fit": {
       "alreadyFits": "文章は枠に収まっています",
-      "tooSmall": "8ptでも収まりません。枠を広げるか、文章を分けてください。",
-      "adjusted": "文字を%1ptに調整しました"
+      "tooSmall": "最小の8ptでも収まりません。枠を広げるか、文章を短くしてください。",
+      "adjusted": "文字サイズを%1ptに調整しました"
     },
     "content": {
       "newText": "ここに文章を入力します。",

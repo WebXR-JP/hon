@@ -133,11 +133,6 @@
   "links": [
     {
       "sourcePageId": "toc-1",
-      "frameId": "four-toc-1-toc",
-      "targetPageId": "toc-1"
-    },
-    {
-      "sourcePageId": "toc-1",
       "frameId": "four-toc-link-studio-role",
       "targetPageId": "studio-role"
     },

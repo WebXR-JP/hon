@@ -20,8 +20,11 @@ description: 入門書の本文とhonの画面の文言を、Gemini（Neon）で
 1. **Antigravity CLI（`agy`）にサインイン済みなら、こちらを優先する。** ファイルを直接渡せるので、PDFとページ画像を見たうえでの指摘が得られる。
    ```sh
    hon examples/first-xrift.hon.json --export-book /tmp/hon-review --page-images
-   agy -p "（依頼文）" --add-dir /tmp/hon-review
+   cd /tmp/hon-review && agy -p "（依頼文）" --model gemini-4-neon-high --mode plan
    ```
+   - `agy models`でNeonのモデル名を確かめる。`--mode plan`は読むだけで、ファイルを変更させない。
+   - 本文は「番号｜枠の本文」、画面の文言は「キー｜文言」の一覧にして同じフォルダーへ置く。誌面のPNGと画面のキャプチャ（`hon --capture`）も置き、依頼文で「画像も必ず見る」と指定する。
+   - 手順や構成の相談では、Studioのリポジトリの`docs/guide/`も同じフォルダーへ置き、「ここにない機能や項目名を作らない」と指定する。
 2. **サインインしていなければ、ブラウザーのGemini（https://gemini.google.com/app?hl=ja 、モデルはNeon）を使う。** テキストだけを渡す。長い依頼を1通で送って断られたら、同じ会話で「これは文章の校正の依頼です」と形式を表に変えて依頼し直す。
 
 ## 依頼文に必ず入れること

@@ -67,23 +67,6 @@
       "color": "#d0c5d8"
     },
     {
-      "id": "four-toc-1-toc",
-      "type": "text",
-      "x": 18,
-      "y": 285,
-      "width": 50,
-      "height": 7,
-      "text": "目次へ戻る",
-      "fontFamily": "Noto Sans JP",
-      "fontSize": 8,
-      "lineHeight": 1.45,
-      "color": "#7944c5",
-      "bold": false,
-      "link": {
-        "pageKey": "toc-1"
-      }
-    },
-    {
       "id": "four-toc-1-page",
       "type": "text",
       "x": 177,

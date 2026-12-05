@@ -1,4 +1,5 @@
 #include "editor.h"
+#include "i18n.h"
 #include "mcpserver.h"
 #include "pageitem.h"
 #include "qmlhost.h"
@@ -120,7 +121,7 @@ private slots:
         // Simulate a completed request after the user selected a different frame.
         generator->succeed(QUrl::fromLocalFile(path));
         QCOMPARE(editor.document(),before);
-        QVERIFY(evaluate("generateImageDialog.feedback").toString().contains(QStringLiteral("適用しませんでした")));
+        QVERIFY(evaluate("generateImageDialog.feedback").toString().contains(Hon::msg("imageGen.notApplied")));
         evaluate("generateImageDialog.close()");
         QTRY_VERIFY(!evaluate("generateImageDialog.visible").toBool());
         QCOMPARE(evaluate("generationKey.text").toString(),QString());
@@ -171,7 +172,7 @@ private slots:
         editor.addText(); const auto changed=editor.document();
         generator->succeed(QUrl::fromLocalFile(path));
         QCOMPARE(editor.document(),changed);
-        QVERIFY(evaluate("generateImageDialog.feedback").toString().contains(QStringLiteral("適用しませんでした")));
+        QVERIFY(evaluate("generateImageDialog.feedback").toString().contains(Hon::msg("imageGen.notApplied")));
         QVERIFY(evaluate("generationSaveButton.visible").toBool());
         generator->m_rejectNext=true;
         evaluate("generationStartButton.clicked()");
